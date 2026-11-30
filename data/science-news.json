@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T10:35:04.860217+00:00",
+  "lastUpdated": "2026-11-30T11:46:45.695413+00:00",
   "articles": [
     {
       "title": "Performance of artificial intelligence versus clinician left-ventricular segmentation of cardiac MRI for mortality prediction: a retrospective, multicentre, prognostic study.",
@@ -68,6 +68,156 @@
       "publishedAt": "2027 Aug 1",
       "summary": "clinicalage a framework for modelling ageing trajectories from longitudinal electronic health records in the uk a model development and validation study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43020745/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Forward-modeled cosmo-astrophysical inference from binary black hole number counts with the Einstein Telescope",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "Gravitational-wave population studies are now a central tool for astrophysics and cosmology, but treat the merger-rate normalization as a nuisance parameter, as they primarily target the binary parameters. However, the merger rate carries additional information. We thus ask what binary black hole (BBH) number counts alone can constrain in the Einstein Telescope (ET) era. We forward-model the BBH merger rate by convolving a data-driven, metallicity-resolved cosmic star formation history with SEVN population-synthesis simulations of isolated binaries, and run a mock inference on the Hubble constant $H_0$ and the common-envelope efficiency $α_{\\rm CE}$ for the 10 km triangular ET. We predict ab",
+      "url": "http://arxiv.org/abs/2611.37949v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Multimessenger probes of the galactic to extragalactic cosmic-ray transition",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "The transition energy between Galactic and extragalactic cosmic rays remains an open question.Thanks to the new generation of experiments, observational windows are opening in PeV energies in neutrinos (IceCube, GVD and KM3NeT) and gamma rays (HAWC, LHAASO), complementing CR measurements in this energy range. This expanded dataset provides a more comprehensive framework for investigating the origins of CRs. This study seeks to estimate the contribution of extragalactic cosmic rays interacting in the Milky Way to the intensity of secondary particles such as gamma rays and neutrinos. Cosmic rays are injected from the border of the Galaxy, interacting with magnetic fields, photon fields and gas",
+      "url": "http://arxiv.org/abs/2611.37878v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Distance-based classification of samples of unequal sensitivity can recover the signal-to-noise ratio instead of the physics",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "Distance-based unsupervised classification is applied to astronomical observations of unequal sensitivity, such as pulsar average profiles, where distances reflect both the objects and how well each was observed. We test whether such a classification groups objects by sensitivity, and so reports associations with any quantity tied to brightness, and how to detect this. Methods. We apply a standard pipeline (dynamic time warping, DTW; hierarchical clustering; Kruskal-Wallis) to synthetic populations with known truth and to pulse profiles from the European Pulsar Network (EPN). When morphology is independent of the property tested, the groups sort objects by signal-to-noise ratio (SNR) and so ",
+      "url": "http://arxiv.org/abs/2611.37873v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Discovery of a New Transient X-ray Source in M51 Detected in the Ultraluminous Regime",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "We report the discovery of a transient X-ray source in the nearby galaxy M51, detected with Swift, XMM-Newton, and Chandra between June and August 2018. The source, M51 X* (RA = 13:29:45.46, Dec = +47:09:32.48; J2000), exhibits strong variability over the available archival coverage spanning more than two decades. During its 2018 period of activity, the source reached a luminosity of $\\sim 7.8 \\times 10^{38}\\,\\mathrm{erg\\,s^{-1}}$ in the XMM-Newton observations. Subsequently, Swift-XRT detected a considerably brighter phase, placing the source firmly in the ultraluminous regime. The luminosity then declined rapidly, with the final Chandra detection at the end of August showing the source at ",
+      "url": "http://arxiv.org/abs/2611.37866v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Relativistic Dynamics of Centrifugally Accelerated Particles Along Rotating Dipolar Trajectories",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "We study a bead that slides without friction along a field line of a rigidly rotating dipole, as an idealized model of a particle in a pulsar magnetosphere. The centrifugal force pushes the bead away from the rotation axis. Wherever the line reaches a local maximum of its distance from that axis inside the light cylinder, the bead can therefore oscillate about that point. For arbitrary magnetic inclination and azimuth the equilibrium angles are the roots of a cubic; we give their stability and the range of lines on which they lie between the star and the light cylinder. At the cylinder the outcome depends on how the line bends: on a line that leads the rotation the bead approaches the cylind",
+      "url": "http://arxiv.org/abs/2611.37826v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Insights into planetary formation pathways from the resonantstate databases. II. Testing models against observed architectures",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "The architecture of planetary systems near mean motion resonances encodes information on their formation pathways. Two observations notably challenge models: resonant systems are rare, and near-resonant pairs pile up just wide of exact commensurability. To understand which physical processes took place during the formation and evolution of the observed population, we developed new databases of observed and simulated systems. The latter compiles the evolution of over ten thousand simulated systems which are evolved via various physical processes. We test the physical processes against the observed population by projecting both databases onto the second fundamental model of resonance (Paper I)",
+      "url": "http://arxiv.org/abs/2611.37822v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Insights into planetary formation pathways from the resonantstate databases. I. The resonant state of observed systems",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "Systems near mean motion resonances are especially informative to constrain the formation pathways of planetary systems, as their architecture depends sensitively on evolutionary history and can be precisely characterized via transit timing variations. To compare observations and theories, we created two new resonantstate databases: an observational database which compiles analysis posteriors for hundreds of observed multi-planetary systems, and a simulation database that compiles the evolution of over ten thousand simulated systems which evolved via various physical processes (including accretion, planet-disk interactions, dynamical evolution, tidal dissipation). In this study, we focus on ",
+      "url": "http://arxiv.org/abs/2611.37819v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "New cold brown dwarfs with SPHEREx",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "A complete census of the coldest brown dwarfs, the late-T and Y dwarfs, is essential to understand the substellar population of the solar neighbourhood, but they have been found almost entirely through their WISE colours and proper motions, so the census misses those that move slowly or lie far away. SPHEREx now provides a low-resolution 0.75-5 $μ$m spectrum of the whole sky, where these objects can be recognised whether or not they move. We present a blind spectroscopic search of SPHEREx for T5-Y dwarfs among all 708,947 red WISE sources ($W1-W2\\geq1.5$, $W2<16.5$) at $|b|>10^\\circ$. The search rediscovers 92% of the known T5-Y dwarfs in its selection (98% at $W2<15$), with consistent types",
+      "url": "http://arxiv.org/abs/2611.37777v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Searching for axions from the Galactic nuclear star cluster with NuSTAR",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "The innermost region of the Milky Way hosts a young star cluster with a total mass exceeding $10^4\\,M_\\odot$, including several tens of very massive stars ($M\\gtrsim 60\\,M_\\odot$) whose core conditions favor the production of axions and axion-like particles via the Primakoff process. Emitted with energies of tens of keV, these exotic particles would efficiently convert into X-ray photons in the magnetised environments they cross, from the central parsecs around the Galactic Center to the local Galactic medium. We present the first calculation of this signal, relying on stellar simulations with the MESA stellar evolution code and state-of-the-art input concerning magnetic fields and gas densi",
+      "url": "http://arxiv.org/abs/2611.37658v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Investigating encounters between black holes in gravitational NBODY simulations of globular clusters using BH-VR",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "BH-VR is an open-source Virtual Reality (VR) application for visualising the gravitational dynamics of black holes (BH) in globular clusters. While immersed in a gravitational NBODY6++ simulation, users can investigate successive \"strong\" gravitational interactions between binary black holes (BBH) in the globular cluster core. This includes the gravitational wave driven \"MERGER\" of BBHs, and also the successive gravitational three-body \"EXCHANGE\" interactions between BBH + single BH interlopers which act to shrink the binary separation preceding a MERGER. BH-VR streamlines data analysis of NBODY output to directly observe the formation of so--called \"hierarchical\" BBH mergers which can resul",
+      "url": "http://arxiv.org/abs/2611.37586v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Multiwavelength study of NGC 2993 and its candidate ultraluminous X-ray sources",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "Ultraluminous X-ray sources (ULXs) are accreting stellar-mass compact objects with X-ray luminosities $>10^{39}$ erg s$^{-1}$. Some ULXs are found to ionize their environment by UV/X-ray radiation and/or winds from their supercritical accretion disk. Studying the influence of ULXs on their surroundings may help to better understand physics behind the supercritical accretion onto compact objects. We study the nature of two ULX candidates (ULX1 and ULX2) and of two central sources (X1 and X2) in the NGC 2993 star-forming galaxy interacting with NGC 2992. We aim to understand the local variations in the environment where ULXs are formed, and how their presence influences their surrounding inter",
+      "url": "http://arxiv.org/abs/2611.37480v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Evaluation and comparison of trigger strategies for the SWGO",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "The Southern Wide-field Gamma-ray Observatory (SWGO) is a future TeV gamma-ray observatory to be built in Chile. The high-duty cycle experiment will consist of about 4000 water-Cherenkov tanks equipped with two photomultiplier tubes each. The available computational infrastructure will not be sufficient to handle all the raw data SWGO will produce. Therefore, to limit the computational requirements, it is necessary to develop a sophisticated trigger strategy. This trigger strategy reduces the amount of data while also ensuring its scientific quality. In this contribution, we present our developed framework to test and validate different trigger strategies. We came up with a metric for the tr",
+      "url": "http://arxiv.org/abs/2611.37399v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Ballistic surfing acceleration: A physical alternative to diffusive shock acceleration for cosmic rays",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "Particle acceleration at collisionless shocks is widely invoked to explain the origin of cosmic rays and non-thermal emission throughout the Universe, yet its physical basis remains unresolved. While the standard paradigm of diffusive shock acceleration (DSA) attributes energization to stochastic shock crossings, its theoretical foundations have recently been called into question. A first-principles electrodynamic analysis instead identifies stochastic wave energization (SWE) and ballistic surfing acceleration (BSA) as the dominant mechanisms that accelerate particles from thermal to relativistic velocities at shocks. While SWE operates within the shock structure via strong wave-particle int",
+      "url": "http://arxiv.org/abs/2611.37179v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Tracking the evolution of sub-Neptunes. III. The irradiation dependence of the radius valley",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "The radius valley separating super-Earths from sub-Neptunes is attributed to atmospheric mass loss, but it remains debated whether it is set by the X-ray and extreme-ultraviolet (XUV) irradiation of the planets or by their bolometric irradiation. The first drives photoevaporation, and the second regulates core-powered mass loss. We test whether the fraction of super-Earths, corrected for the selection of the survey, is set by a threshold in the XUV fluence, the XUV energy per unit area that each planet has received over its lifetime. We use $581$ Kepler planets around FGK dwarfs with gyrochronological ages and a likelihood that accounts for their detection and confirmation. We compare the XU",
+      "url": "http://arxiv.org/abs/2611.37061v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Machine-learned candidates for hidden repeaters among CHIME/FRB one-off bursts are often grating-lobe detections",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "Many papers apply machine learning to CHIME/FRB catalogue data to find apparently one-off fast radio bursts that are repeaters in hiding, and several list candidates. Their most important features are spectral, because repeater bursts are generally narrowband. We test whether these lists depend on where a burst fell in CHIME's beam, where a broadband burst detected in a grating lobe loses part of its band and looks narrowband. We flag grating-lobe detections among the 127 one-off bursts with baseband data by comparing the catalogue position of each burst with its more accurate baseband position, and compare the flags with eleven published candidate lists and the second CHIME/FRB catalogue. W",
+      "url": "http://arxiv.org/abs/2611.37042v1",
       "image": "",
       "type": "research"
     },
@@ -448,156 +598,6 @@
       "publishedAt": "2026-11-23",
       "summary": "Extreme-mass-ratio inspirals (EMRIs) observed by LISA will probe the environments of massive black holes (BHs), including the dark matter (DM) overdensities expected to form around them. We compute the relativistic dynamical friction and accretion experienced by a non-spinning compact object on circular equatorial orbits around a Kerr BH embedded in a collisionless DM distribution, extending previous results in Schwarzschild. The DM is modeled as a spike grown adiabatically from an initial Hernquist profile, and the momentum transfer is obtained by integrating relativistic scattering and capture cross sections over the full, generically anisotropic phase space seen by the secondary. Far from",
       "url": "http://arxiv.org/abs/2611.31061v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Dawn of the Gaia Era: Revisiting Cold Jupiters Orbiting M Dwarfs with Astrometry+Doppler Data Joint Analysis",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-23",
-      "summary": "We perform a joint analysis of ground-based radial velocities (RVs), Hipparcos Intermediate Astrometric Data, and two-epoch Gaia astrometry for known M dwarfs hosting cold Jupiters discovered through long-term spectroscopic monitoring. Among a sample of 25 planets in 19 systems, we derive robust absolute masses and orbital solutions for 13 planets in 11 systems with companion inclination uncertainties lower than 30 degrees. These include first mass measurements for five planets: GJ 328b, GJ 649b, GJ 849b and c, and GJ 9066c. We also reclassify one object, HIP 79431B, as a brown dwarf. We further compare the mass ratios of these 13 cold Jupiter systems with those of giant planets orbiting M s",
-      "url": "http://arxiv.org/abs/2611.31057v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Radial and vertical structure of accretion discs around magnetized stars",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-23",
-      "summary": "The ubiquity of accretion discs around magnetized stars motivates studies of the structure of these discs, in particular in whether the external magnetic field changes the radial and vertical profiles of pressure, temperature, and other quantities. We study the effects of the magnetic field of a central star on a steady accretion disc under the assumption that the magnetic field of the central star is able to partially penetrate the disc, with a degree of penetration quantified by a single parameter. We construct an analytical model of the interaction between the disc and the star's magnetic field. The equations of motion are modified to take the magnetic field into account. We solve the ver",
-      "url": "http://arxiv.org/abs/2611.30967v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Early Realignment of Eccentric Planetary Orbits without Orbital Decay",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-23",
-      "summary": "Warm Jupiters are, on average, more closely aligned with their host stars than hot Jupiters, even at high eccentricities. The low projected obliquities of eccentric warm Jupiters on the tidal migration track are difficult to reconcile with high-eccentricity migration (HEM) pathways that excite large misalignments. We examine whether tides acting on the star can realign initially misaligned systems before their orbits circularize. We extend a frequency-dependent tidal model to arbitrary eccentricities and focus on the $(1,0)$ obliquity tide. This component is stationary in the inertial frame, dissipates stellar rotational energy, and can change spin obliquity while leaving the semimajor axis ",
-      "url": "http://arxiv.org/abs/2611.30855v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Search for Axion-like Particles using Blazar Observations with the HAWC Observatory",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-23",
-      "summary": "Axion-like particles (ALPs) can mix with photons in astrophysical magnetic fields, modifying the propagation of very-high-energy gamma rays from distant blazars and producing an energy-dependent enhancement of the observed flux relative to the standard expectation from absorption on the extragalactic background light (EBL). We search for this signature through a joint likelihood analysis of seven TeV BL Lac objects at redshifts $z = 0.14-0.60$, combining approximately 3,000 days of HAWC observations with published High Energy Spectroscopic System (H.E.S.S.), Major Atmospheric Gamma Imaging Cherenkov Telescopes (MAGIC), and Very Energetic Radiation Imaging Telescope Array System(VERITAS) spec",
-      "url": "http://arxiv.org/abs/2611.30818v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Constraining Gamma-Ray Emission Beyond the TOV Limit: A Targeted Fermi-GBM Search for Counterparts to 39 LVK Gravitational-Wave Candidates in GWTC-5.0",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-23",
-      "summary": "We present a systematic search for sub-threshold gamma-ray counterparts within a one-day time window of 161 gravitational-wave (GW) events from the GWTC-5.0 catalog, whose inferred source masses exceed the adopted Tolman--Oppenheimer--Volkoff (TOV) limit, using the Gamma-ray Targeted Search (GTS) pipeline. The search identifies 39 candidate GW--gamma-ray pairs satisfying the adopted joint likelihood-ratio thresholds. None of these candidates exhibits a temporal offset compatible with the prompt-emission delay observed for GW170817 ($\\sim 1.7$ s); the smallest temporal separation is 17 min 17.976 s, ruling out GW170817-like prompt temporal associations in our candidate sample. Several candida",
-      "url": "http://arxiv.org/abs/2611.30800v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Archival X-Ray Observations of the Eclipsing Algol-type Binary TV~Cassiopeiae",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-23",
-      "summary": "TV~Cassiopeiae (TV~Cas) is an eclipsing Algol-type binary with a B9\\,V primary and an evolved late-type secondary in a 1.81-day orbit. We examine six serendipitous Chandra and two XMM-Newton observations spanning 2003--2012. The supplied Chandra spectra show thermal plasma near 1~keV and sub-solar fitted abundances, with an additional hotter component in one observation. EPIC-pn fits improve substantially with two temperatures: approximately 0.74/1.39~keV in 2003 and 0.87/2.16~keV in 2012. At 240~pc their nominal intrinsic 0.3--8~keV luminosities are $7.1\\times10^{30}$ and $1.2\\times10^{31}$~erg~s$^{-1}$, but residual structure, particularly in 2012, and response-calibration uncertainties li",
-      "url": "http://arxiv.org/abs/2611.30701v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Reconstructing the depth of first interaction in extensive air showers from fluorescence detector profiles with a physics-motivated neural network",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-23",
-      "summary": "We present a physics-motivated neural network that reconstructs, event by event, the depth of the first interaction of ultra-high-energy cosmic rays from longitudinal profiles measured by fluorescence detectors. The network couples a convolutional encoder to a decoder that implements the Gaisser-Hillas function and predicts quantiles of the target, providing a per-event uncertainty estimate. It is trained and evaluated on four million proton- and iron-induced showers between $10^{18}$ and $10^{20}$ eV, simulated with the hadronic interaction models EPOS LHC-R and Sibyll 2.3d and processed by an end-to-end simulation of the fluorescence detector response. Despite detector effects, the reconst",
-      "url": "http://arxiv.org/abs/2611.30661v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Carving the Neptunian desert as a function of stellar mass and lifetime XUV irradiation",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-20",
-      "summary": "The Neptunian desert is a prominent feature in the exoplanet population, thought to arise from both XUV-driven photoevaporation and tidal circularisation following high-eccentricity migration. However, the extent to which each mechanism contributes, and where, remains uncertain. We examine the desert as a function of stellar type as a test of these mechanisms. We determine the desert boundaries for subsamples of F, G, K, and M-hosted planets for radius against period, semi-major axis, bolometric instellation, and lifetime XUV irradiation. Going from F to M, we observe shifts in the boundary between 2.2-7.5 R$_\\oplus$ towards shorter orbital periods, smaller orbital distances, and much smalle",
-      "url": "http://arxiv.org/abs/2611.27836v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "What determines the properties of Population III binaries?",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-20",
-      "summary": "Population~III binaries may provide a gravitational-wave probe of the first stellar populations. Uncertain initial binary parameter distributions and evolutionary prescriptions complicate predictions of their remnant masses, birth orbits and formation spins. Varying these model evolutionary parameters (MEPs) jointly is needed to identify which MEPs shape each property and whether their effects persist among binaries that merge. We use \\textsc{StarTrack} to evolve $2\\times10^6$ initial binaries per model across 1152 configurations spanning eight MEPs. To our knowledge, this is the largest grid of Population~III isolated-binary population-synthesis models to date by number of distinct paramete",
-      "url": "http://arxiv.org/abs/2611.27820v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "2026 QQ8: Earth's temporary flyby of maximum lunation",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-20",
-      "summary": "Aims: On a rare occasion, asteroids are temporarily captured by the Earth to become the planet's interim companions. The discovery of asteroid 2026~QQ$_8$ provided an opportunity to study this class of objects, adding to the sparse discovery catalogue of Earth's temporary companions. Methods: We performed astrometric, photometric, and dynamical studies of 2026~QQ$_8$, and measured its solar radiation pressure signal to discern between a natural and an artificial origin. Results: We find 2026 QQ$_8$ to be of natural origin, with solar radiation pressure signal commensurable with natural objects and spectrophotometry of an S-type object. 2026 QQ$_8$ is Earth's third discovered otemporarily-cap",
-      "url": "http://arxiv.org/abs/2611.27770v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Disrupted stars and captured compact objects: Combining observations from multiple messengers to infer the population of massive black holes",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-20",
-      "summary": "Massive black holes (MBHs) are found in galactic centres, but their formation and evolution remain elusive. Tidal disruption events (TDEs) and extreme mass-ratio inspirals (EMRIs) both arise from stellar dynamics in the nuclear star clusters around MBHs, and are observed with electromagnetic surveys and gravitational waves, respectively. To overcome the scarcity of coincident detections, we formulate how to combine gravitational-wave detections from LISA-EMRIs with observations from ZTF-TDEs to measure properties of the MBH population. Building on two-dimensional Fokker-Planck simulations of EMRIs and TDEs, we model how their populations are affected by the MBH-host scaling relation, the nuc",
-      "url": "http://arxiv.org/abs/2611.27742v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Probing for relativistic outflows in the Ultraluminous X-ray pulsar RX J0209.6-7427",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-20",
-      "summary": "Context. Relativistic winds have been observed in Ultraluminous X-ray sources (ULXs), but their detection at large distances remains limited. Galactic neutron stars accreting matter from Be-star companions provide a valuable opportunity to improve our understanding of these outflows. Aims. RX J0209.6-7427 is a Be-XRB, powered by a neutron star with a spin period of 9.3 seconds, that underwent an outburst in 2019, exceeding a bolometric luminosity of $10^{39}$ erg s$^{-1}$ at its peak. Owing to its relatively low distance and a high-resolution XMM-Newton observation, this source is a strong candidate for investigating outflows associated with super-Eddington accretion. Methods. The RGS spectr",
-      "url": "http://arxiv.org/abs/2611.27693v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Nuclear Precision and Multimessenger Constraints on Neutron-Star Structure",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-20",
-      "summary": "Neutron-star cores retain structural freedom beyond the constraints supplied by nuclear measurements. We quantify this freedom through an observable-dependent variance ceiling and identify radius--Love compensation as a mechanism suppressing nuclear constraints on tides. Across four data-conditioned equation-of-state families, a pulsar radius measured to 0.3 km paired with a binary tide measured to 10\\% removes 44--68\\% of the current logarithmic Love-number variance. The framework connects laboratory precision and complementary stellar measurements to core structure.",
-      "url": "http://arxiv.org/abs/2611.27669v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Hints of planet formation in progress around DR Tau from observations with LBT SHARK-NIR and SHARK-VIS",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-20",
-      "summary": "Protoplanetary disks are the primary sites of planet formation. However, the direct imaging of protoplanets still embedded within their parental disks remains a significant challenge, with only a small number of confirmed detections to date and several candidates awaiting verification. We search for embedded planets in the protoplanetary disk of the young star DRTau by targeting accretion signatures from forming sub-stellar objects. Using narrow-band imaging, we observe both visible Halpha and near-infrared Paschen-beta (Pabeta) emission to identify actively accreting companions. To this end, we performed high-contrast observations of DRTau using the SHARK-VIS (0.40-0.95 micron) and SHARK-NI",
-      "url": "http://arxiv.org/abs/2611.27643v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Nuclear Urca cooling in magnetar crust and anomalous heating",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-20",
-      "summary": "We present a new result that the nuclear Urca process in magnetars, associated with ultrastrong magnetic field, dramatically alters the neutrino cooling efficiency to support higher surface temper ature, which is not common in ordinary neutron stars. A new formalism for neutrino luminosity accommodating finite temperature on top of magnetic field is extended with the use of realistic nuclear structure inputs for the Urca pair 29Na-29Mg. We find that the neutrino luminosity of Urca pair shows a spiral variation as a function of magnetic field and crust density, while the Urca pair persists, in contrast to previous studies. Applying geometrically correct volumetric energy loss rate to Urca she",
-      "url": "http://arxiv.org/abs/2611.27628v1",
       "image": "",
       "type": "research"
     }
