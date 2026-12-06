@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T10:51:39.465272+00:00",
+  "lastUpdated": "2026-12-06T10:30:42.813582+00:00",
   "articles": [
     {
       "title": "Performance of artificial intelligence versus clinician left-ventricular segmentation of cardiac MRI for mortality prediction: a retrospective, multicentre, prognostic study.",
@@ -8,6 +8,16 @@
       "publishedAt": "2027 Jun 1",
       "summary": "performance of artificial intelligence versus clinician left ventricular segmentation of cardiac mri for mortality prediction a retrospective multicentre prognostic study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42971896/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Crenatoside from Avicennia marina fruit protects against DSS-induced colitis by inhibiting pyroptosis through modulation of HSP90AA1-mediated ER stress.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Jan 1",
+      "summary": "crenatoside from avicennia marina fruit protects against dss induced colitis by inhibiting pyroptosis through modulation of hsp90aa1 mediated er stress",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143328/",
       "image": "",
       "type": "research"
     },
@@ -588,16 +598,6 @@
       "publishedAt": "2026-11-30",
       "summary": "At close orbital separations, the gravitational interaction between two planets becomes dominated by the close approaches each time the inner planet overtakes the outer. This makes it possible to efficiently model the dynamics through a discrete mapping that evolves the system from each conjunction to the next. We revisit the co-planar case of this map by Namouni et al. (1996), making minor simplifications to it based on more recent theoretical developments. We then apply the mapping to investigate the role of higher order mean motion resonances in the onset of chaos at close separations, and find that our open-source Python implementation is over an order of magnitude faster than direct $N$",
       "url": "http://arxiv.org/abs/2611.41872v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Confirmation of 11 brown-dwarf companions to low-mass stars and an estimate of their intrinsic occurrence",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-11-30",
-      "summary": "Gaia astrometry has led to the identification of candidate substellar companions at AU-scale separations around late-type stars. By performing NIRPS/HARPS spectroscopy of 53 of these candidates, we have validated 11 as substellar companions and identified 37 as false positives, leaving 5 inconclusive cases. The false positives are unresolved binary stars for which the photocentre exhibits a low-amplitude, substellar-like astrometric signal because of the partial cancellation of the stars' oppositely-directed orbital motion. Combining these results with the literature, we perform a study of the intrinsic occurrence of substellar objects. After correcting for false positives and survey complet",
-      "url": "http://arxiv.org/abs/2611.41859v1",
       "image": "",
       "type": "research"
     }
