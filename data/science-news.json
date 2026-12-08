@@ -1,6 +1,16 @@
 {
-  "lastUpdated": "2026-12-07T11:42:45.541607+00:00",
+  "lastUpdated": "2026-12-08T13:22:47.828808+00:00",
   "articles": [
+    {
+      "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Mar",
+      "summary": "first episode psychosis and cause specific mortality a population based matched cohort study from chile",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151026/",
+      "image": "",
+      "type": "research"
+    },
     {
       "title": "Performance of artificial intelligence versus clinician left-ventricular segmentation of cardiac MRI for mortality prediction: a retrospective, multicentre, prognostic study.",
       "category": "Medical Research",
@@ -128,6 +138,156 @@
       "publishedAt": "2027 Aug 1",
       "summary": "clinicalage a framework for modelling ageing trajectories from longitudinal electronic health records in the uk a model development and validation study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43020745/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "Bayesian networks are probabilistic graphical models built from conditional probability distributions (CPDs) and are widely used in science. We present a formalism that combines operator theory and graph theory by representing each CPD of a Bayesian network as the transition kernel of a bounded Markov operator. This formalism is motivated by gravitational-wave astronomy, where growing catalogs of binary black hole (BBH) mergers are analyzed with hierarchical Bayesian inference whose structure and computational cost remain open problems for future detectors, and by the observation that a BBH population model defines a Bayesian network on a directed acyclic graph (DAG). We prove that, under re",
+      "url": "http://arxiv.org/abs/2612.11708v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Gaia BH15: an ancient, massive, proto-Milky Way black hole",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "The discovery of Gaia BH15, a $37\\, M_{\\rm \\odot}$ dormant black hole (BH) with a $0.8\\, M_{\\rm \\odot}$ giant companion, was recently announced by the Gaia Collaboration. We conduct a joint dynamical, chemical, and temporal analysis of the system to determine its origin within the Milky Way. We use the present-day kinematics to compute the Galactic orbit of this BH through the Milky Way with Gala. We find that the orbit is highly radial, has low orbital energy and has a generally halo-like orbit in other kinematics (eccentricity, $e=0.87\\pm0.05$) and action space. For the luminous companion of BH15, a data-driven model trained on SDSS-V DR19 APOGEE stellar parameters and applied to its Gaia ",
+      "url": "http://arxiv.org/abs/2612.11680v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Intrinsic Rates of Gamma-Ray Bursts",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "Gamma-ray bursts (GRBs) are the most luminous events in the universe. Study of these extreme events has advanced our understanding of gravity, particle acceleration, dense matter, stellar evolution, and the origin of heavy elements. We utilize a holistic approach to calculate the range of local on-axis rates of GRB subpopulations. Forward models are normalized to the Fermi-GBM flux distributions, and are kept only if they also match samples of redshifts, luminosities, and peak energies, and respect the rates of supernovae and neutron star mergers measured by other surveys. Above $5\\times10^{49}$ erg s$^{-1}$ we find local volumetric rates of 0.045--0.56 Gpc$^{-3}$ yr$^{-1}$ for collapsars, 0",
+      "url": "http://arxiv.org/abs/2612.11665v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Generating a synthetic population of gamma-ray pulsar wind nebulae and halos",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "Pulsar associations constitute the most numerous class of Galactic TeV sources, with pulsar wind nebulae (PWNe) and pulsar halos playing a crucial role in high-energy astrophysics and being major targets of next-generation Cherenkov observatories. Their formation and evolution is strongly connected to pulsar birth properties and spin-down mechanisms, and it remains unclear whether halos are a common feature of middle-aged pulsars, or a product of a particular subgroup. In order to provide a fast framework to study signatures of pulsar physics on pulsar association populations, we build a population synthesis pipeline to model pulsar wind nebula and halo evolution starting from a stellar popu",
+      "url": "http://arxiv.org/abs/2612.11600v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Capturing many-body electronic correlations in the equations of state of iron at Earth's mantle conditions",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "Predicting the equations of state of iron at Earth's mantle conditions is a central unsolved question of first-principles geophysics calculations. While density functional theory (DFT) is successful in reproducing experimental observations at Earth's core conditions, its predictions for the mantle remain unsatisfactory. The discrepancy is believed to originate from electronic correlation effects that are lacking in DFT, since the localized character of the iron $d$-electrons becomes more important at lower pressures. In this work, we explored a computationally efficient approach that corrects DFT by capturing most of the missing correlations generated by the iron $d$-electrons: the union of ",
+      "url": "http://arxiv.org/abs/2612.11562v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "Neutron star mergers are established gravitational-wave sources and progenitors of short-duration gamma-ray bursts (GRBs). As the GRB jet propagates through the merger ejecta, it deposits energy into the surrounding material, inflating a hot cocoon. Unlike the narrowly collimated jet, cocoon cooling emission is visible over a much wider range of viewing angles, offering a promising early electromagnetic counterpart to gravitational-wave events, especially for off-axis observers. Here we report the detection of an unusually short ($\\sim$20-second) soft X-ray transient by Einstein Probe (EP), EP251021b, accompanying a weak, untriggered GRB. The transient is well outside the stellar body of the",
+      "url": "http://arxiv.org/abs/2612.11510v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "Resolved gamma-ray burst (GRB) afterglows constrain blast-wave dynamics independently of the flux normalization, but a change in image expansion need not imply a change in energy. Here, we formulate this inverse problem as a lower bound on the forward-shock energy exponent, taking into account viable ambient density gradients, comparison-phase radiative losses, and image-profile drift. Within spherical similarity phases the bound is sharp; a network of density constraints permits information from nonadjacent phases, including an independently identified Newtonian asymptote, to constrain an early relativistic phase. Absolute density intervals and simultaneous slope uncertainties enter through",
+      "url": "http://arxiv.org/abs/2612.11485v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Small-scale fluctuation dynamos in the stratified and dilute intracluster medium",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "A small-scale fluctuation dynamo is a promising mechanism to explain the current magnetisation of galaxy clusters. The intracluster medium (ICM) is both stratified and dilute: observable turbulent flows are biased with respect to the global direction of gravity, while heat and momentum transport occurs only along the local direction of the magnetic field (Braginskii). Recent studies have independently focused on the impact of each process - stable entropy stratification, Braginskii heat transport, and Braginskii viscosity - on dynamos. We extend these results by carrying out a joint parameter analysis of the interplay between these different ICM anisotropies. We present high-resolution simul",
+      "url": "http://arxiv.org/abs/2612.11395v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Precessing thermal jets dilute scattered light in SS 433: IXPE upper limits on core polarisation",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "SS 433 is a microquasar with precessing jets, and the Imaging X-ray Polarimetry Explorer (IXPE) has detected strongly polarised synchrotron X-rays from its eastern lobe. The X-rays from the core, where the jets are launched, could instead be unpolarised thermal emission from the jets, or polarised light from a hidden central engine scattered by a funnel in the wind. We report the first search for X-ray polarisation from the core, using 387 ks of IXPE data with NuSTAR and Swift spectra. A pointing error shifts the IXPE image by 17 arcsec and gives an artificial polarisation of 19 per cent in a small region at the catalogue position, which centred regions avoid. The core is not polarised: the ",
+      "url": "http://arxiv.org/abs/2612.11293v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Enhanced dynamical modeling of low-energy science orbits in the Saturnian multi-moon system",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "This work develops low-energy trajectories for exploring Saturn's five Inner Large Moons, bridging the gap between simplified three-body models and high-fidelity ephemeris dynamics. Trajectories computed in a planet-moon Circular Restricted Three-Body Problem (CR3BP) can deviate substantially when propagated in an N-body model. To reduce these deviations and the potential need for corrective maneuvers, the study introduces an intermediate dynamical model. Starting from solutions in J2-perturbed CR3BPs, the analysis examines sensitivity to lunar orbital eccentricity and the gravitational influence of additional bodies. Variations in the distance between Saturn and each moon, driven by orbital",
+      "url": "http://arxiv.org/abs/2612.11278v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Bright stars and icy mirrors redden Gaia DR4 asteroid spectra",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "The fourth data release (DR4) of the European Space Agency's Gaia mission provides average reflectance spectra of 100,608 asteroids. As in DR3, these spectra are reddened compared with ground-based surveys, which affects their mineralogical and taxonomic interpretation. By analysing the raw epoch spectra, also released in DR4, we identify two causes. First, the DR4 mean solar analogue is built from four bright stars (G<8), whose flux Gaia underestimates beyond 850nm. Combining Gaia and Hubble Space Telescope spectra of faint solar-type stars with a space-based solar spectrum, we measure directly how the stars differ from the Sun, and confirm this bias of the analogue: it is accurate for fain",
+      "url": "http://arxiv.org/abs/2612.11155v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "A wideband pulse-broadening--dispersion-measure relation for 39 southern pulsars from 704 to 4032 MHz",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "Relations between pulse broadening and dispersion measure (DM) are used to forecast interstellar scattering in planning pulsar surveys and in interpreting the scattering of fast radio bursts. Given these relations are usually fitted to measurements compiled from many telescopes and methods, it is unclear what fraction reflects line-of-sight variation, and what fraction reflects the heterogeneity of the input. We aim to measure the interstellar pulse-broadening time $τ$ with one fit across 704 to 4032 MHz, leaving its frequency index free. For 39 pulsars of the Pulsar Radio Emission Statistics survey, observed with the Murriyang/Parkes Ultra-Wideband Low receiver, we jointly fit one intrinsic",
+      "url": "http://arxiv.org/abs/2612.11090v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "RockCube: A meter-scale natural observatory for ultra-high-energy neutrinos with billion-year exposure",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "Minerals can preserve damage from nuclear recoils over geological timescales. Previous paleo-detector studies have explored using these records to search for dark matter and reconstruct past atmospheric neutrino fluxes. We introduce RockCube, a new paleo-detector concept for identifying individual cosmic electron-antineutrino interactions in ancient rocks. Its defining idea is to use the spatial correlation among nuclear recoils from a single Glashow resonance shower as the event signature. In simulations using halite as a benchmark, these recoils form an elongated distribution concentrated near the shower axis. The recoil pattern provides a basis for experimental tests of whether preserved ",
+      "url": "http://arxiv.org/abs/2612.11083v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Impact chronology of leftover planetesimals II",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "This work attempts to quantify the fraction of planetesimals remaining (survival function) for different initial conditions of planetesimals left over from terrestrial planet formation and tie the timescale to physical aspects of the inner solar system. I ran dynamical simulations for up to 2 billion years using leftover planetesimals from the grand tack, depleted disc, and implantation models of terrestrial planet formation. I also ran additional simulations for configurations of the inner solar system with fewer planets to understand planetesimal removal mechanisms and their time scales. Most dynamical setups require two terms, suggesting that there are two scattering agents with different",
+      "url": "http://arxiv.org/abs/2612.11076v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Black Hole Spins from Ringdown Gravitational Waves",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-07",
+      "summary": "Black hole spins are imprinted on the ringdown gravitational waves produced by the remnant in a black hole merger. The frequencies and damping rates of the ringdown waves encode properties of the remnant black hole, while their amplitudes and phases can carry traces of the binary components. I review the basic theory and practice behind these observations, followed by some salient results from exceptional LIGO-Virgo-KAGRA events GW150914, GW190521, GW231123, and GW250114. I compare analysis methods and published spin measurements, emphasizing their dependence on mode identification, analysis start time, and modeling assumptions. GW150914 and GW250114 yield remnant spins broadly consistent wi",
+      "url": "http://arxiv.org/abs/2612.11045v1",
       "image": "",
       "type": "research"
     },
@@ -438,166 +598,6 @@
       "publishedAt": "2026-12-03",
       "summary": "Oxygen fugacity is a key controlling parameter in rocky bodies (Solar system planets and moons, and exoplanets), as it describes the oxidation state of their mantles and how this is chemically expressed as secondary or hybrid atmospheres. Yet, several fundamental aspects of its theoretical behavior have received insufficient attention in the exoplanet literature, which we elucidate using a toy model consisting only of iron and oxygen. Our toy model has two components: a structure model (for computing temperatures and pressures across the rocky body) and a thermodynamic model. Generally, temperature and pressure gradients exist across a mantle. Since the partitioning of oxygen between ferrous",
       "url": "http://arxiv.org/abs/2612.06151v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Do the Hardest Fermi-LAT Photons from Flat Spectrum Radio Quasars Follow Their GeV Flares?",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "Fermi Large Area Telescope (LAT) photons above 100 GeV from flat spectrum radio quasars (FSRQs) arrive both during flares and during quiescence, and a recent search finds about half of them in flares. Such a fraction needs a reference value. For 27 FSRQs from the fourth catalog of hard Fermi-LAT sources (4FHL), we compare the arrival times of 2191 photons above 20 GeV with flare states defined in advance from the 0.1-100 GeV light curves. If the hard-photon rate were proportional to the GeV photon flux, flares would contain 1276 photons; we observe 1421 (ratio 1.11; 95% interval 1.01-1.19 from a bootstrap over sources). End-to-end simulations show that the way faint light-curve bins are meas",
-      "url": "http://arxiv.org/abs/2612.06150v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Polarimetric VLBI constraints on the magnetic field in the inner jet of the Seyfert galaxy 3C 120",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "We present quasi-simultaneous multi-frequency VLBI polarimetric observations of the inner jet of the AGN 3C 120, obtained with the VLBA and Effelsberg at 12, 15, 24, and 43 GHz, and with the GMVA at 86 GHz. After aligning the images using optically thin jet features, we measure the frequency-dependent shift of the apparent jet origin (VLBI core) and find that the core position follows $r_{\\rm core}\\proptoν^{-1/k_r}$ with $k_r = 0.94\\pm0.16$, consistent with a conical, synchrotron self-absorbed jet close to equipartition. From the core-shift measurements, we infer a magnetic field strength of $0.17-0.25$ G at a projected distance of 1 pc from the jet apex. Using the aligned five-frequency dat",
-      "url": "http://arxiv.org/abs/2612.06140v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Are Long Gamma-Ray Burst Jets Launched by MADs?",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "The exact launching mechanism of ultra-relativistic jets in gamma-ray bursts (GRBs) remains unclear. In the collapsar scenario, recent numerical simulations favour the Blandford--Znajek mechanism operating in magnetically arrested discs (MADs). Using time-dependent accretion histories derived from MESA progenitors, the coupled evolution of the accretion disc, black hole (BH) mass and spin, and magnetic flux at the event horizon is followed within a semi-analytical framework. It is shown that MAD-driven jets can reproduce the observed distribution of long GRBs over a wide range of durations ($0.2\\,{\\rm s}\\lesssim T_{90,z}\\lesssim250\\,{\\rm s}$) and energetics ($10^{50}\\lesssim E_{γ,\\rm iso}({\\",
-      "url": "http://arxiv.org/abs/2612.06119v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Delving into the depths of NGC 3783 with XRISM: VII. Probing the Inner Broad-Line Region with Fe K$α$ Reverberation",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "We investigate the broad-line region (BLR) associated Fe K$α$ emission in NGC 3783 using a 10-day XRISM/Resolve observation obtained in July 2024. The high spectral resolution of Resolve allows the Fe K$α$ complex to be decomposed into narrow, intermediate-width, and broad components, associated with distant circumnuclear material/torus, the BLR, and the inner accretion disc, respectively. We divide the XRISM/Xtend light curve into 19 time-resolved spectra and find $\\sim15\\%$ variability in the BLR Fe K$α$ component. Cross-correlation with the combined 0.3-10 keV SWIFT and XRISM light curves yields a time lag $τ_{\\rm ICCF}=1.9^{+0.3}_{-0.2}$ light-days by PYCCF, corresponding to $1150^{+220}",
-      "url": "http://arxiv.org/abs/2612.06095v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "GRB 110213A: Connecting Prompt Pulses and Chromatic Afterglow Evolution through the Two-Jet Model",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "Multiple discrete pulses in the prompt phase of gamma-ray bursts (GRBs) may reflect successive relativistic outflows launched by the central engine. GRB~110213A exhibits two prompt pulses and a chromatic afterglow, with two optical bumps bracketing a single broad X-ray peak. The difficulty of explaining this behavior within a single forward-shock framework motivates us to explore whether the two pulses are linked to distinct afterglow components. Pulse-resolved spectral analysis shows that the first pulse has a higher spectral peak energy than the second, although its isotropic-equivalent gamma-ray energy is only approximately one-seventh that of the latter. We first examine a shell-interact",
-      "url": "http://arxiv.org/abs/2612.06027v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "How Uncertain is $H_0$?: A blinded estimate from the Type Ia supernova distance ladder and consistency with the standard cosmological model",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "The luminosity of Type Ia supernovae (SNe Ia), anchored by primary distance indicators in host galaxies, is critical to the measurement of the Hubble Constant ($H_0$). Measuring $H_0$ and the corresponding uncertainty is crucial, given the persistent discrepancy between several direct late-Universe measurements and the value inferred from early-Universe measurements assuming the $Λ$CDM model. We analyse multiple model frameworks, photometric calibrations, dust maps, peculiar velocity models and samples in a self-consistent framework, blinded at the TRGB and cosmology level, to assess how each choice shapes the inferred $H_0$. We calibrate a sample of 153 SNe in the nearby Hubble flow with 27",
-      "url": "http://arxiv.org/abs/2612.05932v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Shock Breakout from Compact Circumstellar Material in EP260321a/SN 2026gzf: A Unified Modeling of the X-ray and Early Optical Emission",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "The extragalactic fast X-ray transient EP260321a displays prompt thermal X-ray emission lasting $\\sim 10^3$ s and is followed by the supernova SN~2026gzf, suggesting a supernova shock breakout (SBO) origin. However, it should be noted that a prominent blue optical excess appears during the first day, between the X-ray emission and the rise of the supernova, which has not yet been explained satisfactorily. In this work, we construct an elaborate semi-analytical model that follows the dynamical evolution of the forward shock breaking out from a compact circumstellar material (CSM) shell and the reverse shock propagating inside the ejecta, together with the subsequent cooling of the shocked mat",
-      "url": "http://arxiv.org/abs/2612.05918v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A Pulsar Halo Candidate around PSR J2006+3102 Observed with LHAASO",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "We present observations of the extended gamma-ray source 1LHAASO J2005+3050 based on more than three years of data from the Large High Altitude Air Shower Observatory (LHAASO). The source is detected at TS $> 130$, corresponding to a statistical significance greater than $10σ$. Morphological fits with a Gaussian model yield extensions of $0.307^\\circ \\pm 0.032^\\circ$ in the approximately 1--20~TeV band and $0.171^\\circ \\pm 0.066^\\circ$ above 20~TeV, suggesting an energy-dependent morphology. These observations support the interpretation of 1LHAASO J2005+3050 as a pulsar halo candidate powered by the middle-aged gamma-ray pulsar PSR J2006+3102. No extended GeV counterpart or X-ray counterpart",
-      "url": "http://arxiv.org/abs/2612.05895v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Elastic energy and torsional oscillations in strongly magnetized neutron star crusts with superheavy nuclei",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "Superheavy nuclei (SHN) may form a layer near neutron drip in a strongly magnetized neutron star. How much of the outer crust elastic energy capacity resides in this layer, and how does the resulting rigidity profile affect torsional oscillations? Using liquid drop nuclear masses and Landau quantized electron states, we calculate equilibrium sequences with SHN composition (SHN-full) and without it (No-SHN). We apply the same Coulomb crystal elastic law to both sequences and solve for purely elastic torsional modes confined to the outer crust. We find that an SHN layer leads to a substantial elastic energy storage and torsional frequency enhancement. For a 1.4M neutron star of radius 12km at ",
-      "url": "http://arxiv.org/abs/2612.05690v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Composition and physical properties of 289P/Blanpain from 2024 Phoenicid meteor shower observations",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "The Jupiter-family comet 289P/Blanpain, parent body of the episodic Phoenicid meteor shower, is a candidate target of Japan's next-generation small-body sample return mission. The comet is nearly dormant, so Phoenicid meteors are currently the only direct probe of the material it shed. We characterize the activity, radiants, and orbits of the 2024 return of the shower and present the first spectra of Phoenicid meteors. Slitless video spectrographs were operated at two sites in Japan, and 92 Phoenicid orbits triangulated by the SonotaCo, CAMS, and Global Meteor Network were analyzed. Line intensities were measured by fitting the full Na I, Mg I, and Fe I multiplets with a baseline, after alig",
-      "url": "http://arxiv.org/abs/2612.05655v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-02",
-      "summary": "The most active repeating fast radio bursts (FRBs) show no spin period, burst energies rarely exceed 10^42 erg, and some sources lie far from star formation. We trace all three to a QCD magnetar: the hybrid star left when a massive neutron star's core converts to quark matter, up to tens of millions of years after birth. Classical magnetars get their field when the neutron star forms, in a supernova or a merger; here an isolated neutron star gains one long after its birth, when its core converts to a ferromagnetic quark phase. That core has a ~10^17 G field and holds ~10^49 erg, shed as magnetic bubbles. These surface in the polar cap with radii near 15 cm, and a group ringing together yield",
-      "url": "http://arxiv.org/abs/2612.04749v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "The distribution of mass-density-gradients in compressible magnetohydrodynamic turbulence: implications for refraction in laboratory and astrophysical plasmas",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-02",
-      "summary": "Electron-density gradients produce refractive-index gradients in laboratory and astrophysical plasmas, influencing light propagation and potentially producing extreme scattering events (ESEs). We derive a three-parameter analytical model for the one-point probability density functions (PDFs) of mass-density gradients in isothermal magnetohydrodynamic turbulence. Spatially varying compression and stretching in the exact evolution equation for $\\nabla\\logρ$ motivate a Fokker--Planck model with linear drift and quadratic diffusion. We transform its stationary conditional PDF and integrate over a Gaussian log-density distribution to obtain PDFs and moments of $\\nablaρ$. We calibrate the model us",
-      "url": "http://arxiv.org/abs/2612.04732v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "You can teach an old limb darkening law new tricks: Development of a modified four-parameter intensity profile with guaranteed physical validity and efficient sampling",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-02",
-      "summary": "Models of exoplanet transits depend significantly on the stellar intensity profile. While stellar models can predict the intensity profile as a function of wavelength and angle, common practice involves using these models to inform a Bayesian prior and fitting for the exact values of limb darkening coefficients alongside other parameters of interest. Sampling limb darkening coefficients randomly will frequently produce non-physical intensity profiles, however, and discarding the invalid samples leads to low sampling efficiency with MCMC. We develop an intensity profile similar in form to that of Claret (2000) that meets all three conditions for a physical intensity profile given by Kipping (",
-      "url": "http://arxiv.org/abs/2612.04659v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Gaia Data Release 4: Dynamical and physical properties of small bodies from epoch astrometry",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-02",
-      "summary": "Context: Gaia DR4 includes all Solar System observations collected by the Gaia mission during the nominal operations (5.5 years). Compared with previous releases, data processing has been modified to better match the requirement of this specific category of objects, by taking into account their motion on the focal plane. Aims: Our goals are (i) to illustrate the general properties and validate them with external data sets and (ii) to provide several examples of applications, to test their performance on several object categories. We also study the signature of physical properties on the astrometry (possible presence of satellites, photocenter offset, {perturbations due to mutual close encoun",
-      "url": "http://arxiv.org/abs/2612.04628v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A Comprehensive Early-Time Study of the Nearby Tidal Disruption Event 2025aarm",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-01",
-      "summary": "We present multi-wavelength observations from ultraviolet (UV) to near-infrared (NIR) of the nearby tidal disruption event (TDE) 2025aarm at 59 Mpc. We perform a comprehensive analysis to test whether its UV/optical emission is reprocessed by an optically thick outflow or powered by shocks. Broad H and He emission in the optical and NIR spectra confirms a TDE-H+He classification, and astrometry from Dark Energy Camera images places it within 33 pc of the nucleus of its early-type host galaxy. The black-hole mass inferred from light-curve modeling, $\\log(M_{\\rm BH}/M_\\odot)=6.72^{+0.12}_{-0.14}$, agrees with that from the bulge stellar velocity dispersion, $\\log(M_{\\rm BH}/M_\\odot)=7.05\\pm0.2",
-      "url": "http://arxiv.org/abs/2612.02412v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Measuring the flavor composition of high-energy astrophysical neutrino sources",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-01",
-      "summary": "The flavor composition of TeV-PeV astrophysical neutrinos reveals how their sources make them: in pion decays, in pion decays whose muons lose their energy in strong magnetic fields before decaying (muon damping), or in neutron decays. So far, it has been measured only in the diffuse flux, an average over sources of unknown kinds, numbers, and redshifts. We present the first detailed forecast of this measurement for individual sources, steady or flaring, by IceCube and seven telescopes under construction or planned. The difficulty lies in showers, made mostly by $ν_e$ and $ν_τ$: they are few and, with poorly measured directions, outnumbered by atmospheric background. Once complete, IceCube, ",
-      "url": "http://arxiv.org/abs/2612.02406v1",
       "image": "",
       "type": "research"
     }
