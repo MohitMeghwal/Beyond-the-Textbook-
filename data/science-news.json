@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T14:59:39.972814+00:00",
+  "lastUpdated": "2026-12-10T16:56:51.522481+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -92,6 +92,16 @@
       "type": "research"
     },
     {
+      "title": "Digital Cognitive Behavioural Therapy for Insomnia in Fibromyalgia: A Randomized Controlled Trial.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Jan",
+      "summary": "digital cognitive behavioural therapy for insomnia in fibromyalgia a randomized controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164652/",
+      "image": "",
+      "type": "research"
+    },
+    {
       "title": "Variants in interferon λ are associated with infantile-onset inflammatory bowel disease.",
       "category": "Medical Research",
       "source": "PubMed",
@@ -138,6 +148,156 @@
       "publishedAt": "2027 Aug 1",
       "summary": "clinicalage a framework for modelling ageing trajectories from longitudinal electronic health records in the uk a model development and validation study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43020745/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "An Excess of Gaia Giant Planets in Systems of Small Inner Planets",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "Do the conditions that favor the formation of giant planets also promote the formation of small, close-in planets? We investigated this question using time-series astrometry from Gaia DR4, by searching for outer giant planets around $290$ K-type stars with small transiting planets (or candidates) from TESS, and $2900$ carefully matched control stars. We detected outer giant planet candidates around $2.4$% of the TESS targets and $0.9$% of the control stars, with masses mainly between $1$ and $15 M_\\mathrm{J}$ and orbital separations between $1$ and $4$ AU. The results imply an enhancement in the occurrence of outer giants around stars with small inner planets, $P(\\mathrm{OG} | \\mathrm{ISP})/",
+      "url": "http://arxiv.org/abs/2612.15481v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "We present a general method to compute supernova cooling bounds on particles pair-produced from a thermal background, by solving the stationary Boltzmann equation from free streaming to trapping. We apply it to neutrinophilic dark fermions coupled through a $Z'$ vector mediator. For light mediators, dark fermions escape ballistically at the couplings that set the cooling bounds, so no blackbody approximation can be made, and the bounds are stronger than previous ones by up to an order of magnitude. For intermediate mediator masses, dark fermions of each energy decouple from their own surface with partners that are out of local equilibrium, and the bounds are weaker than previous ones by up t",
+      "url": "http://arxiv.org/abs/2612.15469v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "The environment and nature of MWC 656 in Gaia DR4",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "During an investigation of the nature of the X-ray-emitting post-interaction Be binary MWC 656, we serendipitously identified a candidate tertiary star at an angular separation of $\\approx$18 arcsec with very similar parallax as well as proper-motion magnitude and direction. Spectroscopic follow-up classifies this as a likely A0V star with a spectroscopic distance and mean radial velocity compatible with MWC 656. The catalogue parallaxes differ by $2.6σ$, but calibration against a sample of known visual binaries shows this tolerance to be within astrometric systematic uncertainties. Field densities give a chance-alignment probability of up to $9\\times10^{-5}$ for a similarly bright astrometr",
+      "url": "http://arxiv.org/abs/2612.15447v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Nearly coplanar orbits of giant planets with periods between one month and a century, from Gaia DR4 and Hipparcos",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "Mutual inclination--the angle between the orbital planes of planets--is a key diagnostic of the architecture and dynamical history of multi-planet systems, but remained so far largely unknown for systems hosting multiple long-period giant planets. Transits and radial velocities are not well suited to measure mutual inclinations. \\emph{Gaia} Data Release 4 (DR4) provided epoch astrometry across the entire sky, enabling three-dimensional orbit characterization. Many of the brightest and nearest known multi-outer giant planet systems have already been extensively monitored with radial velocities, making them prime targets for joint Gaia+RV orbit investigation. Adding \\emph{Hipparcos} astrometry",
+      "url": "http://arxiv.org/abs/2612.15394v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Proceedings: Fast optical transients from non-explosive white-dwarf mergers",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "Following a double white dwarf (DWD) non-explosive merger, there are three possible post-merger central remnants: 1) a stable sub-Chandrasekhar WD; 2) a rapidly rotating super-Chandrasekhar WD; 3) a neutron star (NS). We here focus on the latter case. Even if non-explosive, matter is ejected during the final merger phase, producing a post-merger transient powered by cooling and energy injected from the central newborn NS via magnetic dipole radiation, which depends on the dipole factor $D = B_d^2/P_0^4$, with $B_d$ and $P_0$ being the surface magnetic field strength and initial rotation period. Observations of these transients will provide direct evidence of non-explosive DWD mergers, charac",
+      "url": "http://arxiv.org/abs/2612.15323v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "The impact of detector design on inspiral tests of general relativity with Cosmic Explorer and Einstein Telescope",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "Next-generation (XG) gravitational-wave (GW) observatories, such as Cosmic Explorer (CE) and the Einstein Telescope (ET), will enable precision tests of general relativity with high signal-to-noise ratio observations. We forecast constraints on parametrized post-Newtonian (PN) inspiral-phase deviations across different detector networks, systematically assessing the impact of CE mirror coatings, circulating optical power, and low-frequency sensitivity at different PN orders. We implement deviations at arbitrary PN order in the IMRPhenomD and IMRPhenomHM waveform models within gwfast, and perform Fisher-matrix forecasts for a one-year binary black hole catalog informed by LIGO-Virgo-KAGRA obs",
+      "url": "http://arxiv.org/abs/2612.15317v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Mapping Compact Stars Through Dimensionality Reduction and Clustering",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "In previous work, we demonstrated that supervised machine-learning methods can distinguish hadronic and quark-star configurations with high accuracy. Here, we investigate whether this distinction can also be recovered through clustering by exploiting the geometric structure of compact-star parameter space. We analyze 37528 stellar configurations generated from 3991 equations of state (EoSs), described by five features: mass, radius, the logarithm of the tidal deformability, the tidal Love number, and central pressure. We compare clustering in the original feature space with clustering after dimensionality reduction using principal component analysis (PCA), Isomap, UMAP, and PaCMAP. A systema",
+      "url": "http://arxiv.org/abs/2612.15243v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Sub-Solar $^{12}$CO/$^{13}$CO ratio detected in the atmosphere of YSES 1 b with GRAVITY at VLTI",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "Chemistry has the potential to unravel the diversity of exoplanets by linking their observed compositions to the physical and chemical conditions under which they formed and evolved within protoplanetary disks. Recent detections of rare isotopologs in exoplanetary atmospheres offer a new diagnostic that has long been used to study the physical and chemical evolution of star-forming regions. We used the GRAVITY instrument with the four 8.2 m telescopes of the Very Large Telescope Interferometer to observe the K-band spectrum of YSES 1 b with high resolution (R= 4000). We characterized the atmosphere of YSES 1 b using the Pyrat Bay retrieval framework, which employs Bayesian nested sampling to",
+      "url": "http://arxiv.org/abs/2612.15195v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "A paucity of low-mass black holes in Gaia DR4 binaries",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "How massive stars form black holes at the end of their lives remains an open question in stellar astrophysics. Measuring the mass function of black holes can provide important insights into this issue. In particular, observationally determining to what extent neutron stars and black holes are separated by a mass gap would place strong constraints on models of core-collapse supernova. A preliminary mass gap between neutron stars and black holes, from 2.5 to 5 solar masses, has emerged from X-ray binary studies, while gravitational-wave observations reveal one object that might populate this gap. Here we use astrometric and spectroscopic orbits from the Gaia Data Release 4 to trace the mass sp",
+      "url": "http://arxiv.org/abs/2612.15148v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Pulsars associated with LHAASO sources",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "The first LHAASO catalog revealed 90 $γ$-ray sources emitting in the multi-TeV domain, with more than half detected above 100 TeV. The origin of these ultra-high-energy emitters remains largely unknown. However, a simple spatial inspection of their surroundings often reveals the presence of one or more pulsars. From a theoretical standpoint, highly energetic pulsars are capable of powering most of the sources detected at PeV energies to date, raising the possibility that pulsars may account for a large fraction (if not all) of the Galactic ultra-high-energy $γ$-ray population. In this work, we test this scenario through a comprehensive statistical investigation of the counterparts of multi-T",
+      "url": "http://arxiv.org/abs/2612.15056v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Storms are Brewing in Orion: The First Near-Infrared Catalog of Flaring Substellar Objects in the Orion Nebula Cluster",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "The JWST/NIRCam time-series program GO #8155 monitored over a hundred young substellar worlds in the Orion Nebula Cluster ($1-3$ Myr). In our subsequent analysis, we found many forms of variability expected at these young ages; however, we did not anticipate the detection of flare candidates extending into the planetary-mass regime. In just 36 hr of observations, we identify 13 short-duration flare candidates on 11 sources spanning the planetary-mass ($9.3^{+3.8}_{-2.7} M_\\mathrm{J}$) to low-mass stellar ($81.5^{+18.0}_{-53.3} M_\\mathrm{J}$) regime. We detect brightening events ranging from about $0.6-10$% and fit a suite of flare models, deriving amplitudes of $0.006-0.105$ mag, equivalent ",
+      "url": "http://arxiv.org/abs/2612.15026v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Nuclear X-ray--Balmer coupling and parsec-scale radio decoupling in local little red dot analogs",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "Little red dots (LRDs) discovered by the James Webb Space Telescope may trace early black hole growth shrouded by dense gas, yet most remain undetected in X-rays and radio. Using 44 local analogs, nine with pointed X-ray observations, we probe nuclear gas and outflows from the $10^{-5}$ pc corona and $10^{-2}$ pc broad-line region (BLR) to $>1$ pc radio plasma. Across seven analogs with broad-line Balmer decrement constraints, rest-frame 2--10 keV output relative to expectation drops from a 0.33 dex excess to a $\\ge 2.28$ dex deficit as the decrement rises, matching the Balmer-break trend. Radio efficiency shows no monotonic trend with Balmer diagnostics or X-ray weakness. Instead, the moder",
+      "url": "http://arxiv.org/abs/2612.15003v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "3D Model Spectra of White Dwarfs Accreting Planetary Debris",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "Metal-polluted white dwarf atmospheres enable the inference of the bulk chemical composition of rocky exoplanetary debris. However, current studies using one dimensional (1D) model atmospheres based on the mixing-length theory may not accurately reproduce the detailed line profiles of accreted metals, due to their simplified treatment of convection. In this work, we present the first investigation of metal line formation in these atmospheres using three dimensional (3D) radiation-hydrodynamics simulations with CO5BOLD. We model two hydrogen-atmosphere white dwarfs: G29-38 and GD 56, and one helium-atmosphere white dwarf: GD 424, all with convective atmospheres and effective temperatures rang",
+      "url": "http://arxiv.org/abs/2612.14858v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "On the distances to the Galactic shell-like supernova remnants",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "Determining distances to Galactic supernova remnants (SNRs) is a highly demanding task, principally because radio astronomy techniques remain the main observational tool for exploring these objects. When an SNR is detected solely in the radio regime, the available distance determination methods carry high uncertainties. Consequently, this paper reviews distance determination methods for Galactic SNRs, expanding beyond radio-based techniques to incorporate multi-wavelength approaches. Additionally, we discuss the spatial distribution of shell-like SNRs throughout the entire Galaxy and provide a detailed analysis of how various selection effects influence the completeness of the Galactic SNR s",
+      "url": "http://arxiv.org/abs/2612.14798v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Iceline Enrichment and Shadow-Induced Cold Traps in Jupiter's Circumplanetary Disk",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-09",
+      "summary": "The Galilean satellites pronounced radial gradient in water content, from the nearly dry Io to the ice-rich Ganymede and Callisto, is widely thought to reflect primordial variations in the distribution of volatiles within Jupiter's circumplanetary disk (CPD). We investigate how volatile transport and disk self-shadowing shape the radial distribution of solids in Jupiter's CPD, and assess their implications for the formation and composition of the Galilean satellites. We couple a volatile transport model, accounting for the sublimation and condensation of the major volatile species, to a two-dimensional, time-dependent CPD model that incorporates viscous evolution, disk depletion, and irradia",
+      "url": "http://arxiv.org/abs/2612.14767v1",
       "image": "",
       "type": "research"
     },
@@ -438,166 +598,6 @@
       "publishedAt": "2026-12-07",
       "summary": "Black hole spins are imprinted on the ringdown gravitational waves produced by the remnant in a black hole merger. The frequencies and damping rates of the ringdown waves encode properties of the remnant black hole, while their amplitudes and phases can carry traces of the binary components. I review the basic theory and practice behind these observations, followed by some salient results from exceptional LIGO-Virgo-KAGRA events GW150914, GW190521, GW231123, and GW250114. I compare analysis methods and published spin measurements, emphasizing their dependence on mode identification, analysis start time, and modeling assumptions. GW150914 and GW250114 yield remnant spins broadly consistent wi",
       "url": "http://arxiv.org/abs/2612.11045v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Rapid solidification of the mushy magma ocean traps water in the mantle and suppresses chemical fractionation",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "The solidification of a magma ocean often marks the final stage of planetary accretion, during which volatiles may outgas and the mantle chemically fractionate. In this study, a 1-D thermochemical model of a coupled atmosphere-magma ocean system is presented, with Gibbs energy minimization self-consistently providing the melt fraction, superadiabaticity, and melt-solid density contrast at every time step. The results highlight gravitational instability within the growing mushy layer as the leading heat transport mechanism, which solidifies the mantle faster than residual melt can percolate out, while vigorous mixing erases the compositional fractionation caused by melt transport. Water thus ",
-      "url": "http://arxiv.org/abs/2612.07971v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "JWST/MIRI coronagraph discovers an inner belt in the HD 181327 system",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "Debris disks trace the evolution of planetary systems and their architectures, in which the dynamical influence of planets can produce cavities and multiple belts. While most debris disks are observed at visible, near-IR and submillimeter wavelengths, the JWST now allows high-contrast imaging in the mid-IR providing new insights into these systems with potentially better sensitivity to cool planets. In this paper, we present new coronagraphic observations of HD 181327 obtained with the MIRI onboard the JWST. Our aim is to characterize the morphology of the inner regions of the debris disk by constraining its geometry and its brightness, and to search for potential planets that would explain ",
-      "url": "http://arxiv.org/abs/2612.07962v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Gaia DR4 excludes co-periodic companions as the cause of red-giant long secondary periods",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "Roughly one-third of luminous red giants exhibit slow brightness and radial-velocity cycles termed long secondary periods (LSPs), debated for decades between orbiting dusty companions and intrinsic stellar oscillations. Indirect Gaia summary-astrometry studies stalled because companions near the hydrogen-burning limit hide below goodness-of-fit cuts while bright spectroscopic samples suffer systematics. Here we combine native Gaia Data Release 4 epoch astrometry, spectroscopy, and three-band photometry to rule out co-periodic companions ($\\ge 0.08\\,M_\\odot$) across $\\gtrsim95\\%$ of local LSP giants ($\\lesssim 1\\,\\mathrm{kpc}$). Across nearly 300 clean unsaturated giants, verified against all",
-      "url": "http://arxiv.org/abs/2612.07955v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Odd-Order Nonlinear Overtone Resonances in Black Hole Ringdown",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "Nonlinear products of quasinormal modes of one family can land on its overtones only at odd order, because Kerr damping rates are nearly proportional to half-integers; even orders fall between overtones. The dominant mode's cubic product lies 0.05 linewidths from its first overtone at spin 0.7 and hides in it. A complete third-order Kerr calculation gives it a tenth of the overtone's amplitude in a remnant like GW250114's, and fits absorb it as a 0.2% shift of the overtone frequency. Toward extremality, near-horizon conformal symmetry cancels the leading resonant response. Where no overtone hides the nonlinearity, numerical relativity confirms third-order perturbation theory: the (6,6) harmo",
-      "url": "http://arxiv.org/abs/2612.07949v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Mutual Orbital Inclinations between Cold Jupiters and Inner Super-Earths from Gaia DR4",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "We study 13 systems with short-period transiting super-Earths ($R_{\\rm p}<4\\,R_\\oplus$, $P_{\\rm in}<30\\,\\mathrm{days}$) and outer companions ($P_{\\rm out}=1.4$-$6.3\\,\\mathrm{yr}$) reported in Gaia Data Release 4, at least 10 of which are likely giant planets based on estimated masses $<13\\,M_\\mathrm{Jup}$. Gaia astrometry constrains each outer-orbit inclination, allowing us to infer the distribution of mutual inclinations between the outer and nearly edge-on inner orbits. We model this distribution with a von Mises-Fisher distribution with a characteristic width $σ$, accounting for projection effects and measurement uncertainties. From the full sample of 13 systems, we infer a population wid",
-      "url": "http://arxiv.org/abs/2612.07913v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Limits on Wino and Quintuplet Dark Matter with VERITAS Observations of Dwarf Spheroidal Galaxies",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "We constrain two possible extensions of the Standard Model that provide weakly-interacting massive particle (WIMP) dark matter (DM) by means of a single electroweak multiplet. One case is the SU(2)$_L$ triplet fermion, or wino; the other is an SU(2)$_L$ quintuplet. We utilize their complete annihilation spectra to gamma rays, incorporating both line and continuum emission. These contributions are determined via effective field theory calculations that perform resummation at the next-to-leading log (NLL) level. We use the dwarf spheroidal galaxy (dSph) dataset from the Very Energetic Radiation Imaging Telescope Array System (VERITAS) to probe these two promising scenarios. Firstly, we search ",
-      "url": "http://arxiv.org/abs/2612.07892v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Solivagant Planets with Moons as Interstellar Vessels of Life",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "Theory and observations suggest that a large number of solivagant (free-floating) planets roam the Galaxy without being gravitationally attached to any host star. Planets detached through stellar mass loss or ejected by more massive peers can retain gravitationally bound moons. It is shown in this study that the tidal dissipation of orbital and librational energy in such a moon can keep a layer of liquid water warm beneath an insulating ice crust, with no input from stellar radiation. The two principal sources of this energy are quantified: the circularization of the moon's eccentric orbit and the despinning of the planet's rapid primordial rotation. The heat fluxes are comparable to those t",
-      "url": "http://arxiv.org/abs/2612.07878v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Global JWST Observations of Europa's CO$_2$ Reveal Widespread Association with Chaos Terrain and a Trailing Hemisphere Depletion",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "For over two decades Europa has been known to host trapped CO$_2$ on its surface, yet the origin and physical state of this CO$_2$ have remained elusive. Recent JWST observations of Europa's leading hemisphere showed that its CO$_2$ is associated with the Tara Regio chaos region, potentially reflecting an internal carbon source, and that the $^{12}$CO$_2$ $ν_3$ asymmetric stretch band exhibits a complex double-peaked structure. Here, we present the first full-surface observations of Europa's CO$_2$ from JWST NIRSpec. In support of an endogenic interpretation for Europa's CO$_2$, we find a spatial association between the strength of the $^{12}$CO$_2$ absorption and low-latitude disrupted chao",
-      "url": "http://arxiv.org/abs/2612.07876v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Photon-sphere circumference bounds black-hole orbital periods",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "Hod's mass bound $T_{\\min}\\geq4πM$ fails in supergravity and for static black holes in classical matter, where $T_{\\min}/M\\to0$. The controlling scale is the photon-sphere circumference $L_{\\rm ph}$: we prove $T_{\\min}\\geq L_{\\rm ph}$ for Kerr--Newman, and for Gürses--Gürsey rings with $ρ_{\\rm m}(r_{\\rm ph})\\geq0$, and recover the static bound $T_{\\min}\\geq\\sqrt3L_{\\rm ph}$ for static spherical black holes with $ρ_{\\rm m}(r_{\\rm ph})\\geq0$. An exact geometric criterion and numerical scans motivate the conjecture $T_{\\min}\\geq L_{\\rm ph}$ with non-negative effective ring density. This bound needs no mass estimate, offering a mass-independent timing--imaging test.",
-      "url": "http://arxiv.org/abs/2612.07848v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Gravitational waves and pulsar timing can tell a rotating black-hole mimicker from a Kerr black hole",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "GW241011 gave the first informative measurement of the shape of a black hole, finding its spin-induced quadrupole moment within about ten per cent of Kerr's. For a black hole the horizon fixes this shape through the mass and spin. A horizonless mimicker can have a different shape but is testable only if its physics fixes that shape. This is so for the black shell, motivated by string theory, in which a thin shell of matter surrounds a bubble of anti-de Sitter space and thermal equilibrium fixes the shape with no free parameter. It looks like a Kerr black hole in X-ray observations but is $4\\%$ more oblate than Kerr at the spin of GW241011's primary, consistent with the measurement. A single ",
-      "url": "http://arxiv.org/abs/2612.07751v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A 4.64-Minute Photometric Modulation in the $1.3 M_\\odot$ Magnetized White Dwarf WD J0426-5025 and Three First-Period Detections in Magnetic and Candidate-Magnetic White Dwarfs from Gaia DR4",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "Rapidly rotating, strongly magnetized ultramassive white dwarfs ($M \\ge 1.05 M_\\odot$) trace double white dwarf mergers, yet minute-scale periods remain largely absent from Gaia Data Release 4 (DR4) variability catalogs. From a 4.19-million-frequency Lomb-Scargle search (2-60 min) of 3,795 blue white dwarfs in Gaia DR4, I report first periods for four magnetic and candidate-magnetic white dwarfs (three DAH and one ultramassive DAH?). The headline result is a coherent $P_{\\mathrm{phot}} = 4.640322$ min (278.419 s) modulation in the 78.8 pc, 1.26-1.31 $M_\\odot$, 50-100 MG DAH WD J042642.02-502555.21 (Gaia DR4 4781653099991148928; $N=82$, $\\mathrm{GLS}=0.911$, $\\mathrm{FAP}=1.1\\times 10^{-34}$,",
-      "url": "http://arxiv.org/abs/2612.07689v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Neutrino Magnetic Moments from the Next Supernova in Future Xenon Detectors",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "The observation of neutrinos from the next Galactic core-collapse supernova will provide a unique opportunity to investigate neutrino properties beyond the Standard Model. In this work, we explore the sensitivity of future xenon-based dark matter detectors to neutrino magnetic moments using both nuclear and electronic recoil signals. Considering different numerical simulations of supernova neutrino emission, we investigate the dependence of the projected sensitivity on the supernova distance, detector target mass, and detection threshold, accounting for uncertainties in the supernova neutrino emission and detector response. We further investigate the relation between the effective magnetic m",
-      "url": "http://arxiv.org/abs/2612.07679v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "An EMCCD-based Meteor Survey: Synthetic Modeling, Debiasing, and Current Status",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "We describe the design, operation and debiasing of the CAMO EMCCD camera system, four medium-field (14.7$^\\circ$) cameras operating in two pairs in southern Ontario since 2016 alongside the other Canadian Automated Meteor Observatory (CAMO) optical systems and the Canadian Meteor Orbit Radar (CMOR). At 32.7 frames s$^{-1}$ the cameras reach a stellar limit of +10.5 and a meteor peak-magnitude limit of about +8 (masses near $10^{-7}$ kg at 30 km s$^{-1}$), a difference of more than 2 magnitudes between the stellar and meteor limits. More than 1.6 million meteors have been recorded and 194,370 two-station orbits computed. We enumerate twelve observational biases and measure the pipeline detect",
-      "url": "http://arxiv.org/abs/2612.07625v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "High-phase-angle observations of (3200) Phaethon confirm latitudinal variation in the degree of linear polarisation",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "Context. Polarimetric measurements of potentially hazardous near-Earth asteroid (3200) Phaethon has shown significant variation, in the order of 10%, at large phase angles across its 2016, 2017, and 2019 apparitions. The cause of the variation remains unknown, but is hypothesized to be caused by surface heterogeneity and viewing geometry. Aims. We aim to further investigate the reported variations in polarimetric behaviour of Phaethon by obtaining new observations during its 2026 apparition, under viewing conditions comparable to those of the 2016 observations. Methods. We present new polarimetric R-band observations obtained with the Nordic Optical telescope on two nights during the latest ",
-      "url": "http://arxiv.org/abs/2612.07509v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A new entry model for iron meteoroids: observational signatures and links to I-type micrometeorites",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-04",
-      "summary": "Earth's extraterrestrial mass influx remains uncertain because most models assume chondritic particles, despite evidence for an iron-rich meteoroid population. We analyze 15 iron-rich meteor candidates observed with the Canadian Automated Meteor Observatory and high-sensitivity electron-multiplying CCD cameras. We fit their trajectories, dynamics, and calibrated light curves with a droplet-spraying ablation model using dynamic nested sampling. Thermal and energetic tests requiring complete melting before spraying constrain the adopted luminous efficiencies and meteoroid masses. The model reproduces the observations and shows that droplet shedding dominates the luminosity, with only a minor c",
-      "url": "http://arxiv.org/abs/2612.07468v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Gaia Data Release 4: Processing and validation of Gaia photometry of Solar System Objects",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-03",
-      "summary": "The photometric data for small Solar System Objects (SSOs), in particular for asteroids, included in Gaia DR4 constitute an unprecedented source of information about these bodies. In this paper, we give an overview of SSO photometric data processing and validation techniques. We adopted a \"genetic\" algorithm to compute an inversion of asteroid photometric data in order to determine the physical parameters which determine the observed magnitudes, with some simplifications to minimize the time needed to process tens of thousands of objects. The validation is based also on an analysis of the behaviour of measured magnitudes as a function of the phase angle at the epochs of observations, and on ",
-      "url": "http://arxiv.org/abs/2612.05482v1",
       "image": "",
       "type": "research"
     }
