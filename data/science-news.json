@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T16:56:51.522481+00:00",
+  "lastUpdated": "2026-12-11T18:19:16.742755+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -148,6 +148,156 @@
       "publishedAt": "2027 Aug 1",
       "summary": "clinicalage a framework for modelling ageing trajectories from longitudinal electronic health records in the uk a model development and validation study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43020745/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "Pressure bumps in protoplanetary disks are commonly proposed as the locations where ALMA-observed dust rings originate and where the first planetesimals form. We present a planet formation model in which the pressure bump's initial morphology is dictated by a Gaussian gap with amplitude (\\(A\\)) and width parameter (\\(w\\)). We explore how these gap parameters affect the resulting distribution of planetesimals and planets formed in the bump. Our simulation framework uses DustPy, a dust and gas evolution code, coupled with SyMBAp, an \\(N\\)-body integrator, with the initial Gaussian gap centred at 10~au. Our simulations span a $7\\times7$ parameter grid ($A$, $w$) under two disk configurations ch",
+      "url": "http://arxiv.org/abs/2612.17332v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Priming black hole perturbations for the strong field",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "We compute the multipolar waveform of a test mass on an equatorial circular orbit around a Kerr black hole to 500th post-Newtonian (PN) order, leveraging properties of the recent factorization of Cipriani et al. with finite-field arithmetic and rational reconstruction. We find that the PN series has a finite domain of convergence, limited by a branch point of the renormalized angular momentum. For the quadrupole, the PN series ceases to converge before the orbit reaches the innermost stable circular orbit (ISCO) for spins above about $0.77$. This branch point is not a true singularity of the waveform. By constructing quantities that are single-valued around it, we are able to extend the doma",
+      "url": "http://arxiv.org/abs/2612.17318v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "TRAPPIST-1 is the host star of one of the most extensively studied planetary systems, yet stellar contamination remains a major challenge for interpreting its transmission spectra. To better understand stellar contamination, we investigate the long-term near-infrared variability of TRAPPIST-1 using nine epochs of archival Hubble Space Telescope WFC3/G141 spectra spanning 4.2 years. We find a broadband brightness variation of at least 1.06\\%, with TRAPPIST-1 fading from 2016 toward 2017-2019 and brightening again in 2020. Individual epochs show short-term scatter of 170--320ppm, with brighter epochs generally exhibiting larger variability. The relative Pa\\b{eta} strength, an activity diagnost",
+      "url": "http://arxiv.org/abs/2612.17311v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "Complex organic molecules (COMs) are considered fundamental precursors in prebiotic chemistry. The detection of oxygen-bearing COMs in Class II protoplanetary disks remains rare, mainly due to observational sensitivity limits and because they are commonly locked up in ices. We search for molecular line emission in deep ALMA Band 6 observations of the richly structured transition disk around the luminous Herbig spectroscopic binary HD 34700A, which is potentially shaped by late-stage gas infall. Line emission signatures are identified via Keplerian line shifting and stacking, together with matched filtering of the visibilities. We identify six molecular lines, specifically one transition of t",
+      "url": "http://arxiv.org/abs/2612.17295v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Physical inference of superluminous supernovae with energy-conserving flexible spectral energy distributions",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "The power sources of superluminous supernovae remain uncertain. Photometric observations can help distinguish them, but their interpretation is sensitive to the underlying bolometric model and how that bolometric luminosity is mapped to observed colours. Here, we apply a data-driven energy-conserving spectral framework to jointly infer explosion physics and spectral evolution. We fit the photometry and spectra of SN~2015bn together, reconstructing emission and absorption structure and predicting spectra excluded from the fit. We then analyse 154 superluminous supernovae with magnetar-plus-nickel, one-zone radioactive and structured circumstellar-interaction models. At fixed magnetar physics ",
+      "url": "http://arxiv.org/abs/2612.17176v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Storms are Brewing in Orion: A First Look at Variability Results from a Sample of Young Substellar Worlds",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "Temporal observations of substellar worlds are a powerful probe of their rotation and atmospheric processes. For young substellar objects, variability can arise from rotational modulation of atmospheric structures or from other sources, and distinguishing between these mechanisms is necessary before using variability to measure rotation. We present a population-level analysis of near-IR variability from JWST GO 8155 at 1.6 and 2.5 $μ$m for substellar objects in the $\\sim$1 Myr Orion Nebula Cluster. The complete survey captures $\\sim$250 unsaturated light curves, but in this \"first look\" paper, we focus on sources with dual-band monitoring (36 sources) and single-band targets of interest (15 ",
+      "url": "http://arxiv.org/abs/2612.17150v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Wide ultracool companions to white dwarfs in Euclid DR1",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "Wide ultracool companions to white dwarfs provide independent age and distance constraints for objects near and below the hydrogen-burning limit, but resolved systems remain scarce. Euclid DR1-Foundation combines infrared depth, angular resolution, and spectroscopy, extending the accessible companion luminosities and host distances. We aim to identify resolved wide ultracool companions to Gaia white dwarfs in Euclid DR1, test their physical associations, and characterise the search sensitivity and spectroscopic systems. We used Euclid, VHS, and CatWISE2020 astrometry, NISP-S template fitting, and forward simulations to test associations, classify candidates, and estimate membership scores an",
+      "url": "http://arxiv.org/abs/2612.17138v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "The frequency-dependent energy distribution of FRB 20240114A as revealed by the Nançay Radio Telescope",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "Highly active repeaters provide the opportunity to study how fast radio burst (FRB) properties vary with time and frequency. We present 102 hours of observations on FRB 20240114A between 2024 February and 2026 February, as part of the Extragalactic Coherent Light from Astrophysical Transients (ÉCLAT) monitoring campaign with the Nançay Radio Telescope (NRT). We detected 762 bursts over 65 hours at $1.2-1.7$ GHz and 55 bursts over 12 hours at $2.2-2.8$ GHz. No bursts were detected in the final 26 hours of observations. We find that the dispersion measure (DM) increased linearly by $1.4 \\pm 0.2$ pc cm$^{-3}$ over 474 days. The cumulative spectral energy distribution appears to show a frequency",
+      "url": "http://arxiv.org/abs/2612.17135v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Do We Witness a Twilight of the Kreutz Sungrazer System?",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "The harvest of Kreutz sungrazers discovered from the ground in the 21st century has so far been disappointing, although only a quarter-century is behind us. The catch consists of one headless wonder and two objects that did not make it to perihelion. One may or may not call them a cluster, depending on the definition; each belongs to another population and has a different history. I offer overwhelming evidence for nontidal fragmentation, whose most striking outcome appears to be a growing deficit of naked-eye sungrazers. Other effects of this process are increasingly perceived, as time has been passing following the giant sungrazers of the 19th century, and this will continue until the 26/27",
+      "url": "http://arxiv.org/abs/2612.17113v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Identifying Expert Labelling for Rubin Difference Detectives",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "With the upcoming Legacy Survey of Space and Time (LSST) expected to produce $>>10^6$ transient alerts per night, automated classification is required to accurately filter real alerts for analysis. While expert transient astronomers lack the requisite time to provide enough labelled subjects ($>>10^5$) for reliability factor development, citizen science projects are an effective method of labelling big data in order to generate classifications for machine learning model training sets. A significant drawback is the need to identify high-quality, reliable individuals who provide classifications that align with the ground truth. In addition, for new data, we must identify these users in cases w",
+      "url": "http://arxiv.org/abs/2612.17110v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "New interactions of high-energy cosmic neutrinos: From the Hubble scale to Earth",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "High-energy astrophysical neutrinos reach the Earth with TeV-PeV energies after trips of up to gigaparsecs, over which the effects of new neutrino interactions can build up. A new mediator acts on these neutrinos through the potential of ordinary matter, through its decays and those of neutrinos, and through collisions with relic neutrinos. Since these effects depend on where they occur, we transport the neutrinos, for the first time, through extragalactic space, the Milky Way, past the Sun, and through the Earth, with all three processes together. We do so for mediator masses from $10^{-30}$~eV to 1~GeV, in three classes of models: the lepton-number symmetries $L_e - L_μ$ and $L_e - L_τ$, a",
+      "url": "http://arxiv.org/abs/2612.17079v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Model misspecification, not photon noise, limits geometric inference from gamma-ray pulsar profiles",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "Magnetic obliquities and viewing angles derived from $γ$-ray pulsar light-curve fits are quoted with uncertainties of a few degrees. We ask how much geometric information a light curve carries, and what limits it. We fit all 294 profiles of the Third Fermi-LAT Pulsar Catalogue with 21431 ray-traced templates from 4 types of emission models, and quantify the information as the reduction of the acceptable region in the obliquity-viewing-angle plane. A standard $χ^2$ threshold gives regions that contain the true geometry only 44.7 per cent of the time; the threshold has to be calibrated on matched injections to reach 95 per cent. With calibrated thresholds the acceptable regions are large and s",
+      "url": "http://arxiv.org/abs/2612.16980v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Embers of Active Galactic Nuclei: Ubiquitous Luminous Infrared Echoes from Tidal Disruption Events with Quasiperiodic Eruptions",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "X-ray Quasiperiodic eruptions (QPEs) are increasingly linked to tidal disruption events (TDEs). Of the 13 known QPEs, eight are associated with TDEs or TDE candidates, and the four most recently appeared ones all emerged two to five years after their TDE peaks, during the late declining or plateau phases. Using time-resolved WISE/NEOWISE photometry, we detect luminous infrared (IR) echoes in all four systems. The effective dust covering factors, defined as the ratios of the peak IR luminosities to the peak optical/UV blackbody luminosities, span $f_{\\rm dust}\\simeq 0.08$--$0.64$, an order of magnitude or more above the values typical of optical TDEs ($\\lesssim 0.01$). In particular, the echo",
+      "url": "http://arxiv.org/abs/2612.16922v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Signatures of scale-free dynamics in blazar gamma-ray flares",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "Context. Blazars are the most populated class of GeV gamma-ray sources. The gamma-ray light curves of blazars exhibit multiple structures that in most cases appear to be randomly distributed. It is important to study these highly complex light curves to provide insight into the physical origins of this irregular behavior. Aims. The Fermi-LAT light-curve repository provides valuable data for studying the complexity of blazar signals. This paper uses these light curves to parametrically characterize flares, and it systematically studies the distributions of the extracted parameters. Methods. The recursive temporal segmentation of these light curves results in a catalog of hierarchically augmen",
+      "url": "http://arxiv.org/abs/2612.16827v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Resolving the Ansky anomaly: a binary black hole model for its quasi-periodic eruptions",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-10",
+      "summary": "Massive black hole binaries (MBHBs) form in galaxy mergers and are expected to be widespread in galactic nuclei. Although the majority remain invisible, their presence is occasionally revealed, for example through Kozai-Lidov perturbations of stars that lead to tidal disruption events (TDEs). Here we show that the quasi-periodic eruptions (QPEs) of Ansky (SDSS J1335+0728) provide direct evidence for such a process. Its four reported anomalies, namely five years of stochastic optical/UV variability before the eruptions, a recurrence time that doubled from 2024 to 2025, eruptions four times more energetic in 2025, and an increasing period during 2025-2026, all follow from one star orbiting one",
+      "url": "http://arxiv.org/abs/2612.16799v1",
       "image": "",
       "type": "research"
     },
@@ -448,156 +598,6 @@
       "publishedAt": "2026-12-08",
       "summary": "The maximum non-axisymmetric deformation in neutron stars or the size of so-called ``mountains\", is among the crucial questions that determine the detectability of the resulting continuous gravitational wave emission. Previous studies derived important estimates for the maximum sustainable quadrupolar deformation within Newtonian and general relativistic frameworks, while more recent works rectified the boundary conditions at the fluid-elastic interfaces. Here, we revise the formation of mountains within a general relativistic framework using realistic crustal composition and equation of state, while ignoring the possible appearance of a nuclear-pasta mantle. Specifically, we introduce a nov",
       "url": "http://arxiv.org/abs/2612.13270v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "Bayesian networks are probabilistic graphical models built from conditional probability distributions (CPDs) and are widely used in science. We present a formalism that combines operator theory and graph theory by representing each CPD of a Bayesian network as the transition kernel of a bounded Markov operator. This formalism is motivated by gravitational-wave astronomy, where growing catalogs of binary black hole (BBH) mergers are analyzed with hierarchical Bayesian inference whose structure and computational cost remain open problems for future detectors, and by the observation that a BBH population model defines a Bayesian network on a directed acyclic graph (DAG). We prove that, under re",
-      "url": "http://arxiv.org/abs/2612.11708v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Gaia BH15: an ancient, massive, proto-Milky Way black hole",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "The discovery of Gaia BH15, a $37\\, M_{\\rm \\odot}$ dormant black hole (BH) with a $0.8\\, M_{\\rm \\odot}$ giant companion, was recently announced by the Gaia Collaboration. We conduct a joint dynamical, chemical, and temporal analysis of the system to determine its origin within the Milky Way. We use the present-day kinematics to compute the Galactic orbit of this BH through the Milky Way with Gala. We find that the orbit is highly radial, has low orbital energy and has a generally halo-like orbit in other kinematics (eccentricity, $e=0.87\\pm0.05$) and action space. For the luminous companion of BH15, a data-driven model trained on SDSS-V DR19 APOGEE stellar parameters and applied to its Gaia ",
-      "url": "http://arxiv.org/abs/2612.11680v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Intrinsic Rates of Gamma-Ray Bursts",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "Gamma-ray bursts (GRBs) are the most luminous events in the universe. Study of these extreme events has advanced our understanding of gravity, particle acceleration, dense matter, stellar evolution, and the origin of heavy elements. We utilize a holistic approach to calculate the range of local on-axis rates of GRB subpopulations. Forward models are normalized to the Fermi-GBM flux distributions, and are kept only if they also match samples of redshifts, luminosities, and peak energies, and respect the rates of supernovae and neutron star mergers measured by other surveys. Above $5\\times10^{49}$ erg s$^{-1}$ we find local volumetric rates of 0.045--0.56 Gpc$^{-3}$ yr$^{-1}$ for collapsars, 0",
-      "url": "http://arxiv.org/abs/2612.11665v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Generating a synthetic population of gamma-ray pulsar wind nebulae and halos",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "Pulsar associations constitute the most numerous class of Galactic TeV sources, with pulsar wind nebulae (PWNe) and pulsar halos playing a crucial role in high-energy astrophysics and being major targets of next-generation Cherenkov observatories. Their formation and evolution is strongly connected to pulsar birth properties and spin-down mechanisms, and it remains unclear whether halos are a common feature of middle-aged pulsars, or a product of a particular subgroup. In order to provide a fast framework to study signatures of pulsar physics on pulsar association populations, we build a population synthesis pipeline to model pulsar wind nebula and halo evolution starting from a stellar popu",
-      "url": "http://arxiv.org/abs/2612.11600v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Capturing many-body electronic correlations in the equations of state of iron at Earth's mantle conditions",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "Predicting the equations of state of iron at Earth's mantle conditions is a central unsolved question of first-principles geophysics calculations. While density functional theory (DFT) is successful in reproducing experimental observations at Earth's core conditions, its predictions for the mantle remain unsatisfactory. The discrepancy is believed to originate from electronic correlation effects that are lacking in DFT, since the localized character of the iron $d$-electrons becomes more important at lower pressures. In this work, we explored a computationally efficient approach that corrects DFT by capturing most of the missing correlations generated by the iron $d$-electrons: the union of ",
-      "url": "http://arxiv.org/abs/2612.11562v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "Neutron star mergers are established gravitational-wave sources and progenitors of short-duration gamma-ray bursts (GRBs). As the GRB jet propagates through the merger ejecta, it deposits energy into the surrounding material, inflating a hot cocoon. Unlike the narrowly collimated jet, cocoon cooling emission is visible over a much wider range of viewing angles, offering a promising early electromagnetic counterpart to gravitational-wave events, especially for off-axis observers. Here we report the detection of an unusually short ($\\sim$20-second) soft X-ray transient by Einstein Probe (EP), EP251021b, accompanying a weak, untriggered GRB. The transient is well outside the stellar body of the",
-      "url": "http://arxiv.org/abs/2612.11510v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "Resolved gamma-ray burst (GRB) afterglows constrain blast-wave dynamics independently of the flux normalization, but a change in image expansion need not imply a change in energy. Here, we formulate this inverse problem as a lower bound on the forward-shock energy exponent, taking into account viable ambient density gradients, comparison-phase radiative losses, and image-profile drift. Within spherical similarity phases the bound is sharp; a network of density constraints permits information from nonadjacent phases, including an independently identified Newtonian asymptote, to constrain an early relativistic phase. Absolute density intervals and simultaneous slope uncertainties enter through",
-      "url": "http://arxiv.org/abs/2612.11485v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Small-scale fluctuation dynamos in the stratified and dilute intracluster medium",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "A small-scale fluctuation dynamo is a promising mechanism to explain the current magnetisation of galaxy clusters. The intracluster medium (ICM) is both stratified and dilute: observable turbulent flows are biased with respect to the global direction of gravity, while heat and momentum transport occurs only along the local direction of the magnetic field (Braginskii). Recent studies have independently focused on the impact of each process - stable entropy stratification, Braginskii heat transport, and Braginskii viscosity - on dynamos. We extend these results by carrying out a joint parameter analysis of the interplay between these different ICM anisotropies. We present high-resolution simul",
-      "url": "http://arxiv.org/abs/2612.11395v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Precessing thermal jets dilute scattered light in SS 433: IXPE upper limits on core polarisation",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "SS 433 is a microquasar with precessing jets, and the Imaging X-ray Polarimetry Explorer (IXPE) has detected strongly polarised synchrotron X-rays from its eastern lobe. The X-rays from the core, where the jets are launched, could instead be unpolarised thermal emission from the jets, or polarised light from a hidden central engine scattered by a funnel in the wind. We report the first search for X-ray polarisation from the core, using 387 ks of IXPE data with NuSTAR and Swift spectra. A pointing error shifts the IXPE image by 17 arcsec and gives an artificial polarisation of 19 per cent in a small region at the catalogue position, which centred regions avoid. The core is not polarised: the ",
-      "url": "http://arxiv.org/abs/2612.11293v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Enhanced dynamical modeling of low-energy science orbits in the Saturnian multi-moon system",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "This work develops low-energy trajectories for exploring Saturn's five Inner Large Moons, bridging the gap between simplified three-body models and high-fidelity ephemeris dynamics. Trajectories computed in a planet-moon Circular Restricted Three-Body Problem (CR3BP) can deviate substantially when propagated in an N-body model. To reduce these deviations and the potential need for corrective maneuvers, the study introduces an intermediate dynamical model. Starting from solutions in J2-perturbed CR3BPs, the analysis examines sensitivity to lunar orbital eccentricity and the gravitational influence of additional bodies. Variations in the distance between Saturn and each moon, driven by orbital",
-      "url": "http://arxiv.org/abs/2612.11278v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Bright stars and icy mirrors redden Gaia DR4 asteroid spectra",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "The fourth data release (DR4) of the European Space Agency's Gaia mission provides average reflectance spectra of 100,608 asteroids. As in DR3, these spectra are reddened compared with ground-based surveys, which affects their mineralogical and taxonomic interpretation. By analysing the raw epoch spectra, also released in DR4, we identify two causes. First, the DR4 mean solar analogue is built from four bright stars (G<8), whose flux Gaia underestimates beyond 850nm. Combining Gaia and Hubble Space Telescope spectra of faint solar-type stars with a space-based solar spectrum, we measure directly how the stars differ from the Sun, and confirm this bias of the analogue: it is accurate for fain",
-      "url": "http://arxiv.org/abs/2612.11155v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A wideband pulse-broadening--dispersion-measure relation for 39 southern pulsars from 704 to 4032 MHz",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "Relations between pulse broadening and dispersion measure (DM) are used to forecast interstellar scattering in planning pulsar surveys and in interpreting the scattering of fast radio bursts. Given these relations are usually fitted to measurements compiled from many telescopes and methods, it is unclear what fraction reflects line-of-sight variation, and what fraction reflects the heterogeneity of the input. We aim to measure the interstellar pulse-broadening time $τ$ with one fit across 704 to 4032 MHz, leaving its frequency index free. For 39 pulsars of the Pulsar Radio Emission Statistics survey, observed with the Murriyang/Parkes Ultra-Wideband Low receiver, we jointly fit one intrinsic",
-      "url": "http://arxiv.org/abs/2612.11090v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "RockCube: A meter-scale natural observatory for ultra-high-energy neutrinos with billion-year exposure",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "Minerals can preserve damage from nuclear recoils over geological timescales. Previous paleo-detector studies have explored using these records to search for dark matter and reconstruct past atmospheric neutrino fluxes. We introduce RockCube, a new paleo-detector concept for identifying individual cosmic electron-antineutrino interactions in ancient rocks. Its defining idea is to use the spatial correlation among nuclear recoils from a single Glashow resonance shower as the event signature. In simulations using halite as a benchmark, these recoils form an elongated distribution concentrated near the shower axis. The recoil pattern provides a basis for experimental tests of whether preserved ",
-      "url": "http://arxiv.org/abs/2612.11083v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Impact chronology of leftover planetesimals II",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "This work attempts to quantify the fraction of planetesimals remaining (survival function) for different initial conditions of planetesimals left over from terrestrial planet formation and tie the timescale to physical aspects of the inner solar system. I ran dynamical simulations for up to 2 billion years using leftover planetesimals from the grand tack, depleted disc, and implantation models of terrestrial planet formation. I also ran additional simulations for configurations of the inner solar system with fewer planets to understand planetesimal removal mechanisms and their time scales. Most dynamical setups require two terms, suggesting that there are two scattering agents with different",
-      "url": "http://arxiv.org/abs/2612.11076v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Black Hole Spins from Ringdown Gravitational Waves",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07",
-      "summary": "Black hole spins are imprinted on the ringdown gravitational waves produced by the remnant in a black hole merger. The frequencies and damping rates of the ringdown waves encode properties of the remnant black hole, while their amplitudes and phases can carry traces of the binary components. I review the basic theory and practice behind these observations, followed by some salient results from exceptional LIGO-Virgo-KAGRA events GW150914, GW190521, GW231123, and GW250114. I compare analysis methods and published spin measurements, emphasizing their dependence on mode identification, analysis start time, and modeling assumptions. GW150914 and GW250114 yield remnant spins broadly consistent wi",
-      "url": "http://arxiv.org/abs/2612.11045v1",
       "image": "",
       "type": "research"
     }
