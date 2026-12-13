@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:58:42.616258+00:00",
+  "lastUpdated": "2026-12-13T16:08:20.415995+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -148,6 +148,16 @@
       "publishedAt": "2027 Aug 1",
       "summary": "clinicalage a framework for modelling ageing trajectories from longitudinal electronic health records in the uk a model development and validation study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43020745/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Clinical Characteristics, Epidemiology, and Outcomes of Infective Endocarditis in a Predominantly Hispanic Community at the US-Mexico Border: A Single-Tertiary-Center Experience.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027",
+      "summary": "clinical characteristics epidemiology and outcomes of infective endocarditis in a predominantly hispanic community at the us mexico border a single tertiary center experience",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180622/",
       "image": "",
       "type": "research"
     },
@@ -588,16 +598,6 @@
       "publishedAt": "2026-12-08",
       "summary": "Solar Low Energy X-ray Spectrometer (SoLEXS) on board Aditya-L1 is a Sun-as-a-star soft X-ray spectrometer covering the energy range of 2 to 22 keV. With its spectral resolution ($\\approx$ 170 eV at 5.9 keV) better than RHESSI and similar to that of XSM on board Chandrayaan-2, energy coverage larger than earlier flown soft X-ray spectrometer, and being at Sun-Earth L1 location, SoLEXS has the potential to study solar flares with very high duty cycle (> 95%). SoLEXS is operational from December 2023 and have provided science quality data for more than a year. It has so far detected more than 10,000 flares (above GOES C-class) and provided spectroscopic information for all those flares. The pe",
       "url": "http://arxiv.org/abs/2612.13276v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Revisiting the maximum size of neutron star mountains",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "The maximum non-axisymmetric deformation in neutron stars or the size of so-called ``mountains\", is among the crucial questions that determine the detectability of the resulting continuous gravitational wave emission. Previous studies derived important estimates for the maximum sustainable quadrupolar deformation within Newtonian and general relativistic frameworks, while more recent works rectified the boundary conditions at the fluid-elastic interfaces. Here, we revise the formation of mountains within a general relativistic framework using realistic crustal composition and equation of state, while ignoring the possible appearance of a nuclear-pasta mantle. Specifically, we introduce a nov",
-      "url": "http://arxiv.org/abs/2612.13270v1",
       "image": "",
       "type": "research"
     }
