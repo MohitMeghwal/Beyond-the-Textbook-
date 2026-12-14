@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T16:08:20.415995+00:00",
+  "lastUpdated": "2026-12-14T17:36:05.337294+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -158,6 +158,156 @@
       "publishedAt": "2027",
       "summary": "clinical characteristics epidemiology and outcomes of infective endocarditis in a predominantly hispanic community at the us mexico border a single tertiary center experience",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180622/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Support for structure near $20\\,M_\\odot$ and $60\\,M_\\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "Structure in the mass distribution of merging binary black holes (BBHs) can shed light on the astrophysical processes that shape the population. While previous studies have reported hints of additional structure beyond the prominent features near $10\\,M_\\odot$ and $30\\,M_\\odot$, its significance and morphology remain uncertain and sensitive to modeling assumptions. In this Letter, we analyze the GWTC-5.0 dataset with two independent mixture models that combine parametric peaks with a flexible continuum. Despite substantially different modeling assumptions, we find striking agreement between the inferred primary-mass distributions. Across our analyses, we recover a dip near $13\\,M_\\odot$ and ",
+      "url": "http://arxiv.org/abs/2612.19004v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "No baryogenesis from Callan--Rubakov processes in the Standard Model",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "We investigate whether the observed baryon asymmetry of the universe could be produced by $(B+L)$-violating processes catalysed by magnetic monopoles in the Standard Model (SM). In the presence of $CP$-violating $θ$ parameters, in particular, the often overlooked and unconstrained $θ_{\\textrm{em}}$ of the QED sector, monopoles acquire an electric charge and become dyons. Their interactions with SM fermions then include a Coulomb potential that is repulsive or attractive depending on the fermion's electric charge. As a result, dyons scattering off fermions in the primordial plasma catalyse $C$- and $CP$-non-conserving baryon-number-violating processes, satisfying two of the three Sakharov con",
+      "url": "http://arxiv.org/abs/2612.18980v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Evidence for the First GeV Gamma-ray Signal from a Thermonuclear Supernova",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "Type Ia supernovae that interact with dense circumstellar material (SNe Ia-CSM) can drive fast shocks into dense gas. Such collisions could efficiently produce $γ$-rays. However, GeV emission has not yet been observed from a thermonuclear supernova. Using 154 days of Fermi-LAT data, we search for $γ$-rays from SN 2026sqf, the closest observed SN Ia-CSM (19 Mpc), in the starburst galaxy NGC 3310. We find a hard $γ$-ray excess at the supernova position that appears only after its discovery, with a local significance of $3.8σ$ above 1 GeV. Optimizing the time window and energy threshold, and correcting for the resulting trials factor, yields an estimated post-trial significance of $\\approx3.7σ$",
+      "url": "http://arxiv.org/abs/2612.18947v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Global Structure of the Compact Binary Population: The Twin and Mixed Sequences",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "The growing number of gravitational-wave signals detected by the LIGO, Virgo, and KAGRA experiments is unveiling an increasingly detailed portrait of the compact binary landscape. Current datasets are indicative of complex structure in the distributions of compact binary masses, spins, and redshifts, as well as intrinsic and possibly high-dimensional astrophysical correlations between these quantities. Amongst this preponderance of data, however, the global structure of the compact binary population remains uncertain: It is not necessarily clear which observational results are driven by data and which by modeling choices, nor how to reconcile myriad observational results into a unified under",
+      "url": "http://arxiv.org/abs/2612.18858v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Observation of PeV-scale cosmic rays with the EUSO-SPB2 Cherenkov Telescope",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "The science goals of the Extreme Universe Space Observatory on a Super Pressure Balloon 2 (EUSO-SPB2) are to search for upward-moving extensive air showers sourced from tau-neutrino interactions in the Earth and to demonstrate the detection of cosmic-ray extensive air showers (EAS) from a near-space environment. We focus here on the detection of beamed Cherenkov light from cosmic-ray EAS using the first silicon-photomultiplier (SiPM) Cherenkov camera flown on a scientific balloon. We demonstrate this new technique to measure EAS at the PeV energy scale using devices suitable for future space missions such as Terzina and the Probe of Extreme Multi-Messenger Astrophysics (POEMMA). EUSO-SPB2 wa",
+      "url": "http://arxiv.org/abs/2612.18775v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Evolution of Bennu from a closed aqueous-multiphase system: A thermochemical model of carbonaceous parent-asteroid chemistry",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "Asteroid Bennu samples comprised of lithological domains with distinct mineralogy and composition, provide insights into aqueous processing that is unique to small bodies. A thermochemical model based on an immiscible aqueous multiphase system (AMPS) that provides a self-consistent description of the parent body processes, conditions and the reported petrology of the Bennu samples, is proposed. The model, while enabling the characterization of the asteroidal thermodynamic setting and the aqueous phenomena, predicts elemental partitioning within an AMPS, which subsequently led to the mineral assemblages reported in hummocky, angular and mottled particles. Among its predictions, a particularly",
+      "url": "http://arxiv.org/abs/2612.18720v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "When stellar density traces age: Protoplanetary discs in Orion, Sco-Cen and Taurus",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "Protoplanetary discs are often rarer where young stars are crowded, and this is read as a sign that close encounters or the ultraviolet light of massive stars destroy them. But associations are mixtures of populations of different ages, and disc fractions fall steeply with age. With Gaia DR4 densities relative to each star's surroundings in three dimensions and infrared disc censuses, we find that the correlation between relative density and disc occurrence reverses sign between regions: discs are rarer in the dense parts of Orion, whose dense cores are older, and commoner in those of Sco-Cen, whose dense parts are its youngest. To tell age from environment we ask which relation, measured in",
+      "url": "http://arxiv.org/abs/2612.18684v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Are Gaia Dormant Black Holes Really Dormant?",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "The Gaia Collaboration has recently reported the discovery of 23 new black hole (BH) binaries through astrometric observations. Owing to their large orbital separations, these BHs lack the substantial mass accretion seen in X-ray binaries and are thus considered ``dormant.'' Nevertheless, accretion from the ambient interstellar medium (ISM) or stellar winds from their companions may power faint electromagnetic emission. Using the positions and velocities measured by Gaia, we estimate the mass accretion rates onto these BHs and predict their X-ray and radio fluxes. We find that stellar wind accretion dominates in most systems, although the resulting emission is generally too faint to be detec",
+      "url": "http://arxiv.org/abs/2612.18671v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of the Triple TIC 317801367",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "The F-type star TIC 317801367 ($G=13.09$) dims by 1.15% for 3.74 h every 11.62 d in eight TESS sectors from 2018 to 2026. The transiting body, Ab, has a radius of $1.41\\pm0.08\\,R_\\mathrm{J}$ (plus a systematic 8%), possible for a giant planet, a brown dwarf or a very-low-mass star. I weigh it with the epoch data of Gaia Data Release 4. The 64 epoch radial velocities vary with the period and phase of the transits with a semi-amplitude of $7.86\\pm1.32$ km/s (false-alarm probability at most 1.7% against 120 control stars), which gives Ab $0.102\\pm0.019\\,M_\\odot$ for a circular orbit; the catalogue's spectroscopic orbit, found without the transits, has a period within 2.0 standard deviations of ",
+      "url": "http://arxiv.org/abs/2612.18653v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Physics-Based Modeling and Simulation Framework for Variable-Topology Planetary Aerobot Analyses",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "This paper presents the models and analyses for dynamic modeling and performance evaluation of future Venus aerobot systems at the Jet Propulsion Laboratory. This effort led to a novel flight mechanics simulation capability for scalable engineering analyses and design that captures full flight-chain dynamics, including inflated balloon envelopes, multiple tethered suspension configurations, multiple types of tether-suspended gondolas, towed instrumentation, and variable topology elements such as attaching/re-attaching drones. This framework enables comparative assessments of aerobot autonomous behavior in uncertain planetary atmospheric environments, from short-tethered payloads to multi-kil",
+      "url": "http://arxiv.org/abs/2612.18637v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Constraining the Inner Galactic Dark Matter Density Profile with the Cherenkov Telescope Array Observatory",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "The Galactic Center (GC) is one of the preferred targets in the search for gamma-ray signals of thermal dark matter (DM) due to its proximity and high DM content. GC observations yield the strongest constraints for well-known DM models, such as Weakly Interacting Massive Particles (WIMPs) and a possible fit for a multi-TeV WIMP candidate. In this context, the forthcoming Cherenkov Telescope Array Observatory (CTAO) will improve the sensitivity to DM signals in the TeV regime, thanks to both its expected angular resolution and flux sensitivity. In this work, we focus on a wide range of cuspy and spiked DM density profile distributions, including state-of-the-art modeling of the GC astrophysic",
+      "url": "http://arxiv.org/abs/2612.18570v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Measurement of the neutrino-nucleon cross section across four decades in energy with IceCube",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "High-energy neutrinos are attenuated by the Earth in proportion to their interaction cross section, making our planet a natural laboratory for probing neutrino-nucleon scattering. We present a measurement of the averaged neutrino/antineutrino-nucleon deep-inelastic scattering cross section from 750 GeV to 10 PeV using 10 years of IceCube data. Our result connects measurements at accelerators and high-energy neutrino observatories using a sample of both atmospheric and astrophysical neutrinos. By combining (statistically independent) track-like and shower-like event selections, we achieve sub-10% precision up to 200 TeV and leading constraints up to 10 PeV.",
+      "url": "http://arxiv.org/abs/2612.18558v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Probing the periastron passage of WR 140 at very high energies with MAGIC and LST-1",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "Colliding-wind binaries (CWBs) are established particle accelerators, yet only $η$ Carinae has so far been firmly detected at very high energies (VHE, $E>100$~GeV). WR\\,140, the archetype of the class, is a WC7\\,+\\,O5 binary in a highly eccentric 7.93-year orbit, and its 2024 periastron passage presented an opportunity to search for a second VHE-emitting CWB, the first in the northern sky. We report on an observational campaign carried out between June and December 2024 with the MAGIC telescopes and the Large-Sized Telescope prototype (LST-1) at the Observatorio del Roque de los Muchachos. The data are organised into three independent datasets -- MAGIC-only, LST-1 mono and MAGIC\\,+\\,LST-1 st",
+      "url": "http://arxiv.org/abs/2612.18547v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Testing a model of the extragalactic background light with 18 years of Fermi-LAT data",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "Gamma rays from distant blazars at energies above 100 GeV are attenuated by electron--positron pair production on photons of the extragalactic background light (EBL). We use 18 years of Fermi-LAT data to test the EBL model of Franceschini and Rodighiero. We analyze the brightest BL Lac objects, assuming that, on average, they have the same intrinsic spectral shape in the source rest frame. When attenuation is neglected, the spectra of distant BL Lac objects (at redshifts 0.6 and 0.43) are softer than those of nearby objects ($z < 0.1$), with Kolmogorov--Smirnov $p$-values of $2.3 \\times 10^{-3}$ and $9.0 \\times 10^{-5}$, respectively. Once model attenuation is included, the spectra are consi",
+      "url": "http://arxiv.org/abs/2612.18535v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "No recent long-lived habitable states on Venus due to spin-climate interaction",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-11",
+      "summary": "Venus could have been habitable with surface liquid water for up to four billion years if it always had a slow rotation that promoted strong cloud cover. However, atmospheric evolution can affect spin through the atmospheric thermal tide, and past habitable periods could therefore drive Venus into a spin state different from that observed today. This coupling between climate and rotation rate has not been considered in previous studies of Venus's habitability history. Here we show using a coupled atmospheric tide and spin evolution model that the strong atmospheric thermal tide generated by a habitable atmosphere pushes the planet into a rapidly rotating regime with weak cloud cover, inducin",
+      "url": "http://arxiv.org/abs/2612.18527v1",
       "image": "",
       "type": "research"
     },
@@ -448,156 +598,6 @@
       "publishedAt": "2026-12-09",
       "summary": "Determining distances to Galactic supernova remnants (SNRs) is a highly demanding task, principally because radio astronomy techniques remain the main observational tool for exploring these objects. When an SNR is detected solely in the radio regime, the available distance determination methods carry high uncertainties. Consequently, this paper reviews distance determination methods for Galactic SNRs, expanding beyond radio-based techniques to incorporate multi-wavelength approaches. Additionally, we discuss the spatial distribution of shell-like SNRs throughout the entire Galaxy and provide a detailed analysis of how various selection effects influence the completeness of the Galactic SNR s",
       "url": "http://arxiv.org/abs/2612.14798v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Iceline Enrichment and Shadow-Induced Cold Traps in Jupiter's Circumplanetary Disk",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "The Galilean satellites pronounced radial gradient in water content, from the nearly dry Io to the ice-rich Ganymede and Callisto, is widely thought to reflect primordial variations in the distribution of volatiles within Jupiter's circumplanetary disk (CPD). We investigate how volatile transport and disk self-shadowing shape the radial distribution of solids in Jupiter's CPD, and assess their implications for the formation and composition of the Galilean satellites. We couple a volatile transport model, accounting for the sublimation and condensation of the major volatile species, to a two-dimensional, time-dependent CPD model that incorporates viscous evolution, disk depletion, and irradia",
-      "url": "http://arxiv.org/abs/2612.14767v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "How does information spread through a dynamic network of moving particles? We study this question for a system of $N$ interacting diffusions on a compact $d$-dimensional Riemannian manifold of unit volume without boundary, with $d\\ge2$. The particles start from independent uniform locations and evolve with independent Brownian noise and bounded drifts that may depend on the history of the entire system. At each time, two particles are joined by an edge if their geodesic distance is at most $r_N$, and a message travels through connected components in the system. Versions of this model have been studied under the name mobile geometric graphs. Our general setting is motivated by attention mecha",
-      "url": "http://arxiv.org/abs/2612.13635v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "The Gravitational Engine: Generating Steady Thrust from Asymmetric Gravitational Wave Emission",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "Gravitational waves carry linear momentum, so a source that radiates preferentially in one direction recoils in the other. In nature this recoil is transient, as in the superkicks of merging black holes. Earlier propulsion proposals have relied on approximate vacuum solutions with unspecified sources or on elaborate matter couplings. To our knowledge, no compact, externally driven source has been shown to sustain a steady gravitational wave thrust, nor has the maximum thrust per unit radiated power been determined. We address both. We first hold two identical spheres on a fixed circular orbit with equal and opposite spins kept tangent to their trajectories, freezing the superkick configurati",
-      "url": "http://arxiv.org/abs/2612.13617v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Constraining Einstein scalar Gauss Bonnet with Population Inference and Single Events",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "Hierarchical inference is now a standard tool for agnostic population-level tests of General Relativity with binary black hole (BBH) mergers, but mapping agnostic constraints onto a specific theory often neglects correlations across post-Newtonian (PN) orders and source parameters. Here, we perform a theory-specific hierarchical analysis of shift-symmetric Einstein-scalar-Gauss-Bonnet (EsGB) gravity using events from GWTC-4.0, systematically assessing how the key assumptions underpinning population-level bounds affect the constraints. Modeling the population distribution of the coupling as a truncated Gaussian, we obtain a 90% upper bound on the posterior predictive distribution of $\\sqrtα \\",
-      "url": "http://arxiv.org/abs/2612.13577v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "Galaxy clusters stand out as natural laboratories for studying the acceleration and propagation of high-energy cosmic rays. These environments host large-scale shocks and turbulence capable of accelerating cosmic rays to very high energies, while their size and magnetic fields can confine these particles for long periods. This confinement allows cosmic rays to interact with the intracluster gas and produce high-energy neutrinos and gamma rays. In this work, we numerically investigate the diffusive transport of cosmic rays in galaxy clusters with different dynamical states and compare two spatial distributions of sources: a central source and sources distributed in proportion to the baryon de",
-      "url": "http://arxiv.org/abs/2612.13571v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Alone in the dark? A pulsar-timing limit on the nearest objects to the Solar System",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "How close could a dark compact object, such as a black hole or neutron star with no detectable emission, be to the Solar System without it being detected? Directly detecting a black hole is unlikely, while luminous neutron stars constitute only a fraction of the overall population. Indirect methods exist, but microlensing and astrometry are sensitive only along particular lines of sight, while limits from planetary ephemerides and pulsar accelerations cover the surrounding volume but are not sensitive to the motion of a distant object. As an object passes close to the Solar System it will cause the Solar System barycentre to accelerate; the rate of change of this acceleration will imprint a ",
-      "url": "http://arxiv.org/abs/2612.13556v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Solving the Herbig lifetime problem with replenishment and suppressed mm-continuum emission",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "A recent census of discs around nearby Herbig stars has offered great opportunity for modelling, and a puzzling lifetime problem; not just for individual outliers, but for the Herbig population as a whole. Here we consider what is required to reconcile the apparent high accretion rates and low dust masses around the stars of mass $1.5-4\\,M_\\odot$ that continue hosting discs for $\\sim 4$ Myr. We develop simple extensions of the canonical magnetohydrodynamic (MHD) wind and viscously driven disc evolution models to emulate accretion bursts, increasing accretion rates with age and replenishment of the disc from the interstellar medium (ISM). We fit the observed population using a surrogate convo",
-      "url": "http://arxiv.org/abs/2612.13527v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "To be or not to be a Planet: multi-wavelength verification of deep desert Neptunes",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "We present the analysis of ten TESS objects-of-interest (TOIs) residing within the radius-period parameter space known as the 'Neptunian desert'. Planet candidates in the Neptunian desert are highly susceptible to hierarchical triple system (HTS) false positives. HTSs have a compact inner binary and a more distant outer tertiary star. They particularly affect the Neptunian desert as the inner binaries often have periods in the same range as the desert, and contamination from the outer tertiary makes the binary eclipses shallow enough to resemble a planetary transit. HTSs present as flat lines in radial velocity measurements, as the long-period tertiary star typically dominates the light, and",
-      "url": "http://arxiv.org/abs/2612.13499v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Measuring Black Hole Spins: Complementary Approaches Across the Electromagnetic and Gravitational-Wave Spectra",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "Spin is a fundamental parameter of astrophysical black holes and one of the most informative quantities for linking their formation, growth, and evolution to their surrounding environments. In this Editorial, we introduce the six contributions to this Special Issue and outline why black hole spin matters, what each observational method is sensitive to, where the present measurements appear to agree or differ, and which systematic effects currently limit their interpretation. X-ray spectral analyses constrain spin in stellar-mass and supermassive black holes, typically assuming a geometrically thin, optically thick accretion disk. Gravitational waves constrain component spins and remnant spin",
-      "url": "http://arxiv.org/abs/2612.13465v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "Martian soil life could persist today by aerotrophy, obtaining energy through oxidation of atmospheric H$_2$ and CO, as microorganisms in Earth's soils do. These gases are the primary energy sources of some Antarctic desert soil communities. An illustrative comparison at matched temperature and pore size gives Martian regolith about 17 times the H$_2$ delivery and 200 times the combined H$_2$ and CO chemical power of Antarctic soil. Such life leaves an atmospheric signature: on Earth, soil microorganisms account for about 73 percent of atmospheric H$_2$ removal. Analogous sinks may already be reflected in the H$_2$ buildup in a recent model of the Martian atmosphere and in the lower CO abund",
-      "url": "http://arxiv.org/abs/2612.13446v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Revisiting the inner disk of DI Cha A with VLTI/MATISSE: The inner gap and hot dust distribution",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "Context. Previous infrared interferometric observations of DI Cha A suggested a radially structured disk with a compact hot inner dust component separated from the outer disk by a gap several au wide. Aims. We aim to refine the inner disk structure of DI Cha A using new VLTI/MATISSE L-, M-, and N-band observations and better constrain the geometry of the hot inner dust component. Methods. Based on our previous radiative transfer model, we refined the disk geometry and dust properties with RADMC-3D. Synthetic interferometric observables and spectral energy distributions were compared with the observations. We also interpreted the observed visibilities using a simple geometric approximation. R",
-      "url": "http://arxiv.org/abs/2612.13420v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A radio-quiet Seyfert 2 galaxy as a possible counterpart to IceCube-220303A",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "High-energy neutrinos are a promising tool for identifying sources of high-energy cosmic rays. As their travel is unaffected by magnetic fields, they are direct tracers of hadronic interactions. High-energy astrophysical neutrinos have been associated with active galactic nuclei (AGN) and other sources. We examine IceCube-220303A, a high-energy neutrino event of likely astrophysical origin, as a promising counterpart for WISEA,J175051.31+105645.3, a radio-quiet active galactic nucleus and the only viable source within the neutrino's uncertainty region. We carried out a multiwavelength follow-up campaign. We provide the first spectroscopic redshift and classification as a Seyfert type 2; we m",
-      "url": "http://arxiv.org/abs/2612.13414v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Energetic particles accelerated via turbulent magnetic reconnection in protoplanetary discs -- II. Feedback on chemistry and observables",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "Context. Energetic particles (EPs) accelerated by turbulent magnetic reconnection may provide an internal source of ionisation in protoplanetary discs. We investigate their effects on the chemistry and mid-infrared emission of warm inner discs and look for signatures accessible to the James Webb Space Telescope (JWST). Methods. We used a grid of T Tauri disc models to test how accretion luminosity, dust settling, and EP normalisation affect molecular abundances, line fluxes, and line ratios. The effective EP normalisation is the particle injection efficiency multiplied by a factor that rescales the reference accretion power. We also varied the X-ray luminosity and elemental C/O ratio. Result",
-      "url": "http://arxiv.org/abs/2612.13288v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Planet formation in binaries",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "Developed for single stars, Core Accretion theory posits that planets grow over Millions of years in dynamically cold near circular orbits. We have recently detailed how gas giants and Brown Dwarfs (BDs) may form in violent environments of tight binary systems by Gravitational Instability (GI). Here we argue that GI can explain all types of planets in binaries. In 1951, Gerard Kuiper hypothesised that planets smaller than Jupiter are remnants of tidally disrupted GI fragments. Simulations of planet formation in single stars confirmed Kuiper's hypothesis viability but did not yield robust discriminants from Core Accretion. We perform 2D hydrodynamical simulations of GI fragment dynamics durin",
-      "url": "http://arxiv.org/abs/2612.13281v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "One year of Solar Low Energy X-ray Spectrometer (SoLEXS) on Board Aditya-L1: Performance and Brief Science Results",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-08",
-      "summary": "Solar Low Energy X-ray Spectrometer (SoLEXS) on board Aditya-L1 is a Sun-as-a-star soft X-ray spectrometer covering the energy range of 2 to 22 keV. With its spectral resolution ($\\approx$ 170 eV at 5.9 keV) better than RHESSI and similar to that of XSM on board Chandrayaan-2, energy coverage larger than earlier flown soft X-ray spectrometer, and being at Sun-Earth L1 location, SoLEXS has the potential to study solar flares with very high duty cycle (> 95%). SoLEXS is operational from December 2023 and have provided science quality data for more than a year. It has so far detected more than 10,000 flares (above GOES C-class) and provided spectroscopic information for all those flares. The pe",
-      "url": "http://arxiv.org/abs/2612.13276v1",
       "image": "",
       "type": "research"
     }
