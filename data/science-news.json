@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T17:36:05.337294+00:00",
+  "lastUpdated": "2026-12-15T21:47:12.060612+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -158,6 +158,156 @@
       "publishedAt": "2027",
       "summary": "clinical characteristics epidemiology and outcomes of infective endocarditis in a predominantly hispanic community at the us mexico border a single tertiary center experience",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180622/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "Stellar obliquity encodes information about companion formation and dynamical evolution, but measurements remain scarce at orbital separations of 1-3 au. We address this gap statistically by combining ${\\it Gaia}$ DR4 astrometric orbits from the gold sample of dark companions below $120\\,M_{\\rm J}$ with rotational modulation from the ${\\it TESS}$ All-Sky Rotation Survey. If spins and orbits are aligned, hosts with edge-on orbits should exhibit larger modulation amplitudes than hosts with face-on orbits. The companions, predominantly orbiting K dwarfs, are divided into giant planets (companion-to-host mass ratio, $q<0.0276$), brown dwarfs ($0.0276\\leq q<0.1$), and stellar companions ($q\\geq0.",
+      "url": "http://arxiv.org/abs/2612.22891v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Starspots reveal spin-orbit alignment in binaries",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "The formation and subsequent evolution of a binary system is encoded in part by stellar obliquity: the angle between a star's spin and its companion's orbit. Tides can only realign the closest pairs, which suggests that pairs formed from one rotating disk should be aligned, and pairs with moderate separations that form in a turbulent cloud may not be aligned. Measuring stellar obliquities usually requires spectroscopy or asteroseismology of each star, which limits samples to ~10^3 binaries, most of which are hotter than the Sun. Whether the spins of cool stars in binaries are aligned with their orbits has not been tested in large samples. Here we show that cool main-sequence stars in face-on",
+      "url": "http://arxiv.org/abs/2612.22823v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Consistent Covariant Scale-Bridging for Relativistic Astrophysics: From Kinetic Theory to Radiation Magnetohydrodynamics",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "Simulations of compact object feeding and feedback must resolve the inner accretion flow and evolve long enough for the outer gas to respond. Multizone and cyclic zoom methods have bridged these scales in hot accretion flows without radiation, but their discontinuities in space and time complicate the interpretation of the evolving flow. Here we extend the time dilation method, which avoids these discontinuities but was only formulated for Newtonian dynamics, to general relativity with radiation. We introduce an effective metric that sets a common local clock rate for matter and radiation and derive their general-relativistic equations from kinetic theory in arbitrary spacetimes. For a stati",
+      "url": "http://arxiv.org/abs/2612.22816v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "$γ$-ray detection from occasional flares in T Tauri stars of NGC\\,2071 -- II. A model for the energetics",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "Low-mass young stellar objects have recently been proposed as $γ$-ray emitters, since their flares could accelerate particles up to relativistic energies. A transient \\textit{Fermi}-LAT source in the star-forming region NGC\\,2071 has been interpreted as the first observational evidence of a $γ$-ray megaflare in a forming star. Here we explore whether the most recent flare model can account for this emission by testing their predictions against both the $γ$-ray spectral energy distribution and flaring rate of the source, using a Bayesian procedure. The improved model reproduces both observables fairly well. Our results favour a flare arising in a star-disc connection over one in a loop anchor",
+      "url": "http://arxiv.org/abs/2612.22813v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Hydrogen-rich Superluminous Supernovae from Accretion-induced Collapse of White Dwarfs Powered by a Magnetar-Star Binary Engine",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "White dwarfs that exceed the Chandrasekhar limit through mass accretion or merger may undergo accretion-induced collapse (AIC), potentially forming fast-spinning, highly-magnetized neutron stars, known as ``magnetars.'' In this Letter, we propose that the wind from a newborn magnetar formed via an AIC event in a binary with a main-sequence companion may completely evaporate its companion. Magnetar energy injection can subsequently accelerate and heat the evaporated stellar material, powering a hydrogen-rich superluminous supernova (SLSN II) characterized by broad, but not narrow, H$α$ emission features. The peak luminosities of these broad-lined SLSNe II span from $\\sim10^{43}\\,{\\rm{erg}}\\,{",
+      "url": "http://arxiv.org/abs/2612.22805v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Early Warning and Dynamical Tuning for Cosmic Explorer",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "Cosmic Explorer (CE), a next-generation gravitational-wave observatory, is expected to achieve an order-of-magnitude improvement in sensitivity over current detectors through technology improvements and significantly longer arms. Its science goals, however, favor different ranges of gravitational-wave frequency, or bands. For example, population III binary black holes (BBH) need sensitivity below $\\sim$10 Hz, while tidal constraints on the neutron star equation of state need it above $\\sim$800 Hz. As CE's optics can boost one band only at another's expense, no single tuning optimizes both. We investigate dynamical tuning, in which a detector switches between low-frequency and broadband confi",
+      "url": "http://arxiv.org/abs/2612.22777v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Towards a new probe of solar coronal fields via the daily cosmic-ray shadow",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "Solar coronal magnetic fields, which shape the magnetic environment of the solar system, are not adequately understood. These fields also shape the solar cosmic-ray shadow, a deficit of Galactic cosmic rays caused by physical absorption and magnetic deflection. We develop the first detailed theoretical framework to predict the daily time dependence of the solar shadow, especially its morphology, which is irregular when not averaged over long time periods. Through a series of cosmic-ray backtracing simulations of increasing complexity, we show how different coronal magnetic structures affect the shadow morphology. We also show that these effects occur primarily within a narrow radial zone of ",
+      "url": "http://arxiv.org/abs/2612.22776v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Tidal Excitation of Gravity Modes in Binary Neutron Star Inspirals with High-Accuracy Numerical Relativity",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "We present the first simulations in full numerical relativity to resolve a tidal resonance of a core buoyancy ($g$) mode during binary neutron star inspiral. This is enabled by well-balanced canonical hydrodynamics based on the Carter--Lichnerowicz equation leading to thermodynamically consistent inspirals. The mode amplitude present in our simulation is consistent with the core $g_1$ mode and exhibits sixth-order convergence in good agreement with linear theory.",
+      "url": "http://arxiv.org/abs/2612.22738v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "When a protoplanetary disk disperses, a planet's H/He envelope loses its confining pressure. Whether the envelope is then lost depends on whether the gas is bound, whether enough energy is available to unbind it, and whether it can escape in the time available. We write all three in terms of the Bernoulli number B = c_p T - GM/r, which is constant along a hydrostatic adiabat. Gas is lost only if the core's heat can make B positive and the Parker-type outflow can empty the envelope before the planet cools. The two conditions meet at a heating parameter H* = grad_ad*Lambda - 1, where Lambda = ln(t_w/t_B0) is the rate-limit exponent for a time window t_w. For a 5 Earth-mass planet at 1000 K, H*",
+      "url": "http://arxiv.org/abs/2612.22729v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Tertiary stars of dormant black hole binaries discovered by Gaia",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "The Gaia mission and its follow-up observations have discovered $26$ dormant black holes (BHs) in binary systems, also known as ``Gaia BHs''. Gaia BHs may form via dynamical capture in star clusters and host bound tertiary stars. We search for tertiary companions gravitationally bound to Gaia BHs and find a promising tertiary candidate around Gaia BH7 with a Gaia source ID of 1107730515848486016. Although Gaia BH14 is less likely than Gaia BH7 to have a tertiary star, we retain it in our candidate list. We compare these candidates with tertiary companions in simulated Gaia BH-like binaries and find that their properties are broadly consistent, although the observed fraction of Gaia BHs with ",
+      "url": "http://arxiv.org/abs/2612.22684v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "From protoplanetary disks to the elemental diversity of planets I. The imprint of amorphous carbon release on disk compositional evolution",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "About half of the ISM carbon budget is locked in a refractory phase that is not readily released from solids and may even leave refractory residue upon thermal processing, implying solid carbon at high temperatures in disks, inconsistent with Solar System data. JWST observations of protoplanetary disks reveal abundant, warm gas phase hydrocarbons. The release of refractory carbon might explain that. Here, we investigate release of highly refractory amorphous carbon via gas--grain chemical (chemisputtering) reactions while introducing a comprehensive compositional model for planet formation studies. Solids are treated with the two-population dust model; phase changes are solved explicitly and",
+      "url": "http://arxiv.org/abs/2612.22639v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Spin Signatures in Polarized Black Hole Images from Horizon- and Disk-Threading Magnetic Fields",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "Synchrotron images from general relativistic magnetohydrodynamic (GRMHD) simulations of low-luminosity accretion flows show clear trends in their total intensity and polarized image features with black hole spin $a_*$, but most semi-analytic models used to interpret these trends adopt either uniform or monopolar magnetic fields. We implement a general parameterized magnetic field and thermal synchrotron emission in the ray-tracing code kgeo that interpolates between field lines anchored in the horizon and in the inner accretion disk. Our field model is described by two parameters: an index $p$ that interpolates between monopolar ($p=0$) and paraboloidal ($p=1$) poloidal field lines, and an i",
+      "url": "http://arxiv.org/abs/2612.22595v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Discrepancy between boron-to-carbon ratio and the spectra of primary cosmic rays",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "New space-based measurements of cosmic rays up to energies of $\\sim\\,10^5$ GeV/nucleon by the AMS-02, CALET and DAMPE experiments have revealed puzzling features in the energy spectra and secondary-to-primary flux ratios of cosmic rays. Within a standard diffusion model of cosmic-ray propagation in the Galaxy, we show that propagation parameters determined from the observed boron-to-carbon ratio fail to reproduce the measured spectra above $\\sim\\,10^3$ GeV/nucleon, in contrast to general predictions. This result follows from a comprehensive analysis of multiple cosmic-ray species from protons to iron combined with the boron-to-carbon ratio within a Bayesian framework using Markov Chain Monte",
+      "url": "http://arxiv.org/abs/2612.22566v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Optical IFU spectroscopy of the galaxy NGC 5408: Another case study for the nebular He\\,{\\sc ii}$λ$4686 problem",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "(Abridged) The presence of high-excitation nebular lines such as He {\\sc ii}$λ$4686 or [Ne\\,{\\sc v}] $λ$3426 in the spectra of metal-poor, star-forming galaxies (SFGs) indicates high-energy sources still play an important role in their ionization budget. Shocks, Wolf-Rayet (WR) stars or populations of Ultraluminous X-ray sources (ULXs) and/or X-ray binaries have all been proposed as this missing high-energy source, but no consensus has yet been reached. The nearby, metal-poor ($\\sim20$\\%$Z_\\odot$), blue compact dwarf galaxy NGC 5408 hosts one of the most well-studied ULXs while undergoing vigorous star formation, providing an ideal testbed to examine the so-called nebular He {\\sc ii} problem",
+      "url": "http://arxiv.org/abs/2612.22560v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Closure-Free Bounds on Fast Neutrino Flavor Growth over Three-Dimensional Wavevectors: Applications to Neutron-Star Mergers",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-14",
+      "summary": "Neutron-star merger transport simulations commonly provide neutrino number densities and fluxes, but fast flavor growth depends on unresolved angular distributions. We derive sharp closure-free growth bounds from these moments and quantify the effects of species-specific constraints. In the local, collisionless linear fast limit, we use a mean--fluctuation decomposition and constructive angular completions, together with realizable pressure and finite-support formulations for prescribed wavevectors. We prove that the grouped growth supremum over all compatible angular measures and real three-dimensional wavevectors equals the spectral norm of a real $4\\times4$ matrix times the density-weight",
+      "url": "http://arxiv.org/abs/2612.22528v1",
       "image": "",
       "type": "research"
     },
@@ -448,156 +598,6 @@
       "publishedAt": "2026-12-10",
       "summary": "Context. Blazars are the most populated class of GeV gamma-ray sources. The gamma-ray light curves of blazars exhibit multiple structures that in most cases appear to be randomly distributed. It is important to study these highly complex light curves to provide insight into the physical origins of this irregular behavior. Aims. The Fermi-LAT light-curve repository provides valuable data for studying the complexity of blazar signals. This paper uses these light curves to parametrically characterize flares, and it systematically studies the distributions of the extracted parameters. Methods. The recursive temporal segmentation of these light curves results in a catalog of hierarchically augmen",
       "url": "http://arxiv.org/abs/2612.16827v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Resolving the Ansky anomaly: a binary black hole model for its quasi-periodic eruptions",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-10",
-      "summary": "Massive black hole binaries (MBHBs) form in galaxy mergers and are expected to be widespread in galactic nuclei. Although the majority remain invisible, their presence is occasionally revealed, for example through Kozai-Lidov perturbations of stars that lead to tidal disruption events (TDEs). Here we show that the quasi-periodic eruptions (QPEs) of Ansky (SDSS J1335+0728) provide direct evidence for such a process. Its four reported anomalies, namely five years of stochastic optical/UV variability before the eruptions, a recurrence time that doubled from 2024 to 2025, eruptions four times more energetic in 2025, and an increasing period during 2025-2026, all follow from one star orbiting one",
-      "url": "http://arxiv.org/abs/2612.16799v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "An Excess of Gaia Giant Planets in Systems of Small Inner Planets",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "Do the conditions that favor the formation of giant planets also promote the formation of small, close-in planets? We investigated this question using time-series astrometry from Gaia DR4, by searching for outer giant planets around $290$ K-type stars with small transiting planets (or candidates) from TESS, and $2900$ carefully matched control stars. We detected outer giant planet candidates around $2.4$% of the TESS targets and $0.9$% of the control stars, with masses mainly between $1$ and $15 M_\\mathrm{J}$ and orbital separations between $1$ and $4$ AU. The results imply an enhancement in the occurrence of outer giants around stars with small inner planets, $P(\\mathrm{OG} | \\mathrm{ISP})/",
-      "url": "http://arxiv.org/abs/2612.15481v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "We present a general method to compute supernova cooling bounds on particles pair-produced from a thermal background, by solving the stationary Boltzmann equation from free streaming to trapping. We apply it to neutrinophilic dark fermions coupled through a $Z'$ vector mediator. For light mediators, dark fermions escape ballistically at the couplings that set the cooling bounds, so no blackbody approximation can be made, and the bounds are stronger than previous ones by up to an order of magnitude. For intermediate mediator masses, dark fermions of each energy decouple from their own surface with partners that are out of local equilibrium, and the bounds are weaker than previous ones by up t",
-      "url": "http://arxiv.org/abs/2612.15469v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "The environment and nature of MWC 656 in Gaia DR4",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "During an investigation of the nature of the X-ray-emitting post-interaction Be binary MWC 656, we serendipitously identified a candidate tertiary star at an angular separation of $\\approx$18 arcsec with very similar parallax as well as proper-motion magnitude and direction. Spectroscopic follow-up classifies this as a likely A0V star with a spectroscopic distance and mean radial velocity compatible with MWC 656. The catalogue parallaxes differ by $2.6σ$, but calibration against a sample of known visual binaries shows this tolerance to be within astrometric systematic uncertainties. Field densities give a chance-alignment probability of up to $9\\times10^{-5}$ for a similarly bright astrometr",
-      "url": "http://arxiv.org/abs/2612.15447v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Nearly coplanar orbits of giant planets with periods between one month and a century, from Gaia DR4 and Hipparcos",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "Mutual inclination--the angle between the orbital planes of planets--is a key diagnostic of the architecture and dynamical history of multi-planet systems, but remained so far largely unknown for systems hosting multiple long-period giant planets. Transits and radial velocities are not well suited to measure mutual inclinations. \\emph{Gaia} Data Release 4 (DR4) provided epoch astrometry across the entire sky, enabling three-dimensional orbit characterization. Many of the brightest and nearest known multi-outer giant planet systems have already been extensively monitored with radial velocities, making them prime targets for joint Gaia+RV orbit investigation. Adding \\emph{Hipparcos} astrometry",
-      "url": "http://arxiv.org/abs/2612.15394v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Proceedings: Fast optical transients from non-explosive white-dwarf mergers",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "Following a double white dwarf (DWD) non-explosive merger, there are three possible post-merger central remnants: 1) a stable sub-Chandrasekhar WD; 2) a rapidly rotating super-Chandrasekhar WD; 3) a neutron star (NS). We here focus on the latter case. Even if non-explosive, matter is ejected during the final merger phase, producing a post-merger transient powered by cooling and energy injected from the central newborn NS via magnetic dipole radiation, which depends on the dipole factor $D = B_d^2/P_0^4$, with $B_d$ and $P_0$ being the surface magnetic field strength and initial rotation period. Observations of these transients will provide direct evidence of non-explosive DWD mergers, charac",
-      "url": "http://arxiv.org/abs/2612.15323v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "The impact of detector design on inspiral tests of general relativity with Cosmic Explorer and Einstein Telescope",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "Next-generation (XG) gravitational-wave (GW) observatories, such as Cosmic Explorer (CE) and the Einstein Telescope (ET), will enable precision tests of general relativity with high signal-to-noise ratio observations. We forecast constraints on parametrized post-Newtonian (PN) inspiral-phase deviations across different detector networks, systematically assessing the impact of CE mirror coatings, circulating optical power, and low-frequency sensitivity at different PN orders. We implement deviations at arbitrary PN order in the IMRPhenomD and IMRPhenomHM waveform models within gwfast, and perform Fisher-matrix forecasts for a one-year binary black hole catalog informed by LIGO-Virgo-KAGRA obs",
-      "url": "http://arxiv.org/abs/2612.15317v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Mapping Compact Stars Through Dimensionality Reduction and Clustering",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "In previous work, we demonstrated that supervised machine-learning methods can distinguish hadronic and quark-star configurations with high accuracy. Here, we investigate whether this distinction can also be recovered through clustering by exploiting the geometric structure of compact-star parameter space. We analyze 37528 stellar configurations generated from 3991 equations of state (EoSs), described by five features: mass, radius, the logarithm of the tidal deformability, the tidal Love number, and central pressure. We compare clustering in the original feature space with clustering after dimensionality reduction using principal component analysis (PCA), Isomap, UMAP, and PaCMAP. A systema",
-      "url": "http://arxiv.org/abs/2612.15243v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Sub-Solar $^{12}$CO/$^{13}$CO ratio detected in the atmosphere of YSES 1 b with GRAVITY at VLTI",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "Chemistry has the potential to unravel the diversity of exoplanets by linking their observed compositions to the physical and chemical conditions under which they formed and evolved within protoplanetary disks. Recent detections of rare isotopologs in exoplanetary atmospheres offer a new diagnostic that has long been used to study the physical and chemical evolution of star-forming regions. We used the GRAVITY instrument with the four 8.2 m telescopes of the Very Large Telescope Interferometer to observe the K-band spectrum of YSES 1 b with high resolution (R= 4000). We characterized the atmosphere of YSES 1 b using the Pyrat Bay retrieval framework, which employs Bayesian nested sampling to",
-      "url": "http://arxiv.org/abs/2612.15195v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A paucity of low-mass black holes in Gaia DR4 binaries",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "How massive stars form black holes at the end of their lives remains an open question in stellar astrophysics. Measuring the mass function of black holes can provide important insights into this issue. In particular, observationally determining to what extent neutron stars and black holes are separated by a mass gap would place strong constraints on models of core-collapse supernova. A preliminary mass gap between neutron stars and black holes, from 2.5 to 5 solar masses, has emerged from X-ray binary studies, while gravitational-wave observations reveal one object that might populate this gap. Here we use astrometric and spectroscopic orbits from the Gaia Data Release 4 to trace the mass sp",
-      "url": "http://arxiv.org/abs/2612.15148v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Pulsars associated with LHAASO sources",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "The first LHAASO catalog revealed 90 $γ$-ray sources emitting in the multi-TeV domain, with more than half detected above 100 TeV. The origin of these ultra-high-energy emitters remains largely unknown. However, a simple spatial inspection of their surroundings often reveals the presence of one or more pulsars. From a theoretical standpoint, highly energetic pulsars are capable of powering most of the sources detected at PeV energies to date, raising the possibility that pulsars may account for a large fraction (if not all) of the Galactic ultra-high-energy $γ$-ray population. In this work, we test this scenario through a comprehensive statistical investigation of the counterparts of multi-T",
-      "url": "http://arxiv.org/abs/2612.15056v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Storms are Brewing in Orion: The First Near-Infrared Catalog of Flaring Substellar Objects in the Orion Nebula Cluster",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "The JWST/NIRCam time-series program GO #8155 monitored over a hundred young substellar worlds in the Orion Nebula Cluster ($1-3$ Myr). In our subsequent analysis, we found many forms of variability expected at these young ages; however, we did not anticipate the detection of flare candidates extending into the planetary-mass regime. In just 36 hr of observations, we identify 13 short-duration flare candidates on 11 sources spanning the planetary-mass ($9.3^{+3.8}_{-2.7} M_\\mathrm{J}$) to low-mass stellar ($81.5^{+18.0}_{-53.3} M_\\mathrm{J}$) regime. We detect brightening events ranging from about $0.6-10$% and fit a suite of flare models, deriving amplitudes of $0.006-0.105$ mag, equivalent ",
-      "url": "http://arxiv.org/abs/2612.15026v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Nuclear X-ray--Balmer coupling and parsec-scale radio decoupling in local little red dot analogs",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "Little red dots (LRDs) discovered by the James Webb Space Telescope may trace early black hole growth shrouded by dense gas, yet most remain undetected in X-rays and radio. Using 44 local analogs, nine with pointed X-ray observations, we probe nuclear gas and outflows from the $10^{-5}$ pc corona and $10^{-2}$ pc broad-line region (BLR) to $>1$ pc radio plasma. Across seven analogs with broad-line Balmer decrement constraints, rest-frame 2--10 keV output relative to expectation drops from a 0.33 dex excess to a $\\ge 2.28$ dex deficit as the decrement rises, matching the Balmer-break trend. Radio efficiency shows no monotonic trend with Balmer diagnostics or X-ray weakness. Instead, the moder",
-      "url": "http://arxiv.org/abs/2612.15003v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "3D Model Spectra of White Dwarfs Accreting Planetary Debris",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "Metal-polluted white dwarf atmospheres enable the inference of the bulk chemical composition of rocky exoplanetary debris. However, current studies using one dimensional (1D) model atmospheres based on the mixing-length theory may not accurately reproduce the detailed line profiles of accreted metals, due to their simplified treatment of convection. In this work, we present the first investigation of metal line formation in these atmospheres using three dimensional (3D) radiation-hydrodynamics simulations with CO5BOLD. We model two hydrogen-atmosphere white dwarfs: G29-38 and GD 56, and one helium-atmosphere white dwarf: GD 424, all with convective atmospheres and effective temperatures rang",
-      "url": "http://arxiv.org/abs/2612.14858v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "On the distances to the Galactic shell-like supernova remnants",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-09",
-      "summary": "Determining distances to Galactic supernova remnants (SNRs) is a highly demanding task, principally because radio astronomy techniques remain the main observational tool for exploring these objects. When an SNR is detected solely in the radio regime, the available distance determination methods carry high uncertainties. Consequently, this paper reviews distance determination methods for Galactic SNRs, expanding beyond radio-based techniques to incorporate multi-wavelength approaches. Additionally, we discuss the spatial distribution of shell-like SNRs throughout the entire Galaxy and provide a detailed analysis of how various selection effects influence the completeness of the Galactic SNR s",
-      "url": "http://arxiv.org/abs/2612.14798v1",
       "image": "",
       "type": "research"
     }
