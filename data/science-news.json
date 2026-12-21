@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T08:18:50.608085+00:00",
+  "lastUpdated": "2026-12-21T09:03:55.524985+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -142,6 +142,16 @@
       "type": "research"
     },
     {
+      "title": "Changes in paired cervical microbiota profiles over 48 hours during intravenous benzylpenicillin exposure in women with late PPROM who had neither intra-amniotic inflammation nor microbial invasion of the amniotic cavity at admission: a pilot study.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Dec",
+      "summary": "changes in paired cervical microbiota profiles over 48 hours during intravenous benzylpenicillin exposure in women with late pprom who had neither intra amniotic inflammation nor microbial invasion of the amniotic cavity at admission a pilot study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218153/",
+      "image": "",
+      "type": "research"
+    },
+    {
       "title": "ClinicalAge, a framework for modelling ageing trajectories from longitudinal electronic health records in the UK: a model development and validation study.",
       "category": "Medical Research",
       "source": "PubMed",
@@ -158,6 +168,156 @@
       "publishedAt": "2027",
       "summary": "clinical characteristics epidemiology and outcomes of infective endocarditis in a predominantly hispanic community at the us mexico border a single tertiary center experience",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180622/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "We present the first dedicated search for pulsar auto- and cross-correlations induced by ultralight axion-like dark matter (ALDM) in timing, using the third data release of the Parkes Pulsar Timing Array (PTA) program. Pulsar correlations capture the spatial and temporal coherence of the macroscopic ALDM wave field, offering a powerful diagnostic to separate genuine signals from noise. We validate our new methodology with mock analysis. For the Parkes data, we find no evidence of ALDM correlations and establish limits which begin to exclude ALDM as the entirety of the local dark matter at 95% credibility for the low mass regime.",
+      "url": "http://arxiv.org/abs/2612.31329v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Evolving X-ray Foreground Absorption and Synchrotron Self-Absorption in the First Two Pulses of GRB 250704B",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "GRB~250704B exhibited two gamma-ray pulses during its initial prompt emission, but only the second pulse had a detected soft X-ray counterpart. Extrapolating the Pulse~1 gamma-ray spectrum into soft X-rays overpredicts the observational upper limits. We investigate evolving foreground absorption and synchrotron self-absorption (SSA) as possible explanations. In our illustrative foreground model, the reference column decreases by a factor of 40 between $t=0.2$ and $0.8$~s, while the effective absorbing column decreases by a factor of 300, from $6.75\\times10^{23}$ to $2.25\\times10^{21}$~cm$^{-2}$. The resulting single-epoch spectra place the predicted Pulse~1 fluxes below all three EP-WXT uppe",
+      "url": "http://arxiv.org/abs/2612.31240v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Black hole spectroscopy: beyond quasinormal modes",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "This paper shows that black-hole ringdown --- the final stage of a merger, where the gravitational-wave frequency can be described in terms of the remnant --- starts $\\sim 10M - 15M$ before the peak strain. The early part of the ringdown contains a prompt, direct wave alongside the quasinormal modes (QNMs). By including the direct wave, we show that ringdown analyses can be performed from earlier start times and with substantially higher signal-to-noise ratios than with QNM-only models.",
+      "url": "http://arxiv.org/abs/2612.31193v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Impact of Individual Astrophysical Constraints on Bayesian Inference of Bosonic Dark Matter in Neutron Stars",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "We investigate how individual astrophysical constraints shape the inferred properties of self-interacting bosonic dark matter (DM) in neutron stars and how DM affects the inference of the nuclear symmetry-energy slope $L_{\\rm sym}$ and skewness parameter $Q_{\\rm sat}$. Extending our previous Bayesian analysis over a set of covariant density-functional equations of state (EOSs), we separately examine four NICER pulsar mass--radius measurements from the Amsterdam and Maryland/Illinois analyses and the GW170817 tidal-deformability constraint. The inferred boson mass shows generally similar trends between the two NICER analyses, except for PSR J0437$-$4715. The combined boson-mass posteriors pea",
+      "url": "http://arxiv.org/abs/2612.31166v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Tidal disruption events as probes of supermassive black-hole binarity: the case of AT2018fyk",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "Tidal disruption events (TDEs) can probe the quiescent black hole population in galactic nuclei. Some of these should be black hole binaries deriving from recent galaxy mergers, and a potential observational diagnostic is a mismatch between the black-hole mass inferred from a disc-dominated X-ray spectrum and that expected from the host galaxy. We demonstrate explicitly that such a mismatch occurs in the TDE AT2018fyk. This follows a fairly standard TDE spectral evolution, going from soft (disc-dominated) to harder (corona-dominated) states, but crucially there are XMM-Newton data of one of the soft spectra which shows a very clean disc shape, with a clear break to a much weaker $Γ\\sim2$ tai",
+      "url": "http://arxiv.org/abs/2612.31160v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Cosmological parameters measurements with very-high energy gamma rays",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "The extragalactic background light (EBL), the sum of all emissions from astrophysical objects since the cosmic dark ages, can act as a target photon field for very-high energy (VHE; $E > 100$ GeV) $γ$-rays. In this talk, we present the possible measurements enabled by this interaction, spanning both particle physics and cosmology. In particular, based on the results from the past decades of $γ$-ray astronomy, we present constraints on the decay rate of hypothetical axion-like particles, as well as the current and potential future $γ$-ray cosmology measurements of the local expansion rate of the Universe, the Hubble constant $H_0$.",
+      "url": "http://arxiv.org/abs/2612.31143v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "SN 2026ahvu in NGC 1433: A Type Ia supernova, a 50 mm telescope and a disputed distance",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "SN 2026ahvu, discovered on 2026 November 2 in the barred spiral NGC 1433, is one of the nearest Type Ia supernovae of recent years, peaking near magnitude 12. I present five epochs of three-channel photometry obtained with a 50 mm Seestar S50 smart telescope from an urban site, calibrated against APASS comparison stars, and fit them with the SALT3 light-curve model. Despite the modest instrument, the fit recovers the time of B-band maximum to within about six hours of the professional result of Seth et al. (2026) and a nearly identical stretch ($x_1 = 0.19 \\pm 0.27$ vs $0.18$). The red channel, calibrated in Sloan $r'$, reproduces the professional model to within 0.04 mag. The color, and the",
+      "url": "http://arxiv.org/abs/2612.31125v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Data-driven improvement of HE to VHE extrapolation schemes of AGN spectra",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "Over the past three decades, more than seventy blazars have been detected at very high energies (VHE; E > 0.1 TeV) by the current generation of imaging atmospheric Cherenkov telescopes (IACTs). Since these instruments require precise pointing for observations, potential new sources must be identified in advance of detection. A common method for this identification is the extrapolation of spectra from sources observed at high energies (HE; E > 0.1 GeV) by the Large Area Telescope (LAT) on board the Fermi satellite. However, the assumptions underlying these extrapolation schemes must be carefully evaluated to yield reliable predictions. In this study, we compare different extrapolation schemes",
+      "url": "http://arxiv.org/abs/2612.31109v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Carbon dioxide and evidence for water in the hottest known exo-Neptune",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "Despite its name, the hot Neptune desert is not totally devoid of planets. How these planets retain their atmospheres against stellar irradiation is an open question, potentially due to high atmospheric metallicity and low stellar activity. Complicating this, migration may also strongly shape the desert, as stars hosting desert planets have high metallicity much like Hot Jupiter hosts. As such, some desert planets may be stripped Hot Jupiter cores, and we test this using the hottest known exo-Neptune $(T_{eq}\\sim2000~\\mathrm{K})$ and desert denizen \\ltt{}. We observe strong \\dioxide{} absorption and find evidence for \\water{} in \\ltt{}'s atmosphere from \\jwst{}/NIRSpec G395H secondary eclips",
+      "url": "http://arxiv.org/abs/2612.31088v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Rotation Agreement of the Nested Jet and Wind with the Th 28 Disk Revealed by VLT/ERIS",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "Understanding how young stellar outflows remove angular momentum requires resolving their rotation close to the launching region. Th 28 is a test case because optical measurements suggested a sense of jet rotation opposite to that of the disk, while later observations revealed precession in the inner jet, which can mimic jet rotation. We present adaptive-optics-assisted integral-field spectroscopy of Th 28 in the $H$ and $K$ bands obtained with the Enhanced Resolution Imager and Spectrograph (ERIS) at the Very Large Telescope (VLT) at an angular resolution of $\\sim 0.05^{\\prime\\prime}$ ($\\sim 8$ au) and a resolving power of $R \\simeq 10{,}000$. The data spatially and spectrally resolve the c",
+      "url": "http://arxiv.org/abs/2612.31021v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 Years of Fermi-LAT data",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "We search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 years of Fermi-LAT data in the energy range 1 GeV--1 TeV. Our likelihood analysis combines improved background modeling, control-region constraints on systematic uncertainties, and a detailed treatment of energy dispersion, substantially enhancing sensitivity to weak spectral features. No significant signal is found. We obtain the strongest Fermi-LAT constraints to date on dark matter annihilation or decay into monochromatic gamma rays, improving previous limits by up to two orders of magnitude below 10 GeV. We constrain annihilation cross sections down to $10^{-31}$ cm$^{3}$/s, well b",
+      "url": "http://arxiv.org/abs/2612.30895v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Three Kreutz comet candidates in recent Parker Solar Probe/WISPR encounters",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "We report a systematic search for Kreutz sungrazing comets in public Parker Solar Probe/WISPR data from Encounters 22-28 (2024 December-2026 June), and three comet candidates found in Encounters 23, 26 and 28. The official Sungrazer list of Parker Solar Probe comets ends at PSP-0020 (2023 November), although official WISPR encounter summaries state that Kreutz sungrazers are visible in several recent encounters with identities still to be determined. We mined public WISPR inner-telescope Level-3 images with a shift-and-add detector using running differences, a Kreutz motion prior and complete visual vetting. On backtest windows with six known PSP comets it recovers four (67%), with 0-1 false",
+      "url": "http://arxiv.org/abs/2612.30821v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "Gaia DR4 provides epoch astrometry for over two billion sources, many of which show evidence for nonlinear motion. We process these data with an open-source pipeline to construct a catalog of binary orbits, the OpenOrbit catalog. We empirically calibrate epoch-level uncertainties as a function of color and magnitude, accounting for covariances between CCD measurements within a transit and time-variable, color-dependent offsets between Gaia's two telescopes. After cuts on orbital significance, goodness of fit, and potential systematics, the search yields 4.14 million orbital solutions, of which 3.67 million pass all quality flags. The catalog contains 0.56 million sources without orbital or a",
+      "url": "http://arxiv.org/abs/2612.30798v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Ultracool Dwarfs in the First Public Roman Slitless Spectra",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "We searched the first public slitless spectra of the Nancy Grace Roman Space Telescope for ultracool dwarfs. The observations of nine fields came without extracted spectra, trace models or flux calibration. We calibrated the spectra with field stars and imaging catalogues and classified sources with S/N $\\geq 10$ in any of three spectral windows. We tested the method in the Euclid Deep Field North, where one programme observed at two roll angles. Light from uncatalogued sources raises the window noise to 2-6 times the photon and read noise. Comparing the two roll angles removes most of the resulting false dwarfs. This programme yields 130 ultracool dwarfs, with estimated purities of 93%, 77%",
+      "url": "http://arxiv.org/abs/2612.30788v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Self-consistent Magnetic Forces and Nonlinear Induction in Hot Jupiter Atmospheres",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-18",
+      "summary": "Hot Jupiter atmospheric dynamics are strongly influenced by magnetic effects depending on equilibrium temperature. This study uses three-dimensional anelastic simulations to explore the transition from weak magnetic induction to strongly nonlinear magnetohydrodynamic (MHD) coupling. The models vary electrical conductivity to represent equilibrium temperatures of 1000-2000 K with imposed planetary dipole strengths of 2.5-10 G. Results show that above 1500 K, magnetic feedback suppresses coherent zonal circulation, enhances meridional motions, and increases flow non-axisymmetry. Across this transition, azimuthal flows shrink from 10 km/s to 2 km/s, while induced horizontal fields reach 100 G. ",
+      "url": "http://arxiv.org/abs/2612.30785v1",
       "image": "",
       "type": "research"
     },
@@ -438,166 +598,6 @@
       "publishedAt": "2026-12-16",
       "summary": "We analyze the effects of general relativity on the secular dynamics of hierarchical triple systems, taking into account relativistic three-body terms in the post-Newtonian equations of motion, called ``cross terms''. We then apply the ``two-timescale'' method to the Lagrange planetary equations for the evolution of osculating orbit elements of the inner and outer orbits. At first order in perturbation theory, each orbit element is assigned its zeroth order average value, and the equations are averaged over the orbital timescales to obtain the secular change in each averaged orbit element over the perturbative timescale. This leads to the familiar post-Newtonian pericenter advances of the tw",
       "url": "http://arxiv.org/abs/2612.26925v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "The VLA Study at High Angular Resolution of Disc Substructures (V-SHARDS) II. Characterizing the dust content in the rings of GM Aur",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "Characterizing the dust content of protoplanetary disks is key to understanding the beginning stages of planet formation. We characterize the dust properties in the first (B40) and second (B84) rings of the transitional disk around GM Aur by modeling previously reported ALMA and new high-resolution VLA Ka (9.1 mm) observations. We inferred the radial variations in dust properties by modeling ALMA Band 6, 4, and VLA Ka observations, convolved at a common resolution of 70 mas. To better constrain the results, we incorporated informed priors from a lower-resolution (0.22\") dataset including Band 3 and 7 observations. We explored refractory organics (\"DSHARP\") and simple amorphous carbons (\"Zubk",
-      "url": "http://arxiv.org/abs/2612.26862v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Mapping neutrino effective properties beyond ordinary matter: $μ$-$τ$ interchange symmetry and the $δ_{CP}$ phase",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "A background medium changes the neutrino's effective mass splittings, mixing and CP violation through the Mikheyev--Smirnov--Wolfenstein (MSW) effect. For ordinary matter the potential acts on the electron flavor only, and the effective parameters are known along a single line of the space of backgrounds. Media in which the muon- and tau-flavor potentials are both sizable and different, such as hot plasmas containing muons, muonized proto-neutron stars, or non-standard interactions, lie off that line. We map the effective squared-mass splittings, mixing amplitudes and Jarlskog invariant over the full plane of flavor-diagonal potentials $(a_μ, a_τ)$, for both mass orderings, with the NuFIT 6.",
-      "url": "http://arxiv.org/abs/2612.26807v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "We report the discovery and confirmation of two new systems of transiting exocomets, WISE J045959.96-084136.7 and TYC 8830-410-1, doubling the number of transiting exocomet systems. These systems were detected through comprehensive analysis of archival TESS data of extreme debris disk hosts, which are hypothesized to be undergoing a transient period of increased dynamical activity that could perturb planetesimals. We identify 76 distinct exocomet transits in J045959.96-084136.7 across three sectors of TESS data with absorption depths of 1-17\\% and a corresponding transit rate of 0.71 comets day$^{-1}$. In contrast, we identify 3 exocomet transits and 29 undefined transiting debris events aro",
-      "url": "http://arxiv.org/abs/2612.25147v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "Determining the prevalence of life in the Solar neighborhood requires the atmospheric characterization of a few dozen nearby temperate terrestrial exoplanets. This requirement drives the architecture selection for the LIFE space mission, which features a formation-flying nulling interferometer observing in the mid-infrared. To facilitate this selection process, we develop an end-to-end framework to estimate the exoplanet detection yield of an arbitrary instrument architecture while explicitly considering correlated instrumental errors and their treatment. We apply it to compare the performance of three architectures previously considered for LIFE: a dual Bracewell nuller in an X-configuratio",
-      "url": "http://arxiv.org/abs/2612.25120v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Orbital eccentricity or detector noise? The case of GW191204_171526",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "Orbital eccentricity is a key signature of dynamical binary formation, but a robust claim requires knowing how often detector noise alone mimics it. We present a framework that combines inference with independent eccentric waveform families, physical consistency tests and a calibration of the Bayes factor in real detector noise, and apply it to GW191204_171526, a novel eccentric binary black-hole candidate with the most consistent support for orbital eccentricity in our analysis of LIGO-Virgo-KAGRA O1--O4a events (network signal-to-noise ratio, SNR, $\\sim 17$). Eccentric phenomenological and effective-one-body models yield consistent source parameters with a measured orbital eccentricity $e_",
-      "url": "http://arxiv.org/abs/2612.25082v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Sample Size Requirements for Detecting Age Evolution of the Planet Radius Distribution",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "The radius distribution of small, close-in exoplanets is predicted to evolve with stellar age. Measuring this evolution requires comparing occurrence rates across age-selected stellar subsamples. Small sample sizes and imprecise stellar ages have historically prevented robust inference. We present a simulation-based inference framework for the planet radius distribution, coupling a forward model of transit survey observations, including per-star detection completeness and radius measurement noise, to an amortized neural posterior estimator. Once trained on simulated observations, the network returns full posteriors in milliseconds, making it feasible to marginalize over stellar age uncertain",
-      "url": "http://arxiv.org/abs/2612.25031v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Outer Lagrangian point mass loss is a crucial but underappreciated process in massive binary evolution",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "Two observational puzzles challenge our understanding of massive binary evolution: the scarcity of long-period Wolf-Rayet (WR) binaries and the higher component masses of observed wind-fed black hole high-mass X-ray binaries (BH-HMXBs) compared with model predictions. Both populations can represent stages in gravitational-wave source formation, with mass transfer between massive stars playing a central role in shaping their evolution. Here, we incorporate mass loss through the outer Lagrangian point (L2), with the mass-loss fraction set by a physically motivated model of disk-stream interactions, into detailed binary simulations. Using extensive model grids and binary population synthesis, w",
-      "url": "http://arxiv.org/abs/2612.24991v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Exomoon searches in stellar light curves within seconds using vernier coordinates",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "The planets of the Solar System host hundreds of moons, but no moon around an extrasolar planet (exomoon) has been confirmed. In space-based stellar photometry, photodynamical transit searches compare the Bayesian evidence of planet-moon and planet-only models, but current software needs hours per planet, too slow for Kepler and soon PLATO. Moreover, because transits sample the moon's orbit only once per planetary revolution, its period posterior fractures into hundreds of narrow aliases, which nested sampling in period-phase space explores with $\\sim 10^9$ likelihood evaluations, often without reproducible evidences. Our goal is to make photodynamical exomoon searches reproducible and fast ",
-      "url": "http://arxiv.org/abs/2612.24953v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Probing Kink-Driven Nonthermal Emission in Jets Using 3D PIC Simulations",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "Relativistic jets are thought to be magnetically dominated at launch, raising the question of how magnetic energy is transferred to the particles that produce their nonthermal emission. One candidate is the kink instability, a helical distortion of the jet that can drive magnetic dissipation. We use three- dimensional particle-in-cell simulations of a jet column with and without synchrotron cooling to study how radiative losses affect the instability and the polarization of the emitted light. Strong cooling leaves the global kink dynamics and magnetic energy dissipation nearly unchanged. It confines the X-ray emission to the vicinity of current sheets, while optical emission arises from a la",
-      "url": "http://arxiv.org/abs/2612.24930v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "SN2024kth, a fast-evolving suspected Type Ib/Ibn supernova",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "We report on follow-up observations of SN2024kth, a fast-evolving transient identified in the Zwicky Transient Facility (ZTF) data stream. We find its redshift to be $z = 0.0672$, and its peak $g$-band absolute magnitude to be $M_g \\simeq -19.0$ mag. It rose to peak and faded to half maximum in $\\sim 6$ days, and was blue at peak ($g-r \\sim -0.3$ mag) but quickly became redder post-peak. Spectroscopic follow-up revealed a P-Cygni HeI$λ$5876 feature. We conclude that it is either a fast Type Ib or Type Ibn supernova. This event highlights the importance of rapid spectral follow-up to eliminate false positives which could contaminate LFBOT samples and affect rate calculations.",
-      "url": "http://arxiv.org/abs/2612.24926v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Reconstructing and interpreting waveform deviations in gravitational-wave astronomy",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "Robustly characterizing the properties of compact binaries, testing general relativity, and probing astrophysical environments are key science objectives of gravitational-wave astronomy. Pursuing them requires comparing different waveform models to determine which best describes the data. Each model requires its own analysis, which ties the data characterization to the model used to interpret it. This is a significant limitation when the available models are incomplete or inaccurate, and repeating the analysis for each model is becoming computationally prohibitive as the number of observations grows. In this work, we implement a two-step framework that decouples the characterization of the d",
-      "url": "http://arxiv.org/abs/2612.24908v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "The elevated Bond albedo and flat panchromatic transmission spectrum of the benchmark sub-Neptune GJ 1214 b present a challenge that aerosol models have struggled to simultaneously explain. Here, we study how microphysical clouds, hazes, and their interactions shape the reflected light of warm sub-Neptunes, using a grid of coupled cloud-haze CARMA simulations spanning a wide range of metallicities, haze production rates, vertical mixing strengths, and cloud-haze interaction strengths. Weak vertical mixing promotes haze coagulative growth to large particle sizes, producing higher single scattering albedos that elevate the near-infrared geometric albedo. We demonstrate that the phase integral ",
-      "url": "http://arxiv.org/abs/2612.24871v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Going beyond next-to-leading order: quantifying uncertainties in the Fermi liquid description of dense nuclear matter",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "Fermi liquid theory provides a description of degenerate fermionic matter at low temperature. In this work, we extend the Sommerfeld expansion of Fermi liquid theory in temperature from next-to-leading order to next-to-next-to-leading order, allowing us to access enough orders to perform uncertainty quantification on the series. We apply this extended prescription to a beyond mean field theory equation of state, and quantify the uncertainties from all missing higher orders by employing the BUQEYE truncation error model to the entropy density. This produces statistically rigorous, order-by-order uncertainties that can then be propagated to subsequently computed thermal properties; to demonstr",
-      "url": "http://arxiv.org/abs/2612.24814v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Neutrinos in Core-Collapse Supernovae: Physics, Signals, and Observability",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "Core-collapse supernovae emit most of the gravitational binding energy liberated during collapse as neutrinos, making the neutrino burst one of the most direct probes of the central engine of stellar collapse. This review summarizes the current understanding of supernova neutrino emission from collapse through protoneutron-star cooling, with emphasis on the physical ingredients that determine the source-frame luminosities, spectra, and temporal structure of the signal. We discuss how microphysical opacities, radiation transport, finite-temperature nuclear physics, multidimensional hydrodynamics, accretion, and remnant evolution shape the neutronization, accretion, and cooling phases. The dep",
-      "url": "http://arxiv.org/abs/2612.24772v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Neutron stars or primordial black holes? What the strain data of a sub-solar candidate can decide",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "A compact binary lighter than the Sun would point to a new formation channel: its components could be primordial black holes (PBHs) or sub-solar neutron stars (NSs). Tides separate the two, but candidates are found near the detection threshold, in a single realisation of detector noise. We compare NS and PBH binaries by their Bayes factor $\\mathcal{B}$, with the NS hypothesis drawn from a nuclear equation-of-state posterior, at an optimal network signal-to-noise ratio of 9 and for components between 0.3 and 1.0 solar masses. In data without noise every signal up to a chirp mass of 0.425 solar masses receives a strong verdict for the true hypothesis. In Gaussian noise $\\ln\\mathcal{B}$ falls o",
-      "url": "http://arxiv.org/abs/2612.24744v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Enhanced Mass Loss in Off-Axis Stellar Collisions Involving Terminal-Age Main-Sequence Stars",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-15",
-      "summary": "Stellar collisions are frequent in dense star clusters and may produce blue stragglers and intermediate-mass black hole progenitors. $N$-body cluster simulations usually treat these events with sticky-sphere approximations or fitting formulae calibrated on collisions between low-mass main-sequence stars, and the mass loss from collisions involving massive, evolved stars is poorly constrained. We present high-resolution smoothed-particle hydrodynamics (SPH) simulations of collisions of a $60\\,\\mathrm{M}_\\odot$ primary at zero-age (ZAMS) or terminal-age (TAMS) main sequence with secondaries of the same age. We explore mass ratios $0.2\\leq q\\leq1$ (ZAMS) and $0.01\\leq q\\leq0.6$ (TAMS) in head-o",
-      "url": "http://arxiv.org/abs/2612.24725v1",
       "image": "",
       "type": "research"
     }
