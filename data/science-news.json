@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T09:03:55.524985+00:00",
+  "lastUpdated": "2026-12-22T09:04:59.284711+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -168,6 +168,156 @@
       "publishedAt": "2027",
       "summary": "clinical characteristics epidemiology and outcomes of infective endocarditis in a predominantly hispanic community at the us mexico border a single tertiary center experience",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180622/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Birth radius trends of giant planets reflect the Galactic metallicity gradient",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "Recent studies suggest giant planet hosts formed in the inner Galactic disc before migrating outwards. Given the radial metallicity gradient, however, this could reflect either an intrinsic preference for metal-rich hosts or enhanced formation at higher inner disc surface densities, mimicking a planet-metallicity correlation. We test these hypotheses using homogeneous Gaia DR4 data for 530 hot Jupiter (HJ), 103 TESS warm Jupiter (WJ), and 482 astrometric cold Jupiter (CJ) hosts alongside 88,720 field controls. Unmatched birth radii place HJ and CJ hosts 1.5 and 2.8 kpc inwards of the field. However, matching controls in metallicity and effective temperature eliminates the HJ offset and nearl",
+      "url": "http://arxiv.org/abs/2612.35518v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "A Luminous Common-Envelope Progenitor Candidate for the Type Ia-CSM SN 2026sqf",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "We present an analysis of the candidate progenitor system of SN 2026sqf in NGC 3310 ($d\\sim18\\,{\\rm Mpc}$), the nearest Type Ia supernova (SN) interacting with circumstellar material (CSM) to date and the first with a directly detected candidate progenitor system. Pre-explosion James Webb Space Telescope imaging of NGC 3310, 0.3-2.2 yr before explosion, reveals a luminous, red point source with a rising spectral energy distribution (SED) from 1.5-18 $μ$m. Modeling the SED with DUSTY, we find extended ($r\\sim10^{16-17}$ cm) dust with a declining dust mass-loss history over the last $\\sim400\\,{\\rm yr}$, heated by a $\\sim4500\\,{\\rm K}$, $5\\times10^4\\,{L_{\\odot}}$ central source. If formed by st",
+      "url": "http://arxiv.org/abs/2612.35463v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "An implementation of the Semi-RMHD equations in the PLUTO code",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "We present an implementation of the semi-relativistic magnetohydrodynamic (Semi-RMHD) equations in the PLUTO code for simulating dynamics of plasmas with relativistic Alfvén speeds but non-relativistic bulk and sound speeds. We implement HLL and a novel HLLC Riemann solver for Semi-RMHD, and derive the HLLC intermediate states for both non-zero and vanishing normal magnetic field. The numerical implementation is validated through a series of 1D and 2D tests, with comparisons against the magnetohydrodynamic (MHD) and relativistic magnetohydrodynamic (RMHD) formulations in PLUTO. A wide parameter study of the Alfvén wave test and the Fast and Slow wave test demonstrates that Semi-RMHD solution",
+      "url": "http://arxiv.org/abs/2612.35422v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "JWST COMPASS: NIRSpec/G395H Observations of super-Earth HD 15337 b",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "We present a 2.87-5.14 $μ$m JWST NIRSpec/G395H transmission spectrum of the 1.77 R$_{\\oplus}$, 6.5 M$_{\\oplus}$, Teq = 1006 K super-Earth HD 15337 b (also known as TOI-402.01). This planet is located in a multiplanet system around a bright (V = 9) K1 star. Using the reduction pipelines ExoTiC-JEDI and Eureka!, we extract a spectrum at a resolution of ~30 pixels/bin, which results in 42 bins for NRS1 and 67 bins for NRS2, both with widths ~0.2 $μ$m. This corresponds to a median resolution of R ~ 160 for NRS1 and R ~ 220 for NRS2 with a median transit depth precision of ~31 ppm. The spectrum is consistent with a flat line when allowing for an offset between the two detectors. At this precision",
+      "url": "http://arxiv.org/abs/2612.35361v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "From Light Seeds to Quasars via Little Red Dots",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "If black holes (BHs) grow below the Eddington rate, the quasars observed at $z \\gtrsim 7.5$ can only be formed by heavy seeds. We argue that a BH growing faster is hidden in an opaque envelope that shines red at its Eddington luminosity, appearing as a Little Red Dot (LRD). Fitting merger-triggered growth to the masses of the quasars and to the LRDs, we find that the envelopes give light seeds the $e$-folds of growth they lack, and that the {abundance and luminosity functions of LRDs require} a BH in nearly every massive halo. The remnants of Pop-III stars are abundant enough, whereas seeds from Lyman--Werner direct collapse are too rare. Even abundant seeds are disfavoured above $\\sim10^5M_",
+      "url": "http://arxiv.org/abs/2612.35148v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Probing ultra-heavy dark matter with PANOSETI: Prospects for dwarf spheroidal searches",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "Ultra-heavy dark matter, with masses above 100 TeV, remains an under-explored region of parameter space in indirect dark matter searches. Self-annihilation or decay of these particles may produce very-high-energy gamma rays, motivating observations with instruments optimized at the highest energies. The Dark100 project will consist of an array of 7 telescopes, out of which 4 are currently deployed, using the Panoramic Search for Extraterrestrial Intelligence (PANOSETI) telescope system. It will operate as an imaging atmospheric Cherenkov telescope array, designed to probe gamma rays from tens of TeV up to the PeV scale. We aim to evaluate the sensitivity of the Dark100 array to gamma-ray sig",
+      "url": "http://arxiv.org/abs/2612.35092v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Electron neutrinos from a nearby supernova: Spectral reconstruction and mass ordering sensitivity with a ton-scale GAGG detector",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "Charged-current absorption on gadolinium offers a way to observe the electron-neutrino component of a nearby core-collapse supernova. We simulate the prompt energy response of an array of gadolinium gallium aluminum garnet (GAGG) crystals and study two observables at a benchmark distance of 168 pc. For a 20-solar-mass Nakazato model and adiabatic flavor conversion, 1 t of GAGG yields 419 selected signal events for normal mass ordering and 378 for inverted ordering over the full emission history. The approximate PIKACHU-based steady background is 0.067 event per ton in the first 100 ms above 3 MeV. In signal-only Poisson simulations, the larger of the two root-mean-square errors on the mean i",
+      "url": "http://arxiv.org/abs/2612.35062v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Radiative Axion Decay in Strongly Magnetized Neutron Stars at Finite Density and Temperature",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "We compute the radiative decay $χ\\toγγ$ of axions and axion-like particles (ALPs) in strongly magnetized neutron stars at finite temperature and chemical potential, combining the local Wess--Zumino vertex and massive electron triangle coherently on physical photon dispersion surfaces. Two magnetized regimes are evaluated quantitatively within a real-time framework (with zero-field thermal limits as normalization checks and a formal $E\\parallel B$ extension deferred to an appendix). First, for a massive ALP at rest with collinear photons in a degenerate magnetized gas ($T=0$), the density correction reduces to a finite Landau-orbital sum; in the soft limit, the unpaired lowest Landau level bl",
+      "url": "http://arxiv.org/abs/2612.35035v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Hyper-Accreting Neutrino-Cooled Disk in the Aftermath of a Black-hole Neutron-star Merger",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "We perform three-dimensional numerical-relativity neutrino-radiation magnetohydrodynamics simulations of black-hole neutron-star mergers, covering the final orbits and up to a hundred milliseconds after merger. The simulations employ a gray two-moment neutrino transport scheme with neutrino number evolution, updated weak interaction rates, and a mesh-refinement criterion that uniformly resolves the accretion disk down to $120\\,\\mathrm{m}$. The remnant disk is geometrically thick and hyperaccreting at a rate decreasing from $10$ to $0.1\\,M_\\odot/\\mathrm{s}$ and is characterized by approximately constant specific angular momentum ${\\sim}\\,8\\times10^{16}~\\mathrm{cm}^2/\\mathrm{s}$. Its evolution",
+      "url": "http://arxiv.org/abs/2612.35015v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "The Wavelength-Shifting Optical Module in Application to the IceCube Neutrino Observatory",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "The Wavelength-shifting Optical Module (WOM) is a novel photosensor concept developed as part of the upcoming Upgrade for the IceCube Neutrino Observatory. It uses the technique of wavelength shifting and total internal reflection to increase the photon light yield in the UV-regime of the Cherenkov spectrum. The decoupling of the effective area from the size of light sensors enhances the signal-to-noise-ratio. Twelve WOM modules will be deployed in the IceCube Upgrade to increase the photon detection efficiency and thus enhance future low-energy analyses. The general concept can also be applied at the future IceCube-Gen2 detector, where passive light collecting extensions to the optical sens",
+      "url": "http://arxiv.org/abs/2612.34959v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Atmospheric Escape and Replenishment in Planetary Systems: The State of the Art in Theory and Observations",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "The competition between atmospheric mass loss through escape to space versus replenishment by outgassing determines the formation, evolution, and ultimate fate of planetary atmospheres inside and outside the Solar System. New discoveries have been possible through space-based spectroscopy in a wide range of wavelengths, high-resolution ground-based spectroscopy in the optical and near-infrared, and in situ Solar System exploration. Providing theoretical models to interpret these observations remains an important challenge to advance our knowledge on the subject. On November 4-7, 2025, we held a science workshop entitled Atmospheric Escape and Replenishment in Planetary Systems, at the Space ",
+      "url": "http://arxiv.org/abs/2612.34943v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "First Results of the Auger Radio Infill SKALA Extension (ARISE)",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "The Auger Radio Infill SKALA Extension (ARISE) is a new radio detector array installed in 2025 at the Pierre Auger Observatory in Argentina. ARISE comprises 18 SKALA v2 antennas, each featuring two polarization channels, deployed within 100 m of a surface detector station in the 433 m array of the Observatory, where surface stations are complemented by underground muon detectors. This surface detector station provides the trigger for simultaneous readout of all ARISE antenna channels. The wide frequency range of ARISE, spanning 50-350 MHz, encompasses the sub-band of optimum signal-to-noise ratio for air-shower radio emission against the Galactic radio background and, in combination with the",
+      "url": "http://arxiv.org/abs/2612.34923v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "ALP-photon coupling constraints from three-year LHAASO observations of Mrk 421",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "Axion-like particles (ALPs) may mix with photons in astrophysical magnetic fields, imprinting spectral distortions on the very-high-energy (VHE) gamma-rays of blazars. The nearby BL Lac object Markarian 421 (Mrk 421; $z=0.031$) is a prime target for such a search. In this work, we constrain the ALP-photon coupling using three years of data, from 2021 to 2024, collected by Fermi-LAT and the Large High Altitude Air Shower Observatory (LHAASO). After the quiescent period in 2021, Mrk 421 entered an active phase in 2022, and 23 VHE outbursts were recorded during the campaign. We analyze the time-averaged broadband spectral energy distributions (SEDs) of the four calendar years 2021, 2022, 2023, ",
+      "url": "http://arxiv.org/abs/2612.34752v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Galactic-center counterpart of galaxy-cluster $\\sim70$ GeV WIMP annihilation lines",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "Self- and cross-annihilation lines consistent with $69.7^{+0.4}_{-1.0}$ and $74.5^{+1.1}_{-0.6}$ GeV weakly interacting massive particles (WIMPs) were reported as three $\\{γγ,γZ,γh\\}$ triads in distant Fermi-LAT galaxy clusters ($4.0σ$ trial-corrected), forming a nonad containing the $43.2$ GeV line reported in three nearby clusters ($2.7$-$4.3σ$); the combined significance exceeds $5σ$. For these fixed masses, $16.3$-year LAT data around the Galactic center (GC) are dominated by the $72.1$ GeV ($2.3σ$) cross-annihilation triad of a $1.9σ$ nonad, reaching $4.4σ$ and $4.6σ$ ($5.9σ$ and $6.1σ$) combined with distant (and also nearby) clusters. Even a blind scan of the GC picks, albeit at low s",
+      "url": "http://arxiv.org/abs/2612.34694v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Wind or jet? X-ray absorption in 1H 0323+342 in relation to a possible neutrino flare",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-21",
+      "summary": "On 2015 October 31, IceCube detected two neutrino events within 106 s from the direction of the jetted narrow-line Seyfert 1 galaxy 1H 0323+342, during $γ$-ray activity and X-ray absorption. I reanalysed the Swift and Fermi-LAT data of that period and the public IceCube data, and compared them with the $γ$-ray outburst of 2025 September, when no neutrinos were detected. An absorption edge at a rest-frame energy of $1.06\\pm0.05$ keV, with optical depth 0.6-1.0, is required at $\\geq99\\%$ confidence on October 22 and 31; its depth follows the soft X-ray flux of the corona, which varies together with the ultraviolet emission of the disc ($L_{\\rm disc}\\simeq7\\times10^{44}$ erg s$^{-1}$). The $γ$-",
+      "url": "http://arxiv.org/abs/2612.34409v1",
       "image": "",
       "type": "research"
     },
@@ -448,156 +598,6 @@
       "publishedAt": "2026-12-17",
       "summary": "Transit timing variations are well known to be difficult to fit due to the extremely multimodal posteriors in high-dimensional parameter space. The challenging geometry of these complex distributions requires a new sampling algorithm capable of identifying widely separated modes. This paper aims to develop an effective sampling algorithm that can easily handle the fitting of spiky multimodal distributions in high-dimensional parameter space, and provide the community with easy-to-use code. The NEEDLES algorithm defines a constant set of proposal sizes. By periodically oscillating the proposal sizes of parallel chains, it can explore the vicinity of a local mode in detail while still retainin",
       "url": "http://arxiv.org/abs/2612.28859v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "What's the speed limit for classical gravitational wave inference?",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "Parameter estimation and model comparison underpin many of the results in gravitational wave (GW) astronomy. As sensitivity improves, new detectors promise to come online, and catalogues grow, these techniques are pushed to their limits. Classical stochastic sampling methods remain a standard tool for this task, but are commonly thought of as computationally expensive. On the other hand, amortised simulation-based inference methods have set a definitive benchmark of seconds per event. In this work, we show that combining algorithmic development, hardware optimisation, and an adaptive inference pipeline finally brings full fidelity, flexible GW inference with classical sampling back in line w",
-      "url": "http://arxiv.org/abs/2612.28780v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Higher-$m$ $f$-mode Oscillations of Rapidly Rotating Neutron Stars in Full General Relativity",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "We present a comprehensive study of nonaxisymmetric $f$-mode oscillations in rapidly rotating neutron stars in full general relativity and present several asteroseismological relations. Using our time-domain code, which evolves both fluid and spacetime degrees of freedom without approximations, we compute $f$-mode frequencies for azimuthal indices $m = \\pm 2, \\ldots, \\pm 6$ across a large set of equilibrium stellar models. The dataset comprises 2114 neutron-star configurations based on six realistic equations of state and spans sequences of constant central density, constant gravitational mass, and constant baryon mass from the nonrotating limit to the mass-shedding threshold. We extract a t",
-      "url": "http://arxiv.org/abs/2612.28737v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Stellar and Planetary Oscillations including Rotation and Tides (SPORT): GPU-accelerated, non-perturbative calculations of normal modes and driven waves in rapid rotators",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "Rapid rotation complicates the process of computing asteroseismic oscillations and tidally driven waves in stars and gaseous planets. Centrifugal flattening and the Coriolis force add significantly to the numerical expense of such calculations, by making the eigenvalue and boundary value problems governing linear oscillations irreducibly two-dimensional. We present a domain-decomposed collocation method for computing both the oscillation modes and dynamical tides of centrifugally flattened fluid bodies that is fully non-perturbative with respect to the effects of barotropic rotation. Our approach includes a new spheroidal coordinate mapping, a parallelizable method for building global soluti",
-      "url": "http://arxiv.org/abs/2612.27218v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Close-in planets are more common around stars with Gaia DR4 giant planets",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "Whether close-in planets are more common in systems with outer giant planets provides a test of how planetary systems form. We combine a uniform sample of close-in planet candidates (0.5-16 d, 2-20 $\\mathrm{R}_\\oplus$) detected in TESS with outer giant planets from the Gaia DR4 exoplanet candidate catalogue. These outer planets are selected using Gaia data alone and consist mostly of super-Jupiters at 2-3 au. We measure the enhancement factor, $f = P(\\mathrm{inner}\\mid\\mathrm{outer})/P(\\mathrm{inner})$, starting with Gaia's outer giants, and calibrate TESS's sensitivity using control samples matched to each Gaia host. Based on 11 joint systems, weighted by the reliabilities of both planets, ",
-      "url": "http://arxiv.org/abs/2612.27197v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Complete four-loop pressure of cold and dense quark matter",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "Extending the weak-coupling expansion of the pressure of cold and dense quark matter to Next-to-Next-to-Next-to-Leading order (N3LO) has remained an open problem since the classic N2LO result of Freedman and McLerran in 1977. Here we present the complete N3LO pressure, including the previously unknown contribution from four-loop vacuum diagrams containing massless quark loops. We assess the perturbative uncertainty through renormalization-scale variation and by estimating the effect of missing higher-order contributions and compare the result to lower-order predictions.",
-      "url": "http://arxiv.org/abs/2612.27161v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Storms are Brewing in Orion: A Search for Additional Transiting Companions to Young Substellar Hosts in JWST Monitoring of the ONC",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "Despite the large population of confirmed transiting exoplanets, currently there are no known transiting planets younger than 3 Myr. Moreover, no transiting companions to substellar hosts have been discovered. However, the discovery of the STORM 58 transiting exomoon candidates in the JWST NIRCam light curves of the Orion Nebula Cluster (ONC) suggests that transit searches can be extended to younger, lower-mass hosts than previously explored. Here we conduct a transit search of over one hundred substellar light curves obtained through GO 8155 to identify additional transit-like signals. We visually identify about a dozen plausible single transit-like events, though we find none nearly as com",
-      "url": "http://arxiv.org/abs/2612.27142v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "The neutron star equation of state (EoS) can be probed through observations of binary neutron star coalescences in gravitational waves (GWs), as well as through electromagnetic (EM) observations of pulsars. The tool GWXtreme was developed to perform Bayesian model selection and hierarchical inference from independent GW observations, and has since been expanded to perform multi-messenger inference from GW and EM observations. However, the kernel density estimation (KDE) likelihood approximation method it uses is a computational bottleneck, as each likelihood evaluation scales with the number of posterior samples per event. This bottleneck poses a significant challenge for future EoS inferenc",
-      "url": "http://arxiv.org/abs/2612.27124v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Known Ultracool Dwarfs in Vera C. Rubin Observatory Early Data Preview 2",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "We analyze Vera C. Rubin Observatory Early Data Preview 2 photometry of 954 known nearby ultracool dwarfs. We provide median colors and smooth polynomial relationships as a function of spectral type from M7 to T8. These are suitable for photometrically classifying very-low-mass stars and brown dwarfs identified with the Legacy Survey of Space and Time (LSST). We compare LSST and Pan-STARRS1 photometry, and find differences from pre-survey expectations for the $y$ band: T dwarfs are ${\\sim}0.2$ mags fainter at $y$ than expected. We also analyze LSST measurements of faint ($18<z<23$) L dwarfs previously discovered with the Dark Energy Survey, dmeonstrating LSST can classify early L dwarfs to d",
-      "url": "http://arxiv.org/abs/2612.27105v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "The LIGO-Virgo-KAGRA (LVK) reported its first significant subsolar mass merger candidate during the last part of its fourth observing run. The candidate, S251112cm, was discovered on November 12, 2025, localized to 1681 sq. deg., at a distance of 93 $\\pm$ 27 Mpc, with a false alarm rate of 1 per 4 years. Given the exceptional nature of this merger event, we triggered Target-of-Opportunity follow-up observations of the event with the NSF-DOE Vera C. Rubin Observatory, starting two days after the merger. We obtained four epochs of observations, covering $\\sim35$% of the skymap probability over $\\sim800$ deg$^2$ in $g-$ and $i-$bands, to a depth of $g\\sim24.4$ mag and $i\\sim23.6$ mag, making it",
-      "url": "http://arxiv.org/abs/2612.27087v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "HD 165353: The Nearest Known Neutron-Star Candidate in a Binary, 250 Light-Years Away",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "Gaia DR4 shows that the G dwarf HD 165353, 77 pc (250 light-years) away, has an unseen companion of $M_2=1.40 [1.36,1.44] M_\\odot$ on a 9.8-yr orbit. This straddles the maximum white-dwarf (WD) mass (1.37-1.38 $M_\\odot$; $P(M_2>1.382)=0.67$). We first reported this companion on 2026 December 11 (doi:10.5281/zenodo.25082242). A later analysis by Shariat et al. (2026) reports $M_2=1.43\\pm0.04 M_\\odot$ for a host of $0.90\\pm0.05 M_\\odot$; for that host mass our mass function gives the same $M_2$ (1.43$\\pm$0.04). It is the nearest known neutron-star (NS) candidate in a binary in this sense: the nearest companion whose darkness is established by its light budget (single stars, twin pairs and inne",
-      "url": "http://arxiv.org/abs/2612.27051v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A three-dimensional atlas of the binary black hole population after GWTC-5",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "It is very likely that two or more distinct formation channels contribute to the merging binary black hole (BBH) population observed in gravitational waves (GWs). Estimating the relative contributions and properties of each channel is challenging, due to high uncertainties and possible overlaps between channels in the observable parameter space. We show a multi-dimensional BBH merger distribution deduced from GWTC-5 observations without restrictive model assumptions, to aid in disentangling such \"subpopulations\" and quantifying overall trends and correlations. Population inference is fundamentally limited by the detection count and uncertainties in binary properties: our adaptive KDE-based a",
-      "url": "http://arxiv.org/abs/2612.27030v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Chance coincidences and the odds of gravitational-wave--supernova associations",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "Only one gravitational-wave source has a confirmed electromagnetic counterpart, but associations with other transients continue to be proposed. A recent theoretical proposal is that disks formed in core-collapse supernovae fragment into compact objects that merge within hours to days of the explosion, so that a supernova could be accompanied by gravitational-wave merger signals. We calculate the Bayesian odds that a gravitational-wave candidate and a supernova share a common origin, using a framework that applies to any claimed electromagnetic counterpart. As a case study, we consider the association of the sub-threshold candidates S190910d and S190910h with the Type IIb supernova SN 2019rsq",
-      "url": "http://arxiv.org/abs/2612.27026v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Long, high-accuracy SpEC waveforms for black hole-neutron star binaries across mass ratio and tidal deformability",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "Black hole-neutron star (BHNS) mergers probe strong-field gravity, dense nuclear matter, and the transition between purely gravitational-wave sources and multimessenger systems. Accurate waveform models remain limited by sparse numerical-relativity coverage of the BHNS parameter space with simulations sufficiently long and accurate to capture tidal effects and disruption through late inspiral and merger. We address part of this gap with fifteen new BHNS simulations performed with the Spectral Einstein Code (SpEC). The simulations target non-spinning, non-eccentric BHNS systems in and around the tidal-disruption regime, spanning mass ratios $q=2.5$ to $5.0$ and neutron star tidal deformabilit",
-      "url": "http://arxiv.org/abs/2612.26964v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Filtering the action: a variational approach to relativistic turbulence",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "Relativistic fluid simulations of astrophysical sources, including binary neutron star mergers, struggle to capture the turbulent length scales. Effective models such as Large Eddy Simulation closures are therefore required. The systematic errors on inferred physical parameters induced by such closures are difficult to quantify, particularly due to coordinate gauge effects. We present an approach where effective models can be constructed at the level of the action. This allows for better understanding of the induced systematic errors. It also allows for the selection of an optimal effective model.",
-      "url": "http://arxiv.org/abs/2612.26957v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Higher-order effects in the dynamics of hierarchical triple systems. IV. Quadrupole-post-Newtonian Cross Terms",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-16",
-      "summary": "We analyze the effects of general relativity on the secular dynamics of hierarchical triple systems, taking into account relativistic three-body terms in the post-Newtonian equations of motion, called ``cross terms''. We then apply the ``two-timescale'' method to the Lagrange planetary equations for the evolution of osculating orbit elements of the inner and outer orbits. At first order in perturbation theory, each orbit element is assigned its zeroth order average value, and the equations are averaged over the orbital timescales to obtain the secular change in each averaged orbit element over the perturbative timescale. This leads to the familiar post-Newtonian pericenter advances of the tw",
-      "url": "http://arxiv.org/abs/2612.26925v1",
       "image": "",
       "type": "research"
     }
