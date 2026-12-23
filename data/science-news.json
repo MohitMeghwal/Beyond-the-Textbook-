@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T09:04:59.284711+00:00",
+  "lastUpdated": "2026-12-23T08:52:35.599211+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -152,6 +152,16 @@
       "type": "research"
     },
     {
+      "title": "Fc engineering in the era of data-driven analysis: historical pitfalls, current trends and motifs, and computationally driven discovery.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Dec",
+      "summary": "fc engineering in the era of data driven analysis historical pitfalls current trends and motifs and computationally driven discovery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228699/",
+      "image": "",
+      "type": "research"
+    },
+    {
       "title": "ClinicalAge, a framework for modelling ageing trajectories from longitudinal electronic health records in the UK: a model development and validation study.",
       "category": "Medical Research",
       "source": "PubMed",
@@ -168,6 +178,156 @@
       "publishedAt": "2027",
       "summary": "clinical characteristics epidemiology and outcomes of infective endocarditis in a predominantly hispanic community at the us mexico border a single tertiary center experience",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180622/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Two Space Telescopes, Three Detection Methods, and a Pair of Transiting Brown Dwarfs on Eccentric 100-Day Orbits",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "Transiting brown dwarfs on wide orbits offer opportunities to study substellar evolution without much interference from stellar irradiation and tidal dissipation. Although wider orbits make it harder to detect and confirm transiting companions, the task has been simplified by the synergy between the TESS and Gaia surveys. Here, we report the discovery of two transiting brown dwarfs based on TESS photometry, Gaia astrometry, and Gaia radial velocities (RVs). The new objects, TIC 393229954 b and TIC 155947147 b, have orbital periods of 108 and 86 days, masses of $59.0^{+8.0}_{-7.2}$ and $63.9^{+5.0}_{-4.7}\\,M_{\\rm Jup}$, respectively, and eccentricities near 0.68. For TIC 393229954 b, the Gaia",
+      "url": "http://arxiv.org/abs/2612.37751v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "$\\textit{Roman Space Telescope}$ Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "We present $\\textit{Roman Space Telescope}$ observations of comet C/2024 R4 (PANSTARRS) with F146 ($λ_{\\mathrm{eff}}=1361$ nm) on 2026 November 3 at 5.27 au from the Sun. At R4's distance of 5.15 au from Roman, the $0.204^{\\prime\\prime}$ resolution corresponds to 760 km. At $3σ$, the mean coma width perpendicular to the tail is $17.3^{\\prime\\prime}$ (64,500 km). Using a Monte Carlo dust model, we infer a mean dust mass-loss rate of $237 \\pm 23$ kg s$^{-1}$ over the 150 days before the observations, assuming a dust grain density of 1 g cm$^{-3}$ and an effective dust albedo of 0.04 at a phase angle of $11^\\circ$. The area-weighted median grain radius and ejection speed were $107 \\pm 7$ $μ$m a",
+      "url": "http://arxiv.org/abs/2612.37733v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "The demographics of giant planets as a function of orbital separation and stellar mass provide clues about the physics of planet formation. Surveys have discovered hundreds of giant planets orbiting Sun-like stars at distances from 1-10 au, a range spanning the water-ice line of protoplanetary disks. However, little is known about such planets orbiting intermediate-mass main-sequence stars. Gaia's fourth data release includes 178 astrometric planet candidates around stars with effective temperatures of 7000-8500 K. Confirming them with the Doppler method is challenging because of the stars' rapid rotation. Fortunately, the coherent pulsations of delta Scuti stars can serve as clocks, betrayi",
+      "url": "http://arxiv.org/abs/2612.37695v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "MICADO will be the first Extremely Large Telescope (ELT) instrument to enable direct near-infrared observations of exoplanets. MICADO's Long-Slit Spectrograph (LSS) will deliver high-spectral-resolution observations (R~20000) in the IzY, J, and HK bands. Here, we present MICADO LSS HK band simulations to evaluate the instrument's performance and inform future observational strategies. In practice, we simulate a realistic point-spread function (PSF) using the Python tool MISTHIC, including atmospheric turbulence over 30 minutes. We extract the PSF components for both the stellar speckle field and the planet as observed through the slit. We then convolve these components with stellar and plane",
+      "url": "http://arxiv.org/abs/2612.37662v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Eccentricities of the Gaia DR4 Gold Sample: Evidence for Distinct Giant and Super-Giant Planet Populations",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "From the more than two billion sources in Gaia DR4, Ségransan et al. (2026) identified a \"Gold\" sample of 1800 stars of ${\\sim}0.6-1.0 M_\\odot$ within 200 pc. These stars have a single detected low-mass companion with a low likelihood of being a spurious detection ($\\sim$1\\%). The sample was selected for companions with masses $M_2 = 0.8 - 120 M_J$ and orbital periods of 300-3000 days. We fit the epoch astrometry with Keplerian models and combined the eccentricity posteriors using a hierarchical Bayesian population model. Compared to radial velocity surveys, the Gaia sample has true masses and uniform selection, but poorer eccentricity characterization per companion. Three companion classes ",
+      "url": "http://arxiv.org/abs/2612.37650v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Detectable gravity modes in coalescing subsolar neutron stars",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "Although nuclear theory permits relativistic stars to hold masses of $\\approx 0.1 M_\\odot$, there have been no confident measurements of subsolar neutron stars. Since gravitational waves are a natural messenger for compact objects, the LIGO-Virgo-KAGRA Collaboration successively performs targeted searches for subsolar binary mergers, so far only yielding tantalizing sub-threshold candidates. We identify a significant feature in the gravitational radiation from inspiralling subsolar neutron-star binaries that has previously been overlooked: the resonant tidal excitation of $g$ modes. Owing to the small compactnesses of subsolar neutron stars, we show that $g$-mode tidal resonances are dramati",
+      "url": "http://arxiv.org/abs/2612.37626v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Black hole seeds from self-interacting dark matter I: Gravothermal evolution, the role of baryons and velocity-dependent cross sections",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "We revisit the gravothermal evolution of self-interacting dark matter (SIDM) halos from core formation to core collapse. We present a new numerical code that follows the process deep into the short-mean-free-path (SMFP) regime, and an analytical framework based on self-similar solutions, and show how the interplay between energy transport, compressional work and mass loss governs the evolution of the system. We further reassess the role of baryons, finding that they can substantially accelerate the early stages of the evolution, but also delay or even prevent collapse when their potential dominates the SIDM core after its formation. Finally, we demonstrate that velocity-dependent cross secti",
+      "url": "http://arxiv.org/abs/2612.37528v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres. We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5% throughput) on NLOT. Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year. Assuming photon-limited noise and 1000 r",
+      "url": "http://arxiv.org/abs/2612.37523v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Distributed sequential simulation-based inference for massive black hole binaries",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "Massive black hole binaries (MBHBs) are one of the key target sources for the Laser Interferometer Space Antenna (LISA). The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the accurate determination of the parameters of these loud sources. In this work, we present LISA-Falcon for MBHBs, a distributed simulation-based inference (SBI) pipeline for MBHB parameter estimation based on truncated sequential flow-matching posterior estimation. Singular value decomposition and feature-based tokenisation compress the input data, whilst round-based simulations from proposal regions that can both contract and expand between ro",
+      "url": "http://arxiv.org/abs/2612.37416v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Probing Galaxy Cluster Outskirts with eROSITA, Planck, and SPT: Thermodynamic profiles out to $R_{200}$",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "Galaxy cluster thermodynamics offer unique insights into the culmination of hierarchical structure formation. However, the low X-ray surface brightness and background-dominated regions beyond $R_{500}$ severely limit robust X-ray spectroscopic temperature measurements. We instead reconstruct the thermodynamic profiles of the intracluster medium (ICM), such as temperature and entropy, out to $R_{200}$ directly from X-ray density and Sunyaev-Zel'dovich (SZ) pressure profiles. We extract density profiles from the first eROSITA all-sky survey (eRASS:1) data in the 0.2-2.3 keV band, and pressure profiles from Planck (100, 143, and 353 GHz) and South Pole Telescope (SPT; 95 and 150 GHz) SZ observa",
+      "url": "http://arxiv.org/abs/2612.37388v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Linear and KAM stability of spatial three-body orbits, and their continuation to unequal masses",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "Since Lagrange and Poincare, periodic orbits have provided a window into the dynamics of the Newtonian three-body problem (3BP), with stable orbits revealing islands of regular motion amid chaos. We report a computer-assisted framework for proving the existence, linear stability, and Kolmogorov-Arnold-Moser (KAM) stability of periodic solutions to the spatial 3BP. For equal masses, we establish three results: A) we prove linear and KAM stability for 4 representative orbits numerically identified with the spatial rotating figure-eight family, whose existence had previously been established but not its KAM stability. B) we independently discover and certify 42 linear-and-KAM-stable spatial per",
+      "url": "http://arxiv.org/abs/2612.37210v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Millisecond pulsars in M13: timing analysis, propagation effects and properties of the cluster",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "We present a detailed study of eight millisecond pulsars (MSPs) in the globular cluster M13, based on 6.7 years of observations with the Five-hundred-meter Aperture Spherical Telescope (FAST). Using polarization profiles, we measure their rotation measures (RMs) and derive their line-of-sight (LoS) magnetic field strengths toward the cluster. Differential RM and DM measurements suggest a weak internal magnetic environment, with field strength differences below 0.3 muG between pulsars. Our Bayesian timing analysis significantly improves upon previous ephemerides, providing precise spin, astrometry and orbital parameter measurements for M13A through M13I (excluding M13H). We detect substantial",
+      "url": "http://arxiv.org/abs/2612.37356v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Procedural Small-Body Generation and Camera-Driven Image Modeling",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "Small-body missions rely on their cameras for both science and navigation. Images may be used to reconstruct the shape of the target, count its boulders, map its albedo, and estimate the position of the spacecraft. Before arrival, however, most characteristics of the target are unknown. Ground-based observations may constrain its spin state, a coarse shape, and its spectral type, but cannot resolve its surface. The unknown characteristics cannot be transferred from visited bodies either, since these differ widely in shape, composition, and surface. Image-processing algorithms must therefore be designed and tested before the surface is known. This work proposes a methodology to generate synth",
+      "url": "http://arxiv.org/abs/2612.37317v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Magnetic star-planet interaction in the young exoplanet system DS Tucanae Ab",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "Atmospheric escape is thought to be an important ingredient in the evolution of exoplanets, particularly during the early life of close-in sub-Neptunes, the most abundant population of known worlds. However, determining all the physical processes driving atmospheric mass-loss is limited by the lack of observational constraints. Here we observe the 45 Myr-old, transiting Neptune-sized exoplanet DS Tucanae Ab with the Hubble Space Telescope and report significant absorption in the stellar Lyman-$α$ line about four hours before mid-transit and again immediately after transit egress, with Doppler velocities between +100 and +400 km s$^{-1}$ in the stellar rest frame. This is indicative of a larg",
+      "url": "http://arxiv.org/abs/2612.37208v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Observations of Asymmetric Electron-only Magnetic Reconnection in an Isolated Deformation of the Dawn-flank Magnetopause",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-22",
+      "summary": "Using measurements from the Magnetospheric Multiscale (MMS) spacecraft, we report electron-only reconnection at both boundaries of an isolated dawn-flank magnetopause deformation. The deformation occurs after a broader interval of Kelvin-Helmholtz (KH) wave activity under predominantly southward interplanetary magnetic field conditions. A total pressure increase toward the trailing boundary, a possible vortex-arm signature, and the distinct orientations of its two boundaries support interpreting the isolated deformation as an individual KH wave. At both boundaries, electron-scale current sheets with small magnetic shear angles exhibit localized electron jets, Hall electric and magnetic signa",
+      "url": "http://arxiv.org/abs/2612.37148v1",
       "image": "",
       "type": "research"
     },
@@ -438,166 +598,6 @@
       "publishedAt": "2026-12-18",
       "summary": "We report a systematic search for Kreutz sungrazing comets in public Parker Solar Probe/WISPR data from Encounters 22-28 (2024 December-2026 June), and three comet candidates found in Encounters 23, 26 and 28. The official Sungrazer list of Parker Solar Probe comets ends at PSP-0020 (2023 November), although official WISPR encounter summaries state that Kreutz sungrazers are visible in several recent encounters with identities still to be determined. We mined public WISPR inner-telescope Level-3 images with a shift-and-add detector using running differences, a Kreutz motion prior and complete visual vetting. On backtest windows with six known PSP comets it recovers four (67%), with 0-1 false",
       "url": "http://arxiv.org/abs/2612.30821v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "Gaia DR4 provides epoch astrometry for over two billion sources, many of which show evidence for nonlinear motion. We process these data with an open-source pipeline to construct a catalog of binary orbits, the OpenOrbit catalog. We empirically calibrate epoch-level uncertainties as a function of color and magnitude, accounting for covariances between CCD measurements within a transit and time-variable, color-dependent offsets between Gaia's two telescopes. After cuts on orbital significance, goodness of fit, and potential systematics, the search yields 4.14 million orbital solutions, of which 3.67 million pass all quality flags. The catalog contains 0.56 million sources without orbital or a",
-      "url": "http://arxiv.org/abs/2612.30798v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Ultracool Dwarfs in the First Public Roman Slitless Spectra",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "We searched the first public slitless spectra of the Nancy Grace Roman Space Telescope for ultracool dwarfs. The observations of nine fields came without extracted spectra, trace models or flux calibration. We calibrated the spectra with field stars and imaging catalogues and classified sources with S/N $\\geq 10$ in any of three spectral windows. We tested the method in the Euclid Deep Field North, where one programme observed at two roll angles. Light from uncatalogued sources raises the window noise to 2-6 times the photon and read noise. Comparing the two roll angles removes most of the resulting false dwarfs. This programme yields 130 ultracool dwarfs, with estimated purities of 93%, 77%",
-      "url": "http://arxiv.org/abs/2612.30788v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Self-consistent Magnetic Forces and Nonlinear Induction in Hot Jupiter Atmospheres",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "Hot Jupiter atmospheric dynamics are strongly influenced by magnetic effects depending on equilibrium temperature. This study uses three-dimensional anelastic simulations to explore the transition from weak magnetic induction to strongly nonlinear magnetohydrodynamic (MHD) coupling. The models vary electrical conductivity to represent equilibrium temperatures of 1000-2000 K with imposed planetary dipole strengths of 2.5-10 G. Results show that above 1500 K, magnetic feedback suppresses coherent zonal circulation, enhances meridional motions, and increases flow non-axisymmetry. Across this transition, azimuthal flows shrink from 10 km/s to 2 km/s, while induced horizontal fields reach 100 G. ",
-      "url": "http://arxiv.org/abs/2612.30785v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "Characterisations of sodium (Na) in exoplanets are nearly synonymous with transit spectroscopy of the 589\\,nm doublet. Meanwhile in thermal emission, the lower planet-to-star flux contrast in the optical makes the doublet challenging to probe. At higher temperatures, however, additional atomic transitions become accessible in the near-infrared where the flux contrast is more favourable. To investigate the feasibility of detecting Na in exoplanetary atmospheres via emission spectroscopy in the near-infrared. We analyse previously published IGRINS dayside observations of the hot giant exoplanets WASP-77\\,A\\,b, WASP-121\\,b and WASP-189\\,b, and apply the cross-correlation method to search for Na",
-      "url": "http://arxiv.org/abs/2612.29439v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "JWST has extended black hole demographics at $z>3$ to faint broad-line AGN, but these samples are dominated by little red dots (LRDs), whose nature remains debated. How common are more typical broad-line AGN, and how does each population evolve? We present 105 broad-line AGN at $z>3.1$ from RUBIES. Combining its simple targeting function with injection-recovery tests, we measure completeness-corrected luminosity functions and LRD fractions over $3.1<z<7.3$. Our inclusive LRD selection recovers nearly all sources that published LRD selections would identify, leaving a clean sample of 46 non-LRD broad-line AGN. At broad $\\rm Hα$ luminosities of ${\\sim}2\\times10^{42}$-$10^{44}\\,{\\rm erg\\,s^{-1}",
-      "url": "http://arxiv.org/abs/2612.29432v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "New highly plausible black holes with luminous companions in Gaia DR4",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "We search the Gaia DR4 epoch astrometry for dormant black holes in binaries with luminous companions. Among the 416 257 stars brighter than $G=16$ with RUWE$>1.15$ and no Gaia DR4 orbital solution, we look for those whose astrometric orbit requires a companion too massive to be an ordinary star. Our method does not rely on published orbits, and so picks up systems that fell off the edges of the Gaia DR4 binary analysis. For half of them, orbital motion ignored by the single-star solution biases the catalogue parallax below the pipeline's input cut; the others are too distant or too eccentric to pass its cuts. We find six black-hole candidates, each with an unseen companion heavier than 5.4 M",
-      "url": "http://arxiv.org/abs/2612.29369v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "From dynamo to equilibrium: The Landscape of Stable Magnetic Configurations Locked in Stellar Interiors",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "Magnetic fields locked in stably stratified stars originate from past dynamos, yet how dynamo-generated states relax into long-lived equilibria is poorly understood. Relaxation can be significantly constrained by magnetic helicity conservation and stable stratification, which together motivate a core ``phase space'' of magnetic configurations. For non-rotating stars, it spans five dimensionless parameters that control the relaxation path and the final equilibrium. We demonstrate the role of each parameter with a large suite of full-ball relaxation simulations. We find that magnetic energy of the equilibrium scales linearly with the initial helicity fraction, with no evidence for non-helical ",
-      "url": "http://arxiv.org/abs/2612.29302v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A Gauss recursion for post-Newtonian scattering of spinning compact binaries",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "We present a recursive method for solving the Gauss equations for hyperbolic orbits subject to local-in-time perturbations and apply it to the post-Newtonian (PN) scattering of two spinning compact objects. For arbitrary mass ratios and incoming spin orientations, we compute the direction of the outgoing momentum through 4PN order and the outgoing spins through 3.5PN order. The calculation includes radiation reaction and the 4PN tail, with no truncation in the post-Minkowskian expansion. These results enable us to compute the gravitational-wave displacement memory generated by the scattering through 4PN order. For nonprecessing spins, we independently derive a conservative quasi-Keplerian pa",
-      "url": "http://arxiv.org/abs/2612.29243v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Gamma-ray emission from young stellar ecosystems",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "Young stellar ecosystems - aggregations of massive stars and the ambient medium influenced by them - have emerged as powerful accelerators of cosmic rays, as revealed through $γ$-ray observations. In this contribution, I review the current observational perspective, covering $γ$-ray energies from the GeV up to the PeV domain. Several prominent star clusters are discussed in detail: Westerlund 1, the most massive young star cluster in the Milky Way; the enigmatic Cygnus region hosting the Cygnus OB2 association; the 30 Doradus region in the Large Magellanic Cloud, containing the super star cluster R136 and the X-ray superbubble 30 Dor C; and the Galactic mini-starburst W43.",
-      "url": "http://arxiv.org/abs/2612.29042v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Spectral line illumination of Black Holes: new probes of spacetime",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "It was recently proposed that the Broad Line Regions (BLRs), hot photoionized gas disks at r$\\sim $(100-$10^{3}$)$\\rm R_{S}$ ($\\rm R_{S}$=$\\rm 2GM_{BH}/c^2$) radii around Supermassive Black Holes (SMBHs) in galactic centers, contain an underlying more massive, low-turbulence, colder phase whose thermal and chemical state allows neutral atoms and molecules to exist in relative proximity to the central SMBH despite the intense UV radiation from the inner accretion disk. The spectral line emission from such neutral BLR gas disks providing far-field radiation backgrounds to SMBHs can allow new probes of Spacetime, better-suited for precision strong gravity tests than those utilizing the continuu",
-      "url": "http://arxiv.org/abs/2612.29024v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Neutron-star merger theory at the end of 2026",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "This review, which expands on my talk at the 30$^{\\rm th}$ Solvay Conference on Physics, focuses on open questions in the theory of binary neutron-star and black-hole--neutron-star mergers. I discuss whether mergers alone can account for the Galactic $r$-process inventory; whether mergers can power long gamma-ray bursts; the state of the art in modeling tidal interactions in inspiraling neutron stars; which binaries produce bright electromagnetic counterparts; and what post-merger gravitational waves can reveal beyond the inspiral. I conclude with theory goals for the next decade.",
-      "url": "http://arxiv.org/abs/2612.28985v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Dynamos Driven by Thermohaline Convection: Application to White Dwarfs and Terrestrial Planetary Cores",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "Crystallisation of the carbon-oxygen core in cooling white dwarfs can drive compositional convection, offering a plausible mechanism for generating magnetic fields via a dynamo process analogous to those in the metallic cores of terrestrial planets. Throughout most of a white dwarf cooling history, core convection operates in the thermohaline (or fingering) regime. Using self-consistent dynamo simulations, we test the ability of fingering convection to generate magnetic fields across a wide parameter range spanning weak to strong stratification relative to rotation. We find that fingering convection sustains large-scale magnetic fields across all tested regimes, organising into either axial ",
-      "url": "http://arxiv.org/abs/2612.28984v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A Fundamental Limit on the Adiabatic Index in Standing Accretion Shocks and The Near-Critical Nature of Core-Collapse Supernovae",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "We consider the problem of time-steady spherical free-fall onto a shockwave that bounds a subsonic accretion flow. This configuration appears immediately after massive-star core collapse and other astrophysical systems, including protostar formation. Taking the post-shock sound speed $c_s$ as a free parameter, the ``antesonic\" condition limits the regime of stable accretion to $c_s^2/v_\\mathrm{esc}^2\\leq3γ/16$, where $v_\\mathrm{esc}$ is the escape velocity at the shock and $γ$ is the adiabatic index. Above this limit, the time-steady Euler equations and the shock jump conditions cannot be simultaneously satisfied, and the system dynamically transitions to a thermal outflow. Here we consider ",
-      "url": "http://arxiv.org/abs/2612.28961v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Prediction of TeV $γ$-ray Emission from galactic bubbles",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "Large-scale, feedback-driven bubbles are ubiquitous features of disk galaxies and massive elliptical galaxies, yet their role as multi-kiloparsec cosmic-ray (CR) accelerators remains largely unconstrained. Using shock parameters derived for the South-Eastern eROSITA bubble, we investigate relativistic CR electron acceleration and non-thermal transport at expanding bubble forward shocks ($v_{\\mathrm{sh}} \\sim 700\\text{ km s}^{-1}$). By solving the 1-D steady-state transport equation with energy-dependent diffusion and radiative cooling, we find that diffusive shock acceleration can energize electrons up to $\\sim 20\\text{ TeV}$. Inverse Compton scattering by these electrons produces non-therma",
-      "url": "http://arxiv.org/abs/2612.28952v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Probing modified gravity through the trapping of light",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "We develop quantitative criteria for marginal-sphere recovery in spherical modified gravity, continuing the local trapping obstructions of a companion Letter through source-amplitude bounds and exact dynamical applications. Non-affine, boost-covariant transport laws separate longitudinal null focusing from the mixed channel that transports the opposite expansion. Their integrated forms specify the compensation needed to restore marginality, and a recovery-before-focusing obstruction bounds when that compensation can be completed within a regular segment. In metric $f(R)$ gravity with $F=df/dR>0$, the Wald-area variable $Fr^2$ removes scalaron acceleration from longitudinal focusing and all s",
-      "url": "http://arxiv.org/abs/2612.28899v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "NEEDLES: a Sampler for Extremely Multimodal Posteriors with Application to Transit Timing Variations and Beyond",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-17",
-      "summary": "Transit timing variations are well known to be difficult to fit due to the extremely multimodal posteriors in high-dimensional parameter space. The challenging geometry of these complex distributions requires a new sampling algorithm capable of identifying widely separated modes. This paper aims to develop an effective sampling algorithm that can easily handle the fitting of spiky multimodal distributions in high-dimensional parameter space, and provide the community with easy-to-use code. The NEEDLES algorithm defines a constant set of proposal sizes. By periodically oscillating the proposal sizes of parallel chains, it can explore the vicinity of a local mode in detail while still retainin",
-      "url": "http://arxiv.org/abs/2612.28859v1",
       "image": "",
       "type": "research"
     }
