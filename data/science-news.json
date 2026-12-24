@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T08:52:35.599211+00:00",
+  "lastUpdated": "2026-12-24T08:57:14.522475+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -142,6 +142,16 @@
       "type": "research"
     },
     {
+      "title": "In Vivo Assessment of Cell Type-Specific Microstructural Remodeling in Alzheimer's Disease Using Time-Dependent Diffusion-Weighted MR Spectroscopy.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Feb",
+      "summary": "in vivo assessment of cell type specific microstructural remodeling in alzheimer s disease using time dependent diffusion weighted mr spectroscopy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234798/",
+      "image": "",
+      "type": "research"
+    },
+    {
       "title": "Changes in paired cervical microbiota profiles over 48 hours during intravenous benzylpenicillin exposure in women with late PPROM who had neither intra-amniotic inflammation nor microbial invasion of the amniotic cavity at admission: a pilot study.",
       "category": "Medical Research",
       "source": "PubMed",
@@ -178,6 +188,156 @@
       "publishedAt": "2027",
       "summary": "clinical characteristics epidemiology and outcomes of infective endocarditis in a predominantly hispanic community at the us mexico border a single tertiary center experience",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180622/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Hadronic cosmic-ray interactions in molecular clouds: gamma-ray, neutrino, and secondary particle fluxes from a full six-species nuclear composition",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "We present a Geant4 Monte Carlo simulation of cosmic-ray (CR) hadronic interactions in a spherical molecular cloud (${\\sim}5400\\,M_\\odot$, 13 concentric shells, $r^{-1.2}$ density profile) using six primary species (p, He, C, O, Si, Fe) drawn from GalProp-HelMod local interstellar spectra from 1 GeV/nuc to 1 PeV/nuc, where pion production and nuclear spallation dominate the secondary output. We compute, for the first time within this framework, radial energy deposition profiles, per-layer secondary production rates, and differential fluxes of all emerging stable secondaries for the full nuclear CR composition. Energy deposition scales as $Z^2$, with the secondary cascade supplying ${\\geq}92$",
+      "url": "http://arxiv.org/abs/2612.39735v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Bayesian phase-coherent timing of the Be/X-ray pulsar 2S 1553-542: a 16-yr orbital ephemeris and a spin-up rate scaling as $L^{1.3}$",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "Be/X-ray binary pulsars are natural laboratories for measuring parameters related to binary orbits and accretion torques, but within one outburst the orbital Doppler shifts and the intrinsic spin-up are hard to separate. For 2S 1553-542, previous orbital solutions rely on single outbursts and diverge when extrapolated across epochs. In this paper, we have studied its timing across four Type~II outbursts spanning 16 yr (2008, 2015, 2021 and 2024 outbursts) using RXTE, Fermi/GBM, NICER, Swift and NuSTAR data. We present the first phase-coherent timing solution of the 2008 RXTE observations: 285 pulse arrival times are fitted with a Keplerian orbit, a cubic spin-frequency polynomial (quartic in",
+      "url": "http://arxiv.org/abs/2612.39665v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "A simple form of the Kerr-Newman and Reissner-Nordström black holes accelerating in a Bertotti-Robinson field",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "In this paper we present a novel, and remarkably simple, form of the solution of the Einstein-Maxwell equations that describes an accelerating, rotating and charged black hole immersed in an external Bertotti-Robinson electromagnetic field. The main physical and geometrical properties of this class are analyzed. In particular, we find that, in this new parametrization, the resulting temperature, entropy, mass, angular momentum and charge are exactly those of the usual Kerr-Newman black hole, without any modification arising from the external electromagnetic field. We also present a comprehensive description of all the possible black hole subcases contained in this family of solutions, which ",
+      "url": "http://arxiv.org/abs/2612.39650v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Giant planet demographics from a radial-velocity sample of 1167 FGK dwarfs: occurrence rates, planet and stellar dependencies",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "The statistical properties of giant planets ($0.3 \\leq M_p \\leq 20\\,M_\\mathrm{Jup}$) across all orbital separations hold the key to unraveling the dominant mechanisms of planet formation and subsequent dynamical evolution. We aim to establish a complete, robust demographic census of giant planets orbiting a sample of 1167 FGK dwarf stars. Using the comprehensive stellar sample and 2D completeness maps from a previous work, we computed rigorous, inverse-detection-efficiency corrected occurrence rates. We uniquely modelled the underlying demographic distributions using smooth broken power laws and exponentials to mathematically constrain population turnovers along with planet and stellar depen",
+      "url": "http://arxiv.org/abs/2612.39610v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Diffuse Galactic gamma-ray and neutrino emission in a model with slow cosmic-ray diffusion in the Galactic disk",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "The spectral features in the primary and secondary cosmic ray (CR) fluxes can be associated to individual sources of source groups in a model in which CRs diffuse slowly through the Galactic disk. Within this model, local CR measurements do not represent the average Galactic CR spectrum properties and hence cannot be used directly for the modeling of the diffuse Galactic gamma-ray and neutrino emission. We explore constraints on the average spectra of CR nuclei and electrons in the Galactic disk imposed by gamma-ray and neutrino data and find that the data are broadly consistent with a simple model of an average Galactic CR population characterized by a broken power-law rigidity spectrum wit",
+      "url": "http://arxiv.org/abs/2612.39605v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Constraining the population of former companions to young neutron stars with Gaia DR4",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "Binary population synthesis models predict that core-collapse supernovae disrupt 80% to 90% of massive binaries, ejecting the surviving companion. However, identifying these former companions is challenging due to astrometric error propagation and chance alignments in dense Galactic fields. We perform a systematic 3D retrospective kinematic and photometric search around 12 young Galactic pulsars using Gaia DR4. Our automated probabilistic pipeline replaces 2D deterministic tracing with Monte Carlo sampling: for each target, $N=1000$ synthetic clones are drawn from the full 5D Gaia DR4 covariance matrix and traced backwards from J2017.5, sampling missing radial velocities from disc dispersion",
+      "url": "http://arxiv.org/abs/2612.39520v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Observations of 174 pulsars at 8.60 GHz using the TMRT",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "We present simultaneous observations of 174 pulsars at 2.25 and 8.60~GHz with the Shanghai Tianma Radio Telescope (TMRT). Using updated timing ephemerides derived from the 2.25~GHz data, we phase-aligned and combined multi-epoch 8.60~GHz observations to improve sensitivity. All 174 pulsars were detected at both frequencies, including 169 non-recycled pulsars and five recycled pulsars. For non-recycled pulsars, the period--width relations follow $W_{10} \\propto P^{-0.26\\pm0.07}$ and $P^{-0.27\\pm0.10}$ at 2.25 and 8.60~GHz, respectively, where $W_{10}$ is the width at 10\\% of the profile peak. Among the 117 pulsars included in the pulse width evolution analysis, seven show clear profile broade",
+      "url": "http://arxiv.org/abs/2612.39493v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Optical Variability of Five Spider Pulsars Observed with TESS",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "Spider millisecond pulsars (MSPs) provide valuable laboratories for studying orbital variability and binary interactions with their low-mass companions. We analyze multi-epoch \\textit{Transiting Exoplanet Survey Satellite} (\\textit{TESS}) photometry of five spider MSP binaries: the transitional MSPs J1023$+$0038 and J1227$-$4853, the huntsman MSP J1417$-$4402, and the redbacks J2039$-$5617 and J2339$-$0533. Using periodograms, phase-folded light curves, and harmonic modeling, we distinguish true orbital periods from harmonic-dominated photometric signals and examine long-term changes in orbital morphology. J1023$+$0038, J1227$-$4853, and J2339$-$0533 are dominated by the orbital-frequency co",
+      "url": "http://arxiv.org/abs/2612.39458v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "False-positive microlensing free-floating planets",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "Short-timescale stellar variability, particularly stellar flares, can mimic microlensing events. This could lead to false-positive detection of free-floating planets in large-scale photometric surveys. We aim to systematically investigate the extent to which the stellar flares can be misclassified as short-timescale microlensing events to quantify the expected frequency of such false positives. We performed a systematic search for stellar flares within the OGLE catalog of rotational variable stars. For each identified flare event, we fitted a point-lens microlensing model incorporating finite-source effects, alongside two distinct empirical stellar flare models. By comparing the goodness-of-",
+      "url": "http://arxiv.org/abs/2612.39456v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Neutrinos from magnetized Seyfert coronae: Probing magnetic reconnection with IceCube",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "Compelling evidence of TeV neutrinos from the Seyfert galaxy NGC 1068, observed without accompanying TeV $γ$-rays, supports its corona as the most likely production site. Although searches found hints of similar emitters, the production mechanism remains unresolved. Among the proposed coronal scenarios, we explore reconnection in magnetospheric current sheets, comparing predictions with 10 years of public IceCube data on Seyfert galaxies. Using both excesses and non-detections, we aim to constrain the proton plasma magnetization $σ_p$. From the BAT AGN Spectroscopic Survey, we select the 20% brightest X-ray Seyfert galaxies in the northern sky. We compute their neutrino spectra for a range o",
+      "url": "http://arxiv.org/abs/2612.39446v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Most Cold Jupiters Have Near-Coplanar Hot Super-Earth Companions",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "We conduct a uniform TESS transit search across 509 cold Jupiter (CJ; $M_{p} < 13\\,M_{J}$, $P > 300\\,$d) hosts from the Gaia Data Release 4 (DR4) astrometric gold sample, and identify seven hot super-Earths (HSEs; $1 \\le R_{p} \\le 4\\,R_\\oplus$, $1 \\le P \\le 10\\,$d) around six stars. Using Gaia DR4 epoch astrometry, we also derive orbital inclinations for 115 radial-velocity (RV) CJs from an earlier study. The joint sample consists of 620 unique CJ hosts and 12 transiting HSEs around ten stars. By explicitly incorporating transit probabilities and TESS detection completeness, we jointly constrain the HSE occurrence enhancement factor $f$ in CJ systems and their mutual inclination distribution",
+      "url": "http://arxiv.org/abs/2612.39291v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Finite-temperature superfluid fraction of neutrons in the crystalline inner crust of neutron stars",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "The unbound neutrons in the inner crust of a neutron star form a superfluid that has to flow through a crystal lattice of nuclear clusters. Bragg scattering by the lattice reduces the superfluid density, which enters the angular momentum budget of pulsar glitches and the thermal evolution of the star. It was recently realized that the interband response of the paired neutrons raises the superfluid fraction from less than 10% to more than 90% of the unbound neutrons. These calculations are all at zero temperature. Here we extend them to finite temperature for two layers of the inner crust, $n_b = 0.030$ and $0.055~\\mathrm{fm}^{-3}$, using the mean field of the Oyamatsu model and BCS pairing w",
+      "url": "http://arxiv.org/abs/2612.39276v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "TESSting the relation between inner transiting planets and outer astrometric giants using Gaia DR4",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "The correlation between inner small planets and outer giant planets provides a key constraint on models of planet formation and evolution, but its strength has been debated. Here, we investigate the correlation using two homogeneous datasets: transiting planets from TESS and astrometric planets from Gaia DR4, compared with matched control stars. We find that TESS objects of interest are twice as likely ($2.1^{+0.6}_{-0.6}$, $2.4σ$) to host outer giant planets as the control sample. Vice versa, Gaia astrometric giant planet candidates are twice as likely to host a TOI as the control ($2.2^{+0.5}_{-0.5}$, $3.0σ$). These correlations persist for the more reliable candidates, and show no signifi",
+      "url": "http://arxiv.org/abs/2612.39263v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "PTABlox: joint Bayesian inference of pulsar timing and noise parameters using a delayed acceptance architecture",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "Context. Slow variations in pulse arrival times can arise from spin evolution or time-correlated noise. Fitting both jointly propagates noise uncertainty into the timing estimates, but recalculating the residuals for a non-linear timing model is costly. Aims. PTABlox is designed to obtain robust joint estimates of pulsar timing and noise parameters using the full Tempo2 timing model. Methods. During warm-up, PTABlox learns how parameters vary together and uses that information to propose joint changes. For selected timing blocks, a preliminary test combines a quadratic approximation to the log-likelihood change with the prior to decide whether to recalculate the Tempo2 residuals. A second te",
+      "url": "http://arxiv.org/abs/2612.39174v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Gaussian-process constraints on the metric of Sgr A* from its shadow to its stars",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23",
+      "summary": "The shadow of Sgr A* and its stars' orbits probe the spacetime metric at distances a thousand times apart. We link them with a Gaussian-process prior over metrics tied to no single class. The data fix $g_{tt}$ from the light ring to the stars, cap the horizon at $2.2M$, and predict the flares' orbit. A prior three times freer than known black holes widens the ranges less than twofold. The radial metric, frame dragging, quadrupole and $γ_{\\rm PPN}$ stay largely unconstrained. Kerr is favored by only 1.8 to 1; present errors allow at most 2.6 to 1. Errors four times smaller would tell it from a moderate charge.",
+      "url": "http://arxiv.org/abs/2612.39122v1",
       "image": "",
       "type": "research"
     },
@@ -438,166 +598,6 @@
       "publishedAt": "2026-12-21",
       "summary": "The competition between atmospheric mass loss through escape to space versus replenishment by outgassing determines the formation, evolution, and ultimate fate of planetary atmospheres inside and outside the Solar System. New discoveries have been possible through space-based spectroscopy in a wide range of wavelengths, high-resolution ground-based spectroscopy in the optical and near-infrared, and in situ Solar System exploration. Providing theoretical models to interpret these observations remains an important challenge to advance our knowledge on the subject. On November 4-7, 2025, we held a science workshop entitled Atmospheric Escape and Replenishment in Planetary Systems, at the Space ",
       "url": "http://arxiv.org/abs/2612.34943v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "First Results of the Auger Radio Infill SKALA Extension (ARISE)",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "The Auger Radio Infill SKALA Extension (ARISE) is a new radio detector array installed in 2025 at the Pierre Auger Observatory in Argentina. ARISE comprises 18 SKALA v2 antennas, each featuring two polarization channels, deployed within 100 m of a surface detector station in the 433 m array of the Observatory, where surface stations are complemented by underground muon detectors. This surface detector station provides the trigger for simultaneous readout of all ARISE antenna channels. The wide frequency range of ARISE, spanning 50-350 MHz, encompasses the sub-band of optimum signal-to-noise ratio for air-shower radio emission against the Galactic radio background and, in combination with the",
-      "url": "http://arxiv.org/abs/2612.34923v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "ALP-photon coupling constraints from three-year LHAASO observations of Mrk 421",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "Axion-like particles (ALPs) may mix with photons in astrophysical magnetic fields, imprinting spectral distortions on the very-high-energy (VHE) gamma-rays of blazars. The nearby BL Lac object Markarian 421 (Mrk 421; $z=0.031$) is a prime target for such a search. In this work, we constrain the ALP-photon coupling using three years of data, from 2021 to 2024, collected by Fermi-LAT and the Large High Altitude Air Shower Observatory (LHAASO). After the quiescent period in 2021, Mrk 421 entered an active phase in 2022, and 23 VHE outbursts were recorded during the campaign. We analyze the time-averaged broadband spectral energy distributions (SEDs) of the four calendar years 2021, 2022, 2023, ",
-      "url": "http://arxiv.org/abs/2612.34752v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Galactic-center counterpart of galaxy-cluster $\\sim70$ GeV WIMP annihilation lines",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "Self- and cross-annihilation lines consistent with $69.7^{+0.4}_{-1.0}$ and $74.5^{+1.1}_{-0.6}$ GeV weakly interacting massive particles (WIMPs) were reported as three $\\{γγ,γZ,γh\\}$ triads in distant Fermi-LAT galaxy clusters ($4.0σ$ trial-corrected), forming a nonad containing the $43.2$ GeV line reported in three nearby clusters ($2.7$-$4.3σ$); the combined significance exceeds $5σ$. For these fixed masses, $16.3$-year LAT data around the Galactic center (GC) are dominated by the $72.1$ GeV ($2.3σ$) cross-annihilation triad of a $1.9σ$ nonad, reaching $4.4σ$ and $4.6σ$ ($5.9σ$ and $6.1σ$) combined with distant (and also nearby) clusters. Even a blind scan of the GC picks, albeit at low s",
-      "url": "http://arxiv.org/abs/2612.34694v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Wind or jet? X-ray absorption in 1H 0323+342 in relation to a possible neutrino flare",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "On 2015 October 31, IceCube detected two neutrino events within 106 s from the direction of the jetted narrow-line Seyfert 1 galaxy 1H 0323+342, during $γ$-ray activity and X-ray absorption. I reanalysed the Swift and Fermi-LAT data of that period and the public IceCube data, and compared them with the $γ$-ray outburst of 2025 September, when no neutrinos were detected. An absorption edge at a rest-frame energy of $1.06\\pm0.05$ keV, with optical depth 0.6-1.0, is required at $\\geq99\\%$ confidence on October 22 and 31; its depth follows the soft X-ray flux of the corona, which varies together with the ultraviolet emission of the disc ($L_{\\rm disc}\\simeq7\\times10^{44}$ erg s$^{-1}$). The $γ$-",
-      "url": "http://arxiv.org/abs/2612.34409v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "We present the first dedicated search for pulsar auto- and cross-correlations induced by ultralight axion-like dark matter (ALDM) in timing, using the third data release of the Parkes Pulsar Timing Array (PTA) program. Pulsar correlations capture the spatial and temporal coherence of the macroscopic ALDM wave field, offering a powerful diagnostic to separate genuine signals from noise. We validate our new methodology with mock analysis. For the Parkes data, we find no evidence of ALDM correlations and establish limits which begin to exclude ALDM as the entirety of the local dark matter at 95% credibility for the low mass regime.",
-      "url": "http://arxiv.org/abs/2612.31329v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Evolving X-ray Foreground Absorption and Synchrotron Self-Absorption in the First Two Pulses of GRB 250704B",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "GRB~250704B exhibited two gamma-ray pulses during its initial prompt emission, but only the second pulse had a detected soft X-ray counterpart. Extrapolating the Pulse~1 gamma-ray spectrum into soft X-rays overpredicts the observational upper limits. We investigate evolving foreground absorption and synchrotron self-absorption (SSA) as possible explanations. In our illustrative foreground model, the reference column decreases by a factor of 40 between $t=0.2$ and $0.8$~s, while the effective absorbing column decreases by a factor of 300, from $6.75\\times10^{23}$ to $2.25\\times10^{21}$~cm$^{-2}$. The resulting single-epoch spectra place the predicted Pulse~1 fluxes below all three EP-WXT uppe",
-      "url": "http://arxiv.org/abs/2612.31240v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Black hole spectroscopy: beyond quasinormal modes",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "This paper shows that black-hole ringdown --- the final stage of a merger, where the gravitational-wave frequency can be described in terms of the remnant --- starts $\\sim 10M - 15M$ before the peak strain. The early part of the ringdown contains a prompt, direct wave alongside the quasinormal modes (QNMs). By including the direct wave, we show that ringdown analyses can be performed from earlier start times and with substantially higher signal-to-noise ratios than with QNM-only models.",
-      "url": "http://arxiv.org/abs/2612.31193v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Impact of Individual Astrophysical Constraints on Bayesian Inference of Bosonic Dark Matter in Neutron Stars",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "We investigate how individual astrophysical constraints shape the inferred properties of self-interacting bosonic dark matter (DM) in neutron stars and how DM affects the inference of the nuclear symmetry-energy slope $L_{\\rm sym}$ and skewness parameter $Q_{\\rm sat}$. Extending our previous Bayesian analysis over a set of covariant density-functional equations of state (EOSs), we separately examine four NICER pulsar mass--radius measurements from the Amsterdam and Maryland/Illinois analyses and the GW170817 tidal-deformability constraint. The inferred boson mass shows generally similar trends between the two NICER analyses, except for PSR J0437$-$4715. The combined boson-mass posteriors pea",
-      "url": "http://arxiv.org/abs/2612.31166v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Tidal disruption events as probes of supermassive black-hole binarity: the case of AT2018fyk",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "Tidal disruption events (TDEs) can probe the quiescent black hole population in galactic nuclei. Some of these should be black hole binaries deriving from recent galaxy mergers, and a potential observational diagnostic is a mismatch between the black-hole mass inferred from a disc-dominated X-ray spectrum and that expected from the host galaxy. We demonstrate explicitly that such a mismatch occurs in the TDE AT2018fyk. This follows a fairly standard TDE spectral evolution, going from soft (disc-dominated) to harder (corona-dominated) states, but crucially there are XMM-Newton data of one of the soft spectra which shows a very clean disc shape, with a clear break to a much weaker $Γ\\sim2$ tai",
-      "url": "http://arxiv.org/abs/2612.31160v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Cosmological parameters measurements with very-high energy gamma rays",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "The extragalactic background light (EBL), the sum of all emissions from astrophysical objects since the cosmic dark ages, can act as a target photon field for very-high energy (VHE; $E > 100$ GeV) $γ$-rays. In this talk, we present the possible measurements enabled by this interaction, spanning both particle physics and cosmology. In particular, based on the results from the past decades of $γ$-ray astronomy, we present constraints on the decay rate of hypothetical axion-like particles, as well as the current and potential future $γ$-ray cosmology measurements of the local expansion rate of the Universe, the Hubble constant $H_0$.",
-      "url": "http://arxiv.org/abs/2612.31143v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "SN 2026ahvu in NGC 1433: A Type Ia supernova, a 50 mm telescope and a disputed distance",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "SN 2026ahvu, discovered on 2026 November 2 in the barred spiral NGC 1433, is one of the nearest Type Ia supernovae of recent years, peaking near magnitude 12. I present five epochs of three-channel photometry obtained with a 50 mm Seestar S50 smart telescope from an urban site, calibrated against APASS comparison stars, and fit them with the SALT3 light-curve model. Despite the modest instrument, the fit recovers the time of B-band maximum to within about six hours of the professional result of Seth et al. (2026) and a nearly identical stretch ($x_1 = 0.19 \\pm 0.27$ vs $0.18$). The red channel, calibrated in Sloan $r'$, reproduces the professional model to within 0.04 mag. The color, and the",
-      "url": "http://arxiv.org/abs/2612.31125v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Data-driven improvement of HE to VHE extrapolation schemes of AGN spectra",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "Over the past three decades, more than seventy blazars have been detected at very high energies (VHE; E > 0.1 TeV) by the current generation of imaging atmospheric Cherenkov telescopes (IACTs). Since these instruments require precise pointing for observations, potential new sources must be identified in advance of detection. A common method for this identification is the extrapolation of spectra from sources observed at high energies (HE; E > 0.1 GeV) by the Large Area Telescope (LAT) on board the Fermi satellite. However, the assumptions underlying these extrapolation schemes must be carefully evaluated to yield reliable predictions. In this study, we compare different extrapolation schemes",
-      "url": "http://arxiv.org/abs/2612.31109v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Carbon dioxide and evidence for water in the hottest known exo-Neptune",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "Despite its name, the hot Neptune desert is not totally devoid of planets. How these planets retain their atmospheres against stellar irradiation is an open question, potentially due to high atmospheric metallicity and low stellar activity. Complicating this, migration may also strongly shape the desert, as stars hosting desert planets have high metallicity much like Hot Jupiter hosts. As such, some desert planets may be stripped Hot Jupiter cores, and we test this using the hottest known exo-Neptune $(T_{eq}\\sim2000~\\mathrm{K})$ and desert denizen \\ltt{}. We observe strong \\dioxide{} absorption and find evidence for \\water{} in \\ltt{}'s atmosphere from \\jwst{}/NIRSpec G395H secondary eclips",
-      "url": "http://arxiv.org/abs/2612.31088v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Rotation Agreement of the Nested Jet and Wind with the Th 28 Disk Revealed by VLT/ERIS",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "Understanding how young stellar outflows remove angular momentum requires resolving their rotation close to the launching region. Th 28 is a test case because optical measurements suggested a sense of jet rotation opposite to that of the disk, while later observations revealed precession in the inner jet, which can mimic jet rotation. We present adaptive-optics-assisted integral-field spectroscopy of Th 28 in the $H$ and $K$ bands obtained with the Enhanced Resolution Imager and Spectrograph (ERIS) at the Very Large Telescope (VLT) at an angular resolution of $\\sim 0.05^{\\prime\\prime}$ ($\\sim 8$ au) and a resolving power of $R \\simeq 10{,}000$. The data spatially and spectrally resolve the c",
-      "url": "http://arxiv.org/abs/2612.31021v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 Years of Fermi-LAT data",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "We search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 years of Fermi-LAT data in the energy range 1 GeV--1 TeV. Our likelihood analysis combines improved background modeling, control-region constraints on systematic uncertainties, and a detailed treatment of energy dispersion, substantially enhancing sensitivity to weak spectral features. No significant signal is found. We obtain the strongest Fermi-LAT constraints to date on dark matter annihilation or decay into monochromatic gamma rays, improving previous limits by up to two orders of magnitude below 10 GeV. We constrain annihilation cross sections down to $10^{-31}$ cm$^{3}$/s, well b",
-      "url": "http://arxiv.org/abs/2612.30895v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Three Kreutz comet candidates in recent Parker Solar Probe/WISPR encounters",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-18",
-      "summary": "We report a systematic search for Kreutz sungrazing comets in public Parker Solar Probe/WISPR data from Encounters 22-28 (2024 December-2026 June), and three comet candidates found in Encounters 23, 26 and 28. The official Sungrazer list of Parker Solar Probe comets ends at PSP-0020 (2023 November), although official WISPR encounter summaries state that Kreutz sungrazers are visible in several recent encounters with identities still to be determined. We mined public WISPR inner-telescope Level-3 images with a shift-and-add detector using running differences, a Kreutz motion prior and complete visual vetting. On backtest windows with six known PSP comets it recovers four (67%), with 0-1 false",
-      "url": "http://arxiv.org/abs/2612.30821v1",
       "image": "",
       "type": "research"
     }
