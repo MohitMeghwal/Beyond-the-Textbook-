@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T08:57:14.522475+00:00",
+  "lastUpdated": "2026-12-25T09:07:42.096947+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -18,6 +18,16 @@
       "publishedAt": "2027 Jun 1",
       "summary": "performance of artificial intelligence versus clinician left ventricular segmentation of cardiac mri for mortality prediction a retrospective multicentre prognostic study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42971896/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Chronic heat exposure induces brain atrophy in mice: Molecular signatures and AI-driven intervention strategy.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Jan 2",
+      "summary": "chronic heat exposure induces brain atrophy in mice molecular signatures and ai driven intervention strategy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241020/",
       "image": "",
       "type": "research"
     },
@@ -152,6 +162,16 @@
       "type": "research"
     },
     {
+      "title": "Methodological Considerations in Assessing Opioid Consumption and Unmet Need in China.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Feb",
+      "summary": "methodological considerations in assessing opioid consumption and unmet need in china",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240992/",
+      "image": "",
+      "type": "research"
+    },
+    {
       "title": "Changes in paired cervical microbiota profiles over 48 hours during intravenous benzylpenicillin exposure in women with late PPROM who had neither intra-amniotic inflammation nor microbial invasion of the amniotic cavity at admission: a pilot study.",
       "category": "Medical Research",
       "source": "PubMed",
@@ -188,6 +208,156 @@
       "publishedAt": "2027",
       "summary": "clinical characteristics epidemiology and outcomes of infective endocarditis in a predominantly hispanic community at the us mexico border a single tertiary center experience",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180622/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Discovery of Possibly Resonant Quasi Periodic Oscillations Using the XMM-Newton Observatory Data of Dwarf Nova Z Cha in Quiescence",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "I present a study of broadband noise and quasi-periodic oscillations (QPOs) in the quiescent dwarf nova, Z Cha using the XMM-Newton Observatory in the 0.3-10.0 keV range. Such QPOs are important for the diagnosis of disk structure in Z Cha and other dwarf novae. I discover two QPOs using the archival XMM-Newton EPIC data at 4.55$\\pm$0.15 mHz (QPO1) and 7.8$\\pm$0.4 mHz (QPO2). I find a corresponding QPO in the simultaneous OM data (optical B-band) at 4.9$\\pm$0.4 mHz and its second harmonic at 10.3$\\pm$0.3 mHz which is comparatively stronger. I show that the significance of these detections are above 3$σ$. The broadband noise can be modeled with Lorentzians as in other X-ray binaries with a br",
+      "url": "http://arxiv.org/abs/2612.41431v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "A third flare from AT 2021aeuk: brighter, longer, final?",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "Context. AT 2021aeuk was identified as a repeating nuclear transient, its third flare is currently ongoing. Aims. We aim at comparing the ongoing flare with the previous ones in the context of repeating nuclear flares. Methods. We present an analysis of multiband data of the new flare as well as Gaia DR4 data covering the first flare and its precursor. We study the colour evolution, timescales and characteristics of the transient in the context of reported relations for repeating events. Results. We estimate the new flare to be near peak. The flare is significantly brighter and longer than the previous ones. It shows a bump in its rise that shows similarities with the first flare's precursor",
+      "url": "http://arxiv.org/abs/2612.41385v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "IceCube, the world's largest neutrino observatory, has been continuously collecting data since its completion in 2011. We present preliminary results on the diffuse astrophysical neutrino flavor composition using 13 years of IceCube double cascade data, combined with 8.2 years of through-going tracks and 10.5 years of single cascades. The analysis aims to tag tau neutrino ($ν_τ$) charged-current interactions by exploiting the characteristic double-cascade topology arising from tau production and decay in cascade events. By applying optimized quality cuts and Boosted Decision Trees, the muon- and electron-neutrino backgrounds of atmospheric and astrophysical origin in the pre-filtered contain",
+      "url": "http://arxiv.org/abs/2612.41336v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "Primordial black holes (PBHs) can release electrons and positrons through Hawking evaporation. In cool-core galaxy clusters, part of the lepton kinetic energy is transferred to the hot gas by Coulomb collisions. We examine how much of this heating is allowed by the observed X-ray cooling luminosity. We calculate the complete final-state lepton emission with BlackHawk and Hazma, use shell-dependent cooling emissivities from ACCEPT, and model PBH injection with dark-matter rather than total-mass profiles. Lepton escape is estimated using a local diffusion timescale. For 22 systems, assuming Navarro-Frenk-White dark-matter profiles, a 2 kpc aperture and transport boundary, and energy-independen",
+      "url": "http://arxiv.org/abs/2612.41266v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Thermodynamic and dynamical instability of the Canfora-Maeda black hole",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "Canfora and Maeda found an exact Einstein-Skyrme black hole, for massless pions, whose hedgehog profile is frozen on the equator of the target three-sphere. Its small black holes have positive heat capacity, which has been read as a sign of local thermodynamic stability. We show that, in unbounded space, these black holes are neither thermodynamically nor dynamically stable, for every coupling and horizon size. Linear radial pion perturbations decouple from the metric and see a potential that is negative everywhere outside the horizon, so a tilt of the profile off the equator grows in time. The same tilt lowers the mass at fixed horizon area, without bound as the tilted region grows. The ins",
+      "url": "http://arxiv.org/abs/2612.41144v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Empirical modeling and in-flight characterization of the extended point spread function for the Einstein Probe Wide-field X-ray Telescope",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "The lobster-eye micro-pore optics of the Einstein Probe Wide-field X-ray Telescope (EP/WXT) produce an extended and anisotropic point spread function (PSF), causing bright point sources to contaminate diffuse or extended X-ray emission over large detector areas. We develop an empirical, energy-dependent PSF reconstruction framework for bright-source contamination prediction in EP/WXT observations. Laboratory calibration data are used as consistency checks, while the final reference model is built from in-flight Sco X-1 observations on CMOS 33. The model combines energy-resolved smoothed maximum profile templates with normalized photon-count ratios in segmented functional regions. Across seve",
+      "url": "http://arxiv.org/abs/2612.40995v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, agnostic approaches. Combining Uniform Manifold Approximation and Projection (UMAP) with a clustering algorithm and optimizing the hyperparameters, we find a stable low-dimensional representation of 259 BBH mergers in GWTC-5.0. Two major groups peak at chirp mass $\\mathcal{M}_mathrm{chirp}\\simeq 8\\ \\mathrm{M}_\\odot$ and $\\simeq 30 \\ \\mathrm{M}_\\odot$. In addition, we find an intermediate-mass group at $\\mathcal{M}_mathrm{chirp} \\simeq 15 \\ \\mathrm{M}_\\odot$ with a ",
+      "url": "http://arxiv.org/abs/2612.39814v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Analytical models of X-ray polarization from accreting compact objects: Local emission, source geometry and relativistic transport",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "An analytic polarization model turns a local emission law into an observed polarization spectrum by two operations: an integration over the geometry of the source and a transport of the Stokes vector through the curved spacetime around the compact object. This chapter sets out that calculation in the form in which it is used to model data from the Imaging X-ray Polarimetry Explorer (IXPE). We treat three steps of the calculation separately: the local polarization of whatever radiative mechanism dominates at a given energy, written in the frame comoving with the emitting matter; the integration of that local signal over a geometrically defined source; and the relativistic rotation and redshif",
+      "url": "http://arxiv.org/abs/2612.40829v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "X-rays from RR Lyrae stars. The weak energetic coupling between shock and magnetic activities in the atmosphere",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "How does particle acceleration proceed in shock-magnetised environments? RR Lyrae stars exhibit exceptionally strong pulsational shocks compared with classical Cepheids, yet their high-energy activity remains poorly understood. To address this question, we performed a 3D time-dependent MHD simulation of the global stellar atmosphere and systematically cross-matched several X-ray catalogues with RR Lyrae stars. Our simulations reveal several hydrodynamic structures independent of magnetic reconnection, including localised high-temperature regions and outward-propagating shocks. Across the shock front, the magnetic field varies more smoothly than the temperature field. The high-temperature reg",
+      "url": "http://arxiv.org/abs/2612.40780v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Simulations of the Angular Recoil-Energy Distribution of WIMP-Scattered Target Nuclei for Directional Dark Matter Detection Experiments: Mixed with Solar Neutrino Induced CEvNS Events",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "In this paper, as the first job in the second stage of our study on developing data analysis procedures for using 3-dimensional information offered by directional direct Dark Matter (DM) detection experiments in the future, we extend our double-Monte Carlo scattering-by-scattering simulation of the 3-D elastic WIMP-nucleus scattering process to include a non-negligible amount of coherent elastic neutrino-nucleus scattering (CEvNS) events induced by Solar B-8 neutrinos. We investigate the mixed angular distributions of the nuclear recoil flux and energy of target nuclei scattered by incident Galactic halo WIMPs and Solar B-8 neutrinos. Our simulations show that, firstly, for the considered li",
+      "url": "http://arxiv.org/abs/2612.40752v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "A Four Martian Years Climatology of the Vertical Properties of Martian Water Ice Clouds with TGO/ACS MIR",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "We use solar occultation data from the Mid-InfraRed (MIR) channel of the Atmospheric Chemistry Suite (ACS) instrument onboard the ExoMars Trace Gas Orbiter (TGO) to monitor the properties of Martian water ice clouds as a function of altitude over more than four Martian years (MYs), from $L_s$=163° in MY 34 to $L_s$=285° in MY 38. Using a methodology previously developed on a smaller dataset at the beginning of the mission, we retrieve the effective radii of the water ice crystals of the clouds, as well as their extinction, with a vertical resolution of a few kilometers. We showed that the different MYs exhibit the same seasonal and latitudinal variations of the clouds' properties, with the m",
+      "url": "http://arxiv.org/abs/2612.40733v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds. The ability to retrieve atmospheric properties from spectroscopic data has rapidly developed with the advancement of observational capabilities and data analysis techniques. Ground-based high-resolution spectroscopy with optical and NIR echelle spectrographs and space-based low-resolution spectrophotometry provide complementary information thanks to their sensitivity to di",
+      "url": "http://arxiv.org/abs/2612.40685v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "The gamma-ray source catalog from ten years of DAMPE observations",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "We present a catalog of gamma-ray sources in the 2 GeV-814 GeV range obtained with the DArk Matter Particle Explorer (DAMPE) from ten years of observation between January 2016 and January 2026, corresponding to 2803 days of effective exposure. The catalog is the union of two analyses of the same data, a blind search driven by the local significance and an analysis seeded by the fourth Fermi-LAT catalog (4FGL-DR4). Of the 421 sources detected above a test statistic of 25, active galactic nuclei dominate the sample (312 sources, 74%), followed by pulsars (70, 17%) and supernova remnants or pulsar wind nebulae (16); only 14 sources remain unassociated. Seventeen of the pulsars are confirmed ind",
+      "url": "http://arxiv.org/abs/2612.40576v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Quantifying Partial Cold Trapping and Strong Volatile Depletion in the Ultra-hot Jupiter TOI-1518 b",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "Ultra-hot Jupiters are hot enough for refractory elements (R) to remain gaseous on their daysides, enabling simultaneous measurements with volatile elements (C and O) that trace the materials accreted during formation. Refractory species can also condense and rain out on the cooler nightside (cold trapping). For TOI-1518\\,b ($T_{\\rm eq} \\approx 2500$\\,K), the most refractory elements, key to assessing cold trapping, have not been measured. Using dayside high-resolution emission spectroscopy with IGRINS-2 on Gemini North, we detect H$_2$O, CO, OH, and neutral Mg, Al, Si, Ti, and Fe, and tentatively Ca, Cr, and Co. Relative to Si, the most refractory Al, Ca, and Ti are depleted by $\\sim$0.5\\,d",
+      "url": "http://arxiv.org/abs/2612.40497v1",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "A 2% Mass Measurement of Microlensing Planet OGLE-2017-BLG-1434Lb From Keck Imaging",
+      "category": "Scientific Research",
+      "source": "arXiv",
+      "publishedAt": "2026-12-24",
+      "summary": "We resolve the lens and source of the planetary microlensing event OGLE-2017-BLG-1434 in Keck OSIRIS adaptive optics (AO) imaging taken $Δt=8.914$ years after peak. We convert the measured heliocentric proper motion to the geocentric frame by incorporating the geocentric Einstein timescale, $t_{\\rm E}$, from the light curve, and thereby obtain both the Einstein radius, $θ_{\\rm E}= 1.335\\,{\\rm mas} \\pm 1.0\\%$, and the geocentric direction of lens-source motion, $Φ_π= 74.8^\\circ\\pm 0.6^\\circ$ (north through east). The latter is combined with the ``one-dimensional'' light-curve measurement of the vector microlens parallax, $\\boldsymbolπ_{\\rm E}$, to yield $π_{\\rm E}=0.421\\pm 1.0\\%$, and so to m",
+      "url": "http://arxiv.org/abs/2612.40381v1",
       "image": "",
       "type": "research"
     },
@@ -428,176 +598,6 @@
       "publishedAt": "2026-12-22",
       "summary": "Massive black hole binaries (MBHBs) are one of the key target sources for the Laser Interferometer Space Antenna (LISA). The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the accurate determination of the parameters of these loud sources. In this work, we present LISA-Falcon for MBHBs, a distributed simulation-based inference (SBI) pipeline for MBHB parameter estimation based on truncated sequential flow-matching posterior estimation. Singular value decomposition and feature-based tokenisation compress the input data, whilst round-based simulations from proposal regions that can both contract and expand between ro",
       "url": "http://arxiv.org/abs/2612.37416v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Probing Galaxy Cluster Outskirts with eROSITA, Planck, and SPT: Thermodynamic profiles out to $R_{200}$",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "Galaxy cluster thermodynamics offer unique insights into the culmination of hierarchical structure formation. However, the low X-ray surface brightness and background-dominated regions beyond $R_{500}$ severely limit robust X-ray spectroscopic temperature measurements. We instead reconstruct the thermodynamic profiles of the intracluster medium (ICM), such as temperature and entropy, out to $R_{200}$ directly from X-ray density and Sunyaev-Zel'dovich (SZ) pressure profiles. We extract density profiles from the first eROSITA all-sky survey (eRASS:1) data in the 0.2-2.3 keV band, and pressure profiles from Planck (100, 143, and 353 GHz) and South Pole Telescope (SPT; 95 and 150 GHz) SZ observa",
-      "url": "http://arxiv.org/abs/2612.37388v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Linear and KAM stability of spatial three-body orbits, and their continuation to unequal masses",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "Since Lagrange and Poincare, periodic orbits have provided a window into the dynamics of the Newtonian three-body problem (3BP), with stable orbits revealing islands of regular motion amid chaos. We report a computer-assisted framework for proving the existence, linear stability, and Kolmogorov-Arnold-Moser (KAM) stability of periodic solutions to the spatial 3BP. For equal masses, we establish three results: A) we prove linear and KAM stability for 4 representative orbits numerically identified with the spatial rotating figure-eight family, whose existence had previously been established but not its KAM stability. B) we independently discover and certify 42 linear-and-KAM-stable spatial per",
-      "url": "http://arxiv.org/abs/2612.37210v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Millisecond pulsars in M13: timing analysis, propagation effects and properties of the cluster",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "We present a detailed study of eight millisecond pulsars (MSPs) in the globular cluster M13, based on 6.7 years of observations with the Five-hundred-meter Aperture Spherical Telescope (FAST). Using polarization profiles, we measure their rotation measures (RMs) and derive their line-of-sight (LoS) magnetic field strengths toward the cluster. Differential RM and DM measurements suggest a weak internal magnetic environment, with field strength differences below 0.3 muG between pulsars. Our Bayesian timing analysis significantly improves upon previous ephemerides, providing precise spin, astrometry and orbital parameter measurements for M13A through M13I (excluding M13H). We detect substantial",
-      "url": "http://arxiv.org/abs/2612.37356v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Procedural Small-Body Generation and Camera-Driven Image Modeling",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "Small-body missions rely on their cameras for both science and navigation. Images may be used to reconstruct the shape of the target, count its boulders, map its albedo, and estimate the position of the spacecraft. Before arrival, however, most characteristics of the target are unknown. Ground-based observations may constrain its spin state, a coarse shape, and its spectral type, but cannot resolve its surface. The unknown characteristics cannot be transferred from visited bodies either, since these differ widely in shape, composition, and surface. Image-processing algorithms must therefore be designed and tested before the surface is known. This work proposes a methodology to generate synth",
-      "url": "http://arxiv.org/abs/2612.37317v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Magnetic star-planet interaction in the young exoplanet system DS Tucanae Ab",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "Atmospheric escape is thought to be an important ingredient in the evolution of exoplanets, particularly during the early life of close-in sub-Neptunes, the most abundant population of known worlds. However, determining all the physical processes driving atmospheric mass-loss is limited by the lack of observational constraints. Here we observe the 45 Myr-old, transiting Neptune-sized exoplanet DS Tucanae Ab with the Hubble Space Telescope and report significant absorption in the stellar Lyman-$α$ line about four hours before mid-transit and again immediately after transit egress, with Doppler velocities between +100 and +400 km s$^{-1}$ in the stellar rest frame. This is indicative of a larg",
-      "url": "http://arxiv.org/abs/2612.37208v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Observations of Asymmetric Electron-only Magnetic Reconnection in an Isolated Deformation of the Dawn-flank Magnetopause",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "Using measurements from the Magnetospheric Multiscale (MMS) spacecraft, we report electron-only reconnection at both boundaries of an isolated dawn-flank magnetopause deformation. The deformation occurs after a broader interval of Kelvin-Helmholtz (KH) wave activity under predominantly southward interplanetary magnetic field conditions. A total pressure increase toward the trailing boundary, a possible vortex-arm signature, and the distinct orientations of its two boundaries support interpreting the isolated deformation as an individual KH wave. At both boundaries, electron-scale current sheets with small magnetic shear angles exhibit localized electron jets, Hall electric and magnetic signa",
-      "url": "http://arxiv.org/abs/2612.37148v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Birth radius trends of giant planets reflect the Galactic metallicity gradient",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "Recent studies suggest giant planet hosts formed in the inner Galactic disc before migrating outwards. Given the radial metallicity gradient, however, this could reflect either an intrinsic preference for metal-rich hosts or enhanced formation at higher inner disc surface densities, mimicking a planet-metallicity correlation. We test these hypotheses using homogeneous Gaia DR4 data for 530 hot Jupiter (HJ), 103 TESS warm Jupiter (WJ), and 482 astrometric cold Jupiter (CJ) hosts alongside 88,720 field controls. Unmatched birth radii place HJ and CJ hosts 1.5 and 2.8 kpc inwards of the field. However, matching controls in metallicity and effective temperature eliminates the HJ offset and nearl",
-      "url": "http://arxiv.org/abs/2612.35518v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "A Luminous Common-Envelope Progenitor Candidate for the Type Ia-CSM SN 2026sqf",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "We present an analysis of the candidate progenitor system of SN 2026sqf in NGC 3310 ($d\\sim18\\,{\\rm Mpc}$), the nearest Type Ia supernova (SN) interacting with circumstellar material (CSM) to date and the first with a directly detected candidate progenitor system. Pre-explosion James Webb Space Telescope imaging of NGC 3310, 0.3-2.2 yr before explosion, reveals a luminous, red point source with a rising spectral energy distribution (SED) from 1.5-18 $μ$m. Modeling the SED with DUSTY, we find extended ($r\\sim10^{16-17}$ cm) dust with a declining dust mass-loss history over the last $\\sim400\\,{\\rm yr}$, heated by a $\\sim4500\\,{\\rm K}$, $5\\times10^4\\,{L_{\\odot}}$ central source. If formed by st",
-      "url": "http://arxiv.org/abs/2612.35463v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "An implementation of the Semi-RMHD equations in the PLUTO code",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "We present an implementation of the semi-relativistic magnetohydrodynamic (Semi-RMHD) equations in the PLUTO code for simulating dynamics of plasmas with relativistic Alfvén speeds but non-relativistic bulk and sound speeds. We implement HLL and a novel HLLC Riemann solver for Semi-RMHD, and derive the HLLC intermediate states for both non-zero and vanishing normal magnetic field. The numerical implementation is validated through a series of 1D and 2D tests, with comparisons against the magnetohydrodynamic (MHD) and relativistic magnetohydrodynamic (RMHD) formulations in PLUTO. A wide parameter study of the Alfvén wave test and the Fast and Slow wave test demonstrates that Semi-RMHD solution",
-      "url": "http://arxiv.org/abs/2612.35422v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "JWST COMPASS: NIRSpec/G395H Observations of super-Earth HD 15337 b",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "We present a 2.87-5.14 $μ$m JWST NIRSpec/G395H transmission spectrum of the 1.77 R$_{\\oplus}$, 6.5 M$_{\\oplus}$, Teq = 1006 K super-Earth HD 15337 b (also known as TOI-402.01). This planet is located in a multiplanet system around a bright (V = 9) K1 star. Using the reduction pipelines ExoTiC-JEDI and Eureka!, we extract a spectrum at a resolution of ~30 pixels/bin, which results in 42 bins for NRS1 and 67 bins for NRS2, both with widths ~0.2 $μ$m. This corresponds to a median resolution of R ~ 160 for NRS1 and R ~ 220 for NRS2 with a median transit depth precision of ~31 ppm. The spectrum is consistent with a flat line when allowing for an offset between the two detectors. At this precision",
-      "url": "http://arxiv.org/abs/2612.35361v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "From Light Seeds to Quasars via Little Red Dots",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "If black holes (BHs) grow below the Eddington rate, the quasars observed at $z \\gtrsim 7.5$ can only be formed by heavy seeds. We argue that a BH growing faster is hidden in an opaque envelope that shines red at its Eddington luminosity, appearing as a Little Red Dot (LRD). Fitting merger-triggered growth to the masses of the quasars and to the LRDs, we find that the envelopes give light seeds the $e$-folds of growth they lack, and that the {abundance and luminosity functions of LRDs require} a BH in nearly every massive halo. The remnants of Pop-III stars are abundant enough, whereas seeds from Lyman--Werner direct collapse are too rare. Even abundant seeds are disfavoured above $\\sim10^5M_",
-      "url": "http://arxiv.org/abs/2612.35148v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Probing ultra-heavy dark matter with PANOSETI: Prospects for dwarf spheroidal searches",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "Ultra-heavy dark matter, with masses above 100 TeV, remains an under-explored region of parameter space in indirect dark matter searches. Self-annihilation or decay of these particles may produce very-high-energy gamma rays, motivating observations with instruments optimized at the highest energies. The Dark100 project will consist of an array of 7 telescopes, out of which 4 are currently deployed, using the Panoramic Search for Extraterrestrial Intelligence (PANOSETI) telescope system. It will operate as an imaging atmospheric Cherenkov telescope array, designed to probe gamma rays from tens of TeV up to the PeV scale. We aim to evaluate the sensitivity of the Dark100 array to gamma-ray sig",
-      "url": "http://arxiv.org/abs/2612.35092v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Electron neutrinos from a nearby supernova: Spectral reconstruction and mass ordering sensitivity with a ton-scale GAGG detector",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "Charged-current absorption on gadolinium offers a way to observe the electron-neutrino component of a nearby core-collapse supernova. We simulate the prompt energy response of an array of gadolinium gallium aluminum garnet (GAGG) crystals and study two observables at a benchmark distance of 168 pc. For a 20-solar-mass Nakazato model and adiabatic flavor conversion, 1 t of GAGG yields 419 selected signal events for normal mass ordering and 378 for inverted ordering over the full emission history. The approximate PIKACHU-based steady background is 0.067 event per ton in the first 100 ms above 3 MeV. In signal-only Poisson simulations, the larger of the two root-mean-square errors on the mean i",
-      "url": "http://arxiv.org/abs/2612.35062v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Radiative Axion Decay in Strongly Magnetized Neutron Stars at Finite Density and Temperature",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "We compute the radiative decay $χ\\toγγ$ of axions and axion-like particles (ALPs) in strongly magnetized neutron stars at finite temperature and chemical potential, combining the local Wess--Zumino vertex and massive electron triangle coherently on physical photon dispersion surfaces. Two magnetized regimes are evaluated quantitatively within a real-time framework (with zero-field thermal limits as normalization checks and a formal $E\\parallel B$ extension deferred to an appendix). First, for a massive ALP at rest with collinear photons in a degenerate magnetized gas ($T=0$), the density correction reduces to a finite Landau-orbital sum; in the soft limit, the unpaired lowest Landau level bl",
-      "url": "http://arxiv.org/abs/2612.35035v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Hyper-Accreting Neutrino-Cooled Disk in the Aftermath of a Black-hole Neutron-star Merger",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "We perform three-dimensional numerical-relativity neutrino-radiation magnetohydrodynamics simulations of black-hole neutron-star mergers, covering the final orbits and up to a hundred milliseconds after merger. The simulations employ a gray two-moment neutrino transport scheme with neutrino number evolution, updated weak interaction rates, and a mesh-refinement criterion that uniformly resolves the accretion disk down to $120\\,\\mathrm{m}$. The remnant disk is geometrically thick and hyperaccreting at a rate decreasing from $10$ to $0.1\\,M_\\odot/\\mathrm{s}$ and is characterized by approximately constant specific angular momentum ${\\sim}\\,8\\times10^{16}~\\mathrm{cm}^2/\\mathrm{s}$. Its evolution",
-      "url": "http://arxiv.org/abs/2612.35015v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "The Wavelength-Shifting Optical Module in Application to the IceCube Neutrino Observatory",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "The Wavelength-shifting Optical Module (WOM) is a novel photosensor concept developed as part of the upcoming Upgrade for the IceCube Neutrino Observatory. It uses the technique of wavelength shifting and total internal reflection to increase the photon light yield in the UV-regime of the Cherenkov spectrum. The decoupling of the effective area from the size of light sensors enhances the signal-to-noise-ratio. Twelve WOM modules will be deployed in the IceCube Upgrade to increase the photon detection efficiency and thus enhance future low-energy analyses. The general concept can also be applied at the future IceCube-Gen2 detector, where passive light collecting extensions to the optical sens",
-      "url": "http://arxiv.org/abs/2612.34959v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Atmospheric Escape and Replenishment in Planetary Systems: The State of the Art in Theory and Observations",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-21",
-      "summary": "The competition between atmospheric mass loss through escape to space versus replenishment by outgassing determines the formation, evolution, and ultimate fate of planetary atmospheres inside and outside the Solar System. New discoveries have been possible through space-based spectroscopy in a wide range of wavelengths, high-resolution ground-based spectroscopy in the optical and near-infrared, and in situ Solar System exploration. Providing theoretical models to interpret these observations remains an important challenge to advance our knowledge on the subject. On November 4-7, 2025, we held a science workshop entitled Atmospheric Escape and Replenishment in Planetary Systems, at the Space ",
-      "url": "http://arxiv.org/abs/2612.34943v1",
       "image": "",
       "type": "research"
     }
