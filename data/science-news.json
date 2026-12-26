@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T09:07:42.096947+00:00",
+  "lastUpdated": "2026-12-26T08:45:37.897316+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -108,6 +108,16 @@
       "publishedAt": "2027 Jan",
       "summary": "digital cognitive behavioural therapy for insomnia in fibromyalgia a randomized controlled trial",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43164652/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "End-to-end brain partial-volume fraction estimation from MR fingerprinting time series.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Jan",
+      "summary": "end to end brain partial volume fraction estimation from mr fingerprinting time series",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241981/",
       "image": "",
       "type": "research"
     },
@@ -588,16 +598,6 @@
       "publishedAt": "2026-12-22",
       "summary": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres. We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5% throughput) on NLOT. Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year. Assuming photon-limited noise and 1000 r",
       "url": "http://arxiv.org/abs/2612.37523v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Distributed sequential simulation-based inference for massive black hole binaries",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "Massive black hole binaries (MBHBs) are one of the key target sources for the Laser Interferometer Space Antenna (LISA). The main data analysis challenge for this source class resides in the very large prior-to-posterior volume ratio that comes with the accurate determination of the parameters of these loud sources. In this work, we present LISA-Falcon for MBHBs, a distributed simulation-based inference (SBI) pipeline for MBHB parameter estimation based on truncated sequential flow-matching posterior estimation. Singular value decomposition and feature-based tokenisation compress the input data, whilst round-based simulations from proposal regions that can both contract and expand between ro",
-      "url": "http://arxiv.org/abs/2612.37416v1",
       "image": "",
       "type": "research"
     }
