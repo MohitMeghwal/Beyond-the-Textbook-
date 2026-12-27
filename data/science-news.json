@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T08:45:37.897316+00:00",
+  "lastUpdated": "2026-12-27T08:57:33.980527+00:00",
   "articles": [
     {
       "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
@@ -38,6 +38,16 @@
       "publishedAt": "2027 Jan 1",
       "summary": "crenatoside from avicennia marina fruit protects against dss induced colitis by inhibiting pyroptosis through modulation of hsp90aa1 mediated er stress",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143328/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Chitosan oligosaccharide engineered selenium nanoparticles: Size-dependent antioxidant activity and in vivo anti-aging performance.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Jan 1",
+      "summary": "chitosan oligosaccharide engineered selenium nanoparticles size dependent antioxidant activity and in vivo anti aging performance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243381/",
       "image": "",
       "type": "research"
     },
@@ -128,6 +138,36 @@
       "publishedAt": "2027 Feb 1",
       "summary": "variants in interferon are associated with infantile onset inflammatory bowel disease",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43117342/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Rationally designed cascade competition-mediated nanozyme colorimetric platform based on molybdenum-doped nanoceria for selective detection of sulfadiazine.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Feb 1",
+      "summary": "rationally designed cascade competition mediated nanozyme colorimetric platform based on molybdenum doped nanoceria for selective detection of sulfadiazine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243366/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Dual-functional fluorescent probe for simultaneous imaging of superoxide anion and viscosity in acute kidney injury.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Feb 1",
+      "summary": "dual functional fluorescent probe for simultaneous imaging of superoxide anion and viscosity in acute kidney injury",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243360/",
+      "image": "",
+      "type": "research"
+    },
+    {
+      "title": "Ethinylestradiol-protected platinum-gold clusters for estrogen-receptor targeting.",
+      "category": "Medical Research",
+      "source": "PubMed",
+      "publishedAt": "2027 Feb 1",
+      "summary": "ethinylestradiol protected platinum gold clusters for estrogen receptor targeting",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243359/",
       "image": "",
       "type": "research"
     },
@@ -558,46 +598,6 @@
       "publishedAt": "2026-12-22",
       "summary": "MICADO will be the first Extremely Large Telescope (ELT) instrument to enable direct near-infrared observations of exoplanets. MICADO's Long-Slit Spectrograph (LSS) will deliver high-spectral-resolution observations (R~20000) in the IzY, J, and HK bands. Here, we present MICADO LSS HK band simulations to evaluate the instrument's performance and inform future observational strategies. In practice, we simulate a realistic point-spread function (PSF) using the Python tool MISTHIC, including atmospheric turbulence over 30 minutes. We extract the PSF components for both the stellar speckle field and the planet as observed through the slit. We then convolve these components with stellar and plane",
       "url": "http://arxiv.org/abs/2612.37662v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Eccentricities of the Gaia DR4 Gold Sample: Evidence for Distinct Giant and Super-Giant Planet Populations",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "From the more than two billion sources in Gaia DR4, Ségransan et al. (2026) identified a \"Gold\" sample of 1800 stars of ${\\sim}0.6-1.0 M_\\odot$ within 200 pc. These stars have a single detected low-mass companion with a low likelihood of being a spurious detection ($\\sim$1\\%). The sample was selected for companions with masses $M_2 = 0.8 - 120 M_J$ and orbital periods of 300-3000 days. We fit the epoch astrometry with Keplerian models and combined the eccentricity posteriors using a hierarchical Bayesian population model. Compared to radial velocity surveys, the Gaia sample has true masses and uniform selection, but poorer eccentricity characterization per companion. Three companion classes ",
-      "url": "http://arxiv.org/abs/2612.37650v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Detectable gravity modes in coalescing subsolar neutron stars",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "Although nuclear theory permits relativistic stars to hold masses of $\\approx 0.1 M_\\odot$, there have been no confident measurements of subsolar neutron stars. Since gravitational waves are a natural messenger for compact objects, the LIGO-Virgo-KAGRA Collaboration successively performs targeted searches for subsolar binary mergers, so far only yielding tantalizing sub-threshold candidates. We identify a significant feature in the gravitational radiation from inspiralling subsolar neutron-star binaries that has previously been overlooked: the resonant tidal excitation of $g$ modes. Owing to the small compactnesses of subsolar neutron stars, we show that $g$-mode tidal resonances are dramati",
-      "url": "http://arxiv.org/abs/2612.37626v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Black hole seeds from self-interacting dark matter I: Gravothermal evolution, the role of baryons and velocity-dependent cross sections",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "We revisit the gravothermal evolution of self-interacting dark matter (SIDM) halos from core formation to core collapse. We present a new numerical code that follows the process deep into the short-mean-free-path (SMFP) regime, and an analytical framework based on self-similar solutions, and show how the interplay between energy transport, compressional work and mass loss governs the evolution of the system. We further reassess the role of baryons, finding that they can substantially accelerate the early stages of the evolution, but also delay or even prevent collapse when their potential dominates the SIDM core after its formation. Finally, we demonstrate that velocity-dependent cross secti",
-      "url": "http://arxiv.org/abs/2612.37528v1",
-      "image": "",
-      "type": "research"
-    },
-    {
-      "title": "Prospects for Exoplanet Atmospheric Characterization with the Proposed 13.7 m National Large Optical-Infrared Telescope (NLOT)",
-      "category": "Scientific Research",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22",
-      "summary": "The proposed 13.7 m National Large Optical--Infrared Telescope (NLOT) at Hanle, India, would be the largest optical-infrared telescope in the Eastern Hemisphere, filling a geographical gap in high-resolution cross-correlation spectroscopy (HRCCS) of exoplanet atmospheres. We present nlotsim, a fast, open-source optimistic detectability calculator, and use it to predict which confirmed exoplanets are accessible to a near-infrared échelle spectrograph ($R = 60{,}000$, 5% throughput) on NLOT. Of 6451 confirmed planets, 5308 are observable below airmass 2 from Hanle; 3600 have at least one observable transit and 1847 an observable dayside window per year. Assuming photon-limited noise and 1000 r",
-      "url": "http://arxiv.org/abs/2612.37523v1",
       "image": "",
       "type": "research"
     }
